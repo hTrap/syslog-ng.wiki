@@ -9,6 +9,10 @@ Table of contents
 * [Config visualisation](#sng-confvis)
 * [0MQ transport](#sng-zmq)
 
+ [gh:talien]: https://github.com/talien
+ [gh:algernon]: https://github.com/algernon
+ [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
+
 ------------------------------------------------------------------------
 
 <a name="sng-xmpp"> XMPP destination for syslog-ng </a>
