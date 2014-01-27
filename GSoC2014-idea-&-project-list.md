@@ -7,6 +7,7 @@ Table of contents
 
 * [XMPP destination](#sng-xmpp)
 * [Config visualisation](#sng-confvis)
+* [0MQ transport](#sng-zmq)
 
 ------------------------------------------------------------------------
 
