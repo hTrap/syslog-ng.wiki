@@ -5,6 +5,9 @@ This is the idea list page, the [main page][wiki-main] contains general informat
 Table of contents
 =================
 
+* [XMPP destination](#sng-xmpp)
+* [Config visualisation](#sng-confvis)
+
 ------------------------------------------------------------------------
 
 <a name="sng-xmpp"> XMPP destination for syslog-ng </a>
