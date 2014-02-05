@@ -8,6 +8,7 @@ Table of contents
 * [XMPP destination](#sng-xmpp)
 * [Configuration visualisation](#sng-confvis)
 * [0MQ transport](#sng-zmq)
+* [Type hinting from the start](#sng-source-typehint)
 
  [gh:talien]: https://github.com/talien
  [gh:algernon]: https://github.com/algernon
@@ -110,3 +111,44 @@ Using 0MQ as a transport layer in syslog-ng can provide us a flexible way to use
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars
 
 **Communication & Code repository**: The [syslog-ng OSE mailing list][sng-ose-list] will be used for communication, and GitHub for code hosting.
+
+<a name="sng-source-typehint">Type hinting from the start</a>
+-------------------------------------------------------------
+
+Some of the destinations (and template functions) of syslog-ng support
+a feature called [type-hinting][sng:type-hinting]: a way to give hints
+to the driver about the type of a particular template. This is very
+useful, but very awkward to have to explicitly type it out for every
+destination that can benefit from it, when it could be done much
+earlier: on the source or parser side. The goal of this project is to
+implement support for sources and parsers to mark a particular value
+with a type hint, which will then flow through the whole system. This
+requires extensive architectural work, to find the right spot to
+implement the feature at, without noticable loss of performance.
+
+ [sng:type-hinting]:
+ http://asylum.madhouse-project.org/blog/2013/09/05/what-is-cooking-in-syslog-ng-3.5/#f:type-hinting
+
+**Proposed by**: [Gergely Nagy][gh:algernon]
+
+**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor
+  [Viktor Tusa][gh:talien])
+
+**Student**:
+
+**Deliverables of the project**:
+ * *in progress...*
+
+**Desirable skills**:
+ * Strong syslog-ng knowledge, at least on a user level
+ * Experience with the C language, in the areas of performance
+   optimisation, memory model, and locking.
+ * An architectural view, and experience with working on larger,
+   deeply inter-linked code bases.
+
+**What the student will learn**:
+ * *in progress...*
+
+**Communication & Code repository**: The
+  [syslog-ng OSE mailing list][sng-ose-list] will be used for
+  communication, and GitHub for code hosting.
