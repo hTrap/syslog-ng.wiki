@@ -9,6 +9,7 @@ Table of contents
 * [Configuration visualisation](#sng-confvis)
 * [0MQ transport](#sng-zmq)
 * [Type hinting from the start](#sng-source-typehint)
+* [Integration to config management systems](#sng-config-management)
 
  [gh:talien]: https://github.com/talien
  [gh:algernon]: https://github.com/algernon
@@ -131,8 +132,7 @@ implement the feature at, without noticable loss of performance.
 
 **Proposed by**: [Gergely Nagy][gh:algernon]
 
-**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor
-  [Viktor Tusa][gh:talien])
+**Mentor**: [Gergely Nagy][gh:algernon]
 
 **Student**:
 
@@ -148,6 +148,35 @@ implement the feature at, without noticable loss of performance.
 
 **What the student will learn**:
  * *in progress...*
+
+**Communication & Code repository**: The
+  [syslog-ng OSE mailing list][sng-ose-list] will be used for
+  communication, and GitHub for code hosting.
+
+<a name="sng-config-management">Integration to config management systems</a>
+-------------------------------------------------------------
+
+Config management and deployment automation systems are more widely used in the cloud era. Puppet, Chef, Salt are the most known ones, but they lack the proper plugin for syslog-ng configuration. The goal of this project is to create a plugin for one or more of these systems to model syslog-ng configuration objects and generate actual configuration from the model.
+
+**Proposed by**: [Peter Czanik]
+
+**Mentor**: [Viktor Tusa][gh:talien] (co-mentor
+  [Balázs Benedek])
+
+**Student**:
+
+**Deliverables of the project**:
+ * Syslog-ng config management plugins for Chef, Puppet, or Salt.
+
+**Desirable skills**:
+ * Strong syslog-ng knowledge, at least on a user level
+ * Experience with config management systems, either in Chef, Puppet, or Salt.
+ * Some Python or Ruby coding knowledge
+
+**What the student will learn**:
+ * Creating plugins for popular config management systems
+ * Deeper syslog-ng knowledge
+ * How to model complex configurations.
 
 **Communication & Code repository**: The
   [syslog-ng OSE mailing list][sng-ose-list] will be used for
