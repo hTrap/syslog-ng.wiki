@@ -158,10 +158,10 @@ implement the feature at, without noticable loss of performance.
 
 Config management and deployment automation systems are more widely used in the cloud era. Puppet, Chef, Salt are the most known ones, but they lack the proper plugin for syslog-ng configuration. The goal of this project is to create a plugin for one or more of these systems to model syslog-ng configuration objects and generate actual configuration from the model.
 
-**Proposed by**: [Peter Czanik]
+**Proposed by**: Peter Czanik
 
 **Mentor**: [Viktor Tusa][gh:talien] (co-mentor
-  [Balázs Benedek])
+  Balázs Benedek)
 
 **Student**:
 
