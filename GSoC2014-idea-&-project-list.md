@@ -1,8 +1,15 @@
 This is the idea list page, the [main page][wiki-main] contains
 general information about the Google Summer of Code program and
-syslog-ng.
+syslog-ng. During the programme, the
+[syslog-ng OSE mailing list][sng-ose-list] will be used for
+communication, and students will be asked to host their work on
+GitHub, in their own repository (in a fork of either
+[syslog-ng][sng:repo] or of the [incubator][sng:repo:incubator],
+whichever is appropriate).
 
  [wiki-main]: https://github.com/balabit/syslog-ng/wiki/GSoC2014
+ [sng:repo]: https://github.com/balabit/syslog-ng
+ [sng:repo:incubator]: https://github.com/balabit/syslog-ng-incubator
 
 Table of contents
 =================
@@ -54,10 +61,6 @@ jid) or a publish/subscribe model should be supported.
  * XMPP protocol knowledge, and Instant Messaging systems model
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars
 
-**Communication & Code repository**: The
-  [syslog-ng OSE mailing list][sng-ose-list] will be used for
-  communication, and GitHub for code hosting.
-
 <a name="sng-confvis">Configuration visualisation</a>
 -----------------------------------------------------
 
@@ -99,10 +102,6 @@ external part that does the actual visualization.
  * How complex configuration is read and stored in syslog-ng
  * How to graphically display the complex internal state of an application
 
-**Communication & Code repository**: The
-  [syslog-ng OSE mailing list][sng-ose-list] will be used for
-  communication, and GitHub for code hosting.
-
 <a name="sng-zmq">ZMQ transport</a>
 -----------------------------------------------------
 
@@ -140,10 +139,6 @@ so on) for distributing logs and events.
  * Deeper knowledge of message queueing models and systems.
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars
 
-**Communication & Code repository**: The
-  [syslog-ng OSE mailing list][sng-ose-list] will be used for
-  communication, and GitHub for code hosting.
-
 <a name="sng-source-typehint">Type hinting from the start</a>
 -------------------------------------------------------------
 
@@ -179,10 +174,6 @@ implement the feature at, without noticable loss of performance.
 **What the student will learn**:
  * *in progress...*
 
-**Communication & Code repository**: The
-  [syslog-ng OSE mailing list][sng-ose-list] will be used for
-  communication, and GitHub for code hosting.
-
 <a name="sng-config-management">Integration to config management systems</a>
 -------------------------------------------------------------
 
@@ -212,7 +203,3 @@ configuration from the model.
  * Creating plugins for popular config management systems
  * Deeper syslog-ng knowledge
  * How to model complex configurations.
-
-**Communication & Code repository**: The
-  [syslog-ng OSE mailing list][sng-ose-list] will be used for
-  communication, and GitHub for code hosting.
