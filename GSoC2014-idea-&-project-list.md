@@ -1,4 +1,6 @@
-This is the idea list page, the [main page][wiki-main] contains general information about the Google Summer of Code program and syslog-ng.
+This is the idea list page, the [main page][wiki-main] contains
+general information about the Google Summer of Code program and
+syslog-ng.
 
  [wiki-main]: https://github.com/balabit/syslog-ng/wiki/GSoC2014
 
@@ -20,7 +22,10 @@ Table of contents
 <a name="sng-xmpp"> XMPP destination for syslog-ng </a>
 ------------------------------------------------------
 
-The goal of this project is to deliver an XMPP destination, which can push log messages to an XMPP server as XMPP messages. Either a simple message push (with configurable node, jid, password, and destination jid) or a publish/subscribe model should be supported.
+The goal of this project is to deliver an XMPP destination, which can
+push log messages to an XMPP server as XMPP messages. Either a simple
+message push (with configurable node, jid, password, and destination
+jid) or a publish/subscribe model should be supported.
 
 **Proposed by**: [Viktor Tusa][gh:talien]
 
@@ -29,15 +34,18 @@ The goal of this project is to deliver an XMPP destination, which can push log m
 **Student**:
 
 **Deliverables of the project**:
- * A simple XMPP destination to communicate with an XMPP server, and deliver messages.
+ * A simple XMPP destination to communicate with an XMPP server, and
+   deliver messages.
  * Simple message push model, or publish/subscribe model.
- * Code flexible enough to support the other model later, or at worst, code that is easy enough to adapt and improve upon.
+ * Code flexible enough to support the other model later, or at worst,
+   code that is easy enough to adapt and improve upon.
 
 **Desirable skills**:
  * Familiarity with syslog-ng on at least a strong user level
  * Stable knowledge of XML
  * Familiarity with at least one IM protocol.
- * Familiarity with the C language (deep knowledge not required, but C coding experience is strongly recommended)
+ * Familiarity with the C language (deep knowledge not required, but C
+   coding experience is strongly recommended)
  * Prior knowledge of the syslog-ng code base is recommended, but not required
 
 **What the student will learn**:
@@ -46,14 +54,23 @@ The goal of this project is to deliver an XMPP destination, which can push log m
  * XMPP protocol knowledge, and Instant Messaging systems model
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars
 
-**Communication & Code repository**: The [syslog-ng OSE mailing list][sng-ose-list] will be used for communication, and GitHub for code hosting.
+**Communication & Code repository**: The
+  [syslog-ng OSE mailing list][sng-ose-list] will be used for
+  communication, and GitHub for code hosting.
 
 <a name="sng-confvis">Configuration visualisation</a>
 -----------------------------------------------------
 
-Creating a complicated configuration for syslog-ng, especially one that spans multiple files and uses advanced features like blocks or junctions is no small task. Debugging them is even harder. The goal of this project is to write a tool (of some sort) that gives one an overview of syslog-ng's configuration: a visual graph of how the different pieces are connected.
+Creating a complicated configuration for syslog-ng, especially one
+that spans multiple files and uses advanced features like blocks or
+junctions is no small task. Debugging them is even harder. The goal of
+this project is to write a tool (of some sort) that gives one an
+overview of syslog-ng's configuration: a visual graph of how the
+different pieces are connected.
 
-This tool would consist of two parts: one embedded in syslog-ng that works on the instantiated internal structures of syslog-ng, and an external part that does the actual visualization.
+This tool would consist of two parts: one embedded in syslog-ng that
+works on the instantiated internal structures of syslog-ng, and an
+external part that does the actual visualization.
 
 **Proposed by**: [Viktor Tusa][gh:talien]
 
@@ -64,13 +81,16 @@ This tool would consist of two parts: one embedded in syslog-ng that works on th
 **Deliverables of the project**:
  * A new feature added to syslog-ng that can
    * observe the configuration in use, and
-   * output enough information about the configuration that is required for a meaningful visualization.
+   * output enough information about the configuration that is
+     required for a meaningful visualization.
  * An external tool that turns the raw information into something visible.
 
 **Desirable skills**:
  * Familiarity with syslog-ng on at least a strong user level
- * Familiarity with the C language (deep knowledge not required, but C coding experience is strongly recommended)
- * Familiarity with (or willingness to learn) data structures in C and Glib (trees, hash maps, arrays, and so on)
+ * Familiarity with the C language (deep knowledge not required, but C
+   coding experience is strongly recommended)
+ * Familiarity with (or willingness to learn) data structures in C and
+   Glib (trees, hash maps, arrays, and so on)
  * Fundamental skill in graph theory, and theory of graph drawing
  * Prior knowledge of the syslog-ng code base is recommended, but not required
 
@@ -79,14 +99,21 @@ This tool would consist of two parts: one embedded in syslog-ng that works on th
  * How complex configuration is read and stored in syslog-ng
  * How to graphically display the complex internal state of an application
 
-**Communication & Code repository**: The [syslog-ng OSE mailing list][sng-ose-list] will be used for communication, and GitHub for code hosting.
+**Communication & Code repository**: The
+  [syslog-ng OSE mailing list][sng-ose-list] will be used for
+  communication, and GitHub for code hosting.
 
 <a name="sng-zmq">ZMQ transport</a>
 -----------------------------------------------------
 
-0MQ is a high-performance messaging library, which can provide an easy interface to in-process, inter-process and inter-node communication. It can transport any type of payload in a fast and reliable way, without the need of a message broker.
+0MQ is a high-performance messaging library, which can provide an easy
+interface to in-process, inter-process and inter-node communication.
+It can transport any type of payload in a fast and reliable way,
+without the need of a message broker.
 
-Using 0MQ as a transport layer in syslog-ng can provide us a flexible way to use several messaging models (publish-subscribe, push-pull, and so on) for distributing logs and events.
+Using 0MQ as a transport layer in syslog-ng can provide us a flexible
+way to use several messaging models (publish-subscribe, push-pull, and
+so on) for distributing logs and events.
 
 **Proposed by**: [Viktor Tusa][gh:talien]
 
@@ -95,14 +122,16 @@ Using 0MQ as a transport layer in syslog-ng can provide us a flexible way to use
 **Student**:
 
 **Deliverables of the project**:
- * A full 0MQ transport implementation to send and receive messages for the client and server side.
+ * A full 0MQ transport implementation to send and receive messages
+   for the client and server side.
  * A working model for a specified messaging pattern.
 
 **Desirable skills**:
  * Familiarity with syslog-ng on at least a strong user level
  * Familiarity with message queueing (publish/subscribe model, MQ systems)
  * Familiarity with networking and the socket interface
- * Familiarity with the C language (deep knowledge not required, but C coding experience is strongly recommended)
+ * Familiarity with the C language (deep knowledge not required, but C
+   coding experience is strongly recommended)
  * Prior knowledge of the syslog-ng code base is recommended, but not required
 
 **What the student will learn**:
@@ -111,7 +140,9 @@ Using 0MQ as a transport layer in syslog-ng can provide us a flexible way to use
  * Deeper knowledge of message queueing models and systems.
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars
 
-**Communication & Code repository**: The [syslog-ng OSE mailing list][sng-ose-list] will be used for communication, and GitHub for code hosting.
+**Communication & Code repository**: The
+  [syslog-ng OSE mailing list][sng-ose-list] will be used for
+  communication, and GitHub for code hosting.
 
 <a name="sng-source-typehint">Type hinting from the start</a>
 -------------------------------------------------------------
@@ -127,8 +158,7 @@ with a type hint, which will then flow through the whole system. This
 requires extensive architectural work, to find the right spot to
 implement the feature at, without noticable loss of performance.
 
- [sng:type-hinting]:
- http://asylum.madhouse-project.org/blog/2013/09/05/what-is-cooking-in-syslog-ng-3.5/#f:type-hinting
+ [sng:type-hinting]: http://asylum.madhouse-project.org/blog/2013/09/05/what-is-cooking-in-syslog-ng-3.5/#f:type-hinting
 
 **Proposed by**: [Gergely Nagy][gh:algernon]
 
@@ -156,7 +186,12 @@ implement the feature at, without noticable loss of performance.
 <a name="sng-config-management">Integration to config management systems</a>
 -------------------------------------------------------------
 
-Config management and deployment automation systems are more widely used in the cloud era. Puppet, Chef, Salt are the most known ones, but they lack the proper plugin for syslog-ng configuration. The goal of this project is to create a plugin for one or more of these systems to model syslog-ng configuration objects and generate actual configuration from the model.
+Config management and deployment automation systems are more widely
+used in the cloud era. Puppet, Chef, Salt are the most known ones, but
+they lack the proper plugin for syslog-ng configuration. The goal of
+this project is to create a plugin for one or more of these systems to
+model syslog-ng configuration objects and generate actual
+configuration from the model.
 
 **Proposed by**: Peter Czanik
 
