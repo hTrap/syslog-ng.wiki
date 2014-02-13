@@ -1,46 +1,71 @@
 Table of contents
 =================
 
-* [Guidelines](#guidelines)
+1. [Guidelines](#wiki-guidelines)
 
-* [Proposals](#proposals)
+  1. [Hosting, license and other bits of information](#wiki-hosting-license-and-other-bits-of-information)
 
-  + [XMPP destination](#sng-xmpp)
-  + [Configuration visualisation](#sng-confvis)
-  + [0MQ transport](#sng-zmq)
-  + [Type hinting from the start](#sng-source-typehint)
-  + [Integration to config management systems](#sng-config-management)
+2. [Proposals](#wiki-proposals)
+
+  1. [XMPP destination](#wiki-xmpp-destination)
+  2. [Configuration visualisation](#wiki-configuration-visualisation)
+  3. [ZMQ transport](#wiki-zmq-transport)
+  4. [Type hinting from the start](#wiki-type-hinting-from-the-start)
+  5. [Integration with config management systems](#wiki-integration-with-config-management-systems)
 
  [gh:talien]: https://github.com/talien
  [gh:algernon]: https://github.com/algernon
  [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
+ [sng-irc]: irc://chat.freenode.net/#syslog-ng
 
 ------------------------------------------------------------------------
 
-<a name="guidelines">Guidelines</a>
-===================================
+Guidelines
+==========
 
-This is the idea list page, the [main page][wiki-main] contains
-general information about the Google Summer of Code program and
-syslog-ng. During the programme, the
-[syslog-ng OSE mailing list][sng-ose-list] will be used for
-communication, and students will be asked to host their work on
-GitHub, in their own repository (in a fork of either
-[syslog-ng][sng:repo] or of the [incubator][sng:repo:incubator],
-whichever is appropriate). Code written during GSoC will need to be
-under the same license syslog-ng is under: either the GNU General
-Publi License (v2+) for modules, or the GNU Lesser General Public
-License (v2.1+) for common code.
+The ideas herein were contributed by the syslog-ng OSE community, by
+developers, users, interested students. Some of them may be vague or
+incomplete. Asking about any of these ideas either on the
+[mailing list][sng-ose-list], or contacting the person proposing it,
+is highly recommended for students.
 
- [wiki-main]: https://github.com/balabit/syslog-ng/wiki/GSoC2014
+Being accepted as a Google Summer of Code student isn't an easy task,
+it is competitive. Researching the desired topic in depth, and being
+in contact with the mentor and the community is a great tool in a
+student's arsenal. When creating a new proposal, we recommend talking
+to the community at large, and the developers too, to ensure that
+there will be a mentor for the project, if selected.
+
+In case no specific contact is given for a particular proposal,
+questions can be asked on the [mailing list][sng-ose-list] or on
+[IRC][sng-irc].
+
+Hosting, license and other bits of information
+----------------------------------------------
+
+As required by the Google Summer of Code program, all contributions
+must be available under an open source license. In case of syslog-ng,
+we use two licenses: the [GNU General Public License (GPL)][gpl] and
+the [GNU Lesser General Public License (LGPL)][lgpl], the outcome of
+the GSoC projects will need to use the appropriate license too.
+
+ [gpl]: http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+ [lgpl]: http://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+We also prefer to do development in the open, with communication
+happening on the [mailing list][sng-ose-list] or on [IRC][sng-irc],
+and code hosted on GitHub, where the [main repository][sng:repo] is.
+Depending on the propsal, students will be asked to fork either of
+[syslog-ng][sng:repo] itself, or the [Incubator][sng:repo:incubator].
+
  [sng:repo]: https://github.com/balabit/syslog-ng
  [sng:repo:incubator]: https://github.com/balabit/syslog-ng-incubator
 
-<a name="proposals">Proposals</a>
-==================================
+Proposals
+=========
 
-<a name="sng-xmpp"> XMPP destination for syslog-ng </a>
-------------------------------------------------------
+XMPP destination
+----------------
 
 The goal of this project is to deliver an XMPP destination, which can
 push log messages to an XMPP server as XMPP messages. Either a simple
@@ -74,8 +99,8 @@ jid) or a publish/subscribe model should be supported.
  * XMPP protocol knowledge, and Instant Messaging systems model
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars
 
-<a name="sng-confvis">Configuration visualisation</a>
------------------------------------------------------
+Configuration visualisation
+---------------------------
 
 Creating a complicated configuration for syslog-ng, especially one
 that spans multiple files and uses advanced features like blocks or
@@ -115,8 +140,8 @@ external part that does the actual visualization.
  * How complex configuration is read and stored in syslog-ng
  * How to graphically display the complex internal state of an application
 
-<a name="sng-zmq">ZMQ transport</a>
------------------------------------------------------
+ZMQ transport
+-------------
 
 0MQ is a high-performance messaging library, which can provide an easy
 interface to in-process, inter-process and inter-node communication.
@@ -152,8 +177,8 @@ so on) for distributing logs and events.
  * Deeper knowledge of message queueing models and systems.
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars
 
-<a name="sng-source-typehint">Type hinting from the start</a>
--------------------------------------------------------------
+Type hinting from the start
+---------------------------
 
 Some of the destinations (and template functions) of syslog-ng support
 a feature called [type-hinting][sng:type-hinting]: a way to give hints
@@ -187,8 +212,8 @@ implement the feature at, without noticable loss of performance.
 **What the student will learn**:
  * *in progress...*
 
-<a name="sng-config-management">Integration to config management systems</a>
--------------------------------------------------------------
+Integration with config management systems
+-------------------------------------------
 
 Config management and deployment automation systems are more widely
 used in the cloud era. Puppet, Chef, Salt are the most known ones, but
