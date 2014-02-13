@@ -71,6 +71,8 @@ set by other proposals: A title, a brief description, expected
 results, skills required, difficulty, and topics the student may
 learn. See the existing proposals below!
 
+------------------------------------------------------------------------
+
 Proposals
 =========
 
