@@ -1,3 +1,25 @@
+Table of contents
+=================
+
+* [Guidelines](#guidelines)
+
+* [Proposals](#proposals)
+
+  + [XMPP destination](#sng-xmpp)
+  + [Configuration visualisation](#sng-confvis)
+  + [0MQ transport](#sng-zmq)
+  + [Type hinting from the start](#sng-source-typehint)
+  + [Integration to config management systems](#sng-config-management)
+
+ [gh:talien]: https://github.com/talien
+ [gh:algernon]: https://github.com/algernon
+ [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
+
+------------------------------------------------------------------------
+
+<a name="guidelines">Guidelines</a>
+===================================
+
 This is the idea list page, the [main page][wiki-main] contains
 general information about the Google Summer of Code program and
 syslog-ng. During the programme, the
@@ -14,20 +36,8 @@ License (v2.1+) for common code.
  [sng:repo]: https://github.com/balabit/syslog-ng
  [sng:repo:incubator]: https://github.com/balabit/syslog-ng-incubator
 
-Table of contents
-=================
-
-* [XMPP destination](#sng-xmpp)
-* [Configuration visualisation](#sng-confvis)
-* [0MQ transport](#sng-zmq)
-* [Type hinting from the start](#sng-source-typehint)
-* [Integration to config management systems](#sng-config-management)
-
- [gh:talien]: https://github.com/talien
- [gh:algernon]: https://github.com/algernon
- [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
-
-------------------------------------------------------------------------
+<a name="proposals">Proposals</a>
+==================================
 
 <a name="sng-xmpp"> XMPP destination for syslog-ng </a>
 ------------------------------------------------------
