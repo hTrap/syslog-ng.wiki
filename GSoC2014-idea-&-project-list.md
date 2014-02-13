@@ -5,7 +5,10 @@ syslog-ng. During the programme, the
 communication, and students will be asked to host their work on
 GitHub, in their own repository (in a fork of either
 [syslog-ng][sng:repo] or of the [incubator][sng:repo:incubator],
-whichever is appropriate).
+whichever is appropriate). Code written during GSoC will need to be
+under the same license syslog-ng is under: either the GNU General
+Publi License (v2+) for modules, or the GNU Lesser General Public
+License (v2.1+) for common code.
 
  [wiki-main]: https://github.com/balabit/syslog-ng/wiki/GSoC2014
  [sng:repo]: https://github.com/balabit/syslog-ng
