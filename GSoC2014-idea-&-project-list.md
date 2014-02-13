@@ -4,6 +4,7 @@ Table of contents
 1. [Guidelines](#wiki-guidelines)
 
   1. [Hosting, license and other bits of information](#wiki-hosting-license-and-other-bits-of-information)
+  2. [Adding a new proposal](#wiki-adding-a-new-proposal)
 
 2. [Proposals](#wiki-proposals)
 
@@ -60,6 +61,15 @@ Depending on the propsal, students will be asked to fork either of
 
  [sng:repo]: https://github.com/balabit/syslog-ng
  [sng:repo:incubator]: https://github.com/balabit/syslog-ng-incubator
+
+Adding a new proposal
+---------------------
+
+Before adding a new proposal, it is recommended to consult the
+community and the mentors (see above), and then follow the template
+set by other proposals: A title, a brief description, expected
+results, skills required, difficulty, and topics the student may
+learn. See the existing proposals below!
 
 Proposals
 =========
