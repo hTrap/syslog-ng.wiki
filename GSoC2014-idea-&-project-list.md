@@ -8,11 +8,11 @@ Table of contents
 
 2. [Proposals](#wiki-proposals)
 
-  1. [XMPP destination](#wiki-xmpp-destination)
-  2. [Configuration visualisation](#wiki-configuration-visualisation)
-  3. [ZMQ transport](#wiki-zmq-transport)
-  4. [Type hinting from the start](#wiki-type-hinting-from-the-start)
-  5. [Integration with config management systems](#wiki-integration-with-config-management-systems)
+  1. [Integration with config management systems](#wiki-integration-with-config-management-systems)
+  2. [XMPP destination](#wiki-xmpp-destination)
+  3. [Configuration visualisation](#wiki-configuration-visualisation)
+  4. [ZMQ transport](#wiki-zmq-transport)
+  5. [Type hinting from the start](#wiki-type-hinting-from-the-start)
 
  [gh:talien]: https://github.com/talien
  [gh:algernon]: https://github.com/algernon
@@ -76,6 +76,38 @@ learn. See the existing proposals below!
 Proposals
 =========
 
+Integration with config management systems
+-------------------------------------------
+
+Config management and deployment automation systems are more widely
+used in the cloud era. Puppet, Chef, Salt are the most known ones, but
+they lack the proper plugin for syslog-ng configuration. The goal of
+this project is to create a plugin for one or more of these systems to
+model syslog-ng configuration objects and generate actual
+configuration from the model.
+
+**Proposed by**: Peter Czanik
+
+**Mentor**: [Viktor Tusa][gh:talien] (co-mentor
+  Balázs Benedek)
+
+**Difficulty**: Easy
+
+**Student**:
+
+**Deliverables of the project**:
+ * Syslog-ng config management plugins for Chef, Puppet, or Salt.
+
+**Desirable skills**:
+ * Strong syslog-ng knowledge, at least on a user level
+ * Experience with config management systems, either in Chef, Puppet, or Salt.
+ * Some Python or Ruby coding knowledge
+
+**What the student will learn**:
+ * Creating plugins for popular config management systems
+ * Deeper syslog-ng knowledge
+ * How to model complex configurations.
+
 XMPP destination
 ----------------
 
@@ -87,6 +119,8 @@ jid) or a publish/subscribe model should be supported.
 **Proposed by**: [Viktor Tusa][gh:talien]
 
 **Mentor**: [Viktor Tusa][gh:talien] (co-mentor [Gergely Nagy][gh:algernon])
+
+**Difficulty**: Easy-Medium
 
 **Student**:
 
@@ -129,6 +163,8 @@ external part that does the actual visualization.
 
 **Mentor**: [Viktor Tusa][gh:talien] (co-mentor [Gergely Nagy][gh:algernon])
 
+**Difficulty**: Medium
+
 **Student**:
 
 **Deliverables of the project**:
@@ -167,6 +203,8 @@ so on) for distributing logs and events.
 **Proposed by**: [Viktor Tusa][gh:talien]
 
 **Mentor**: [Viktor Tusa][gh:talien] (co-mentor [Gergely Nagy][gh:algernon])
+
+**Difficulty**: Medium-Hard
 
 **Student**:
 
@@ -209,6 +247,8 @@ implement the feature at, without noticable loss of performance.
 
 **Mentor**: [Gergely Nagy][gh:algernon]
 
+**Difficulty**: Hard
+
 **Student**:
 
 **Deliverables of the project**:
@@ -223,33 +263,3 @@ implement the feature at, without noticable loss of performance.
 
 **What the student will learn**:
  * *in progress...*
-
-Integration with config management systems
--------------------------------------------
-
-Config management and deployment automation systems are more widely
-used in the cloud era. Puppet, Chef, Salt are the most known ones, but
-they lack the proper plugin for syslog-ng configuration. The goal of
-this project is to create a plugin for one or more of these systems to
-model syslog-ng configuration objects and generate actual
-configuration from the model.
-
-**Proposed by**: Peter Czanik
-
-**Mentor**: [Viktor Tusa][gh:talien] (co-mentor
-  Balázs Benedek)
-
-**Student**:
-
-**Deliverables of the project**:
- * Syslog-ng config management plugins for Chef, Puppet, or Salt.
-
-**Desirable skills**:
- * Strong syslog-ng knowledge, at least on a user level
- * Experience with config management systems, either in Chef, Puppet, or Salt.
- * Some Python or Ruby coding knowledge
-
-**What the student will learn**:
- * Creating plugins for popular config management systems
- * Deeper syslog-ng knowledge
- * How to model complex configurations.
