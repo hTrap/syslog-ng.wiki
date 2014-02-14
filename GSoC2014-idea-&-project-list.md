@@ -11,9 +11,10 @@ Table of contents
   1. [Integration with config management systems](#wiki-integration-with-config-management-systems)
   2. [XMPP destination](#wiki-xmpp-destination)
   3. [Configuration visualisation](#wiki-configuration-visualisation)
-  4. [AMQP source](#wiki-amqp-source)
-  5. [ZMQ transport](#wiki-zmq-transport)
-  6. [Type hinting from the start](#wiki-type-hinting-from-the-start)
+  4. [TLS support for the MongoDB destination](#wiki-tls-support-for-the-mongodb-destination)
+  5. [AMQP source](#wiki-amqp-source)
+  6. [ZMQ transport](#wiki-zmq-transport)
+  7. [Type hinting from the start](#wiki-type-hinting-from-the-start)
 
  [gh:talien]: https://github.com/talien
  [gh:algernon]: https://github.com/algernon
@@ -188,6 +189,50 @@ external part that does the actual visualization.
  * Working with an existing, well-established software project
  * How complex configuration is read and stored in syslog-ng
  * How to graphically display the complex internal state of an application
+
+TLS support for the MongoDB destination
+---------------------------------------
+
+The MongoDB destination is fairly complete, one of the bigger things
+missing is support for communicating over an encrypted medium: TLS.
+While implementing this may sound easy, the task has a lot of hidden
+complications, which make the project non-trivial (but still
+comfortable doable within the scope of Google Summer of Code!)
+
+**Proposed by**: [Gergely Nagy][gh:algernon]
+
+**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor
+  [Viktor Tusa][gh:talien])
+
+**Difficulty**: Medium
+
+**Student**:
+
+**Deliverables of the project**:
+ * An improved [libmongo-client][lmc], that supports communication
+   over TLS.
+ * The implementation should be secure by default, with certificate
+   verification and strong algos chosen by default.
+ * The neccessary options need to be added to syslog-ng as well.
+ * Optionally, test cases that verify that the functionality is
+   working.
+
+**Desirable skills**:
+ * A reasonable amount of syslog-ng knowledge, at least at a user
+   level
+ * Some experience with MongoDB (developer experience preferred, but
+   user level experience is fine too)
+ * A security-oriented mindset, preferably with prior experience
+   working with crypto
+ * Moderate level knowledge of the C language.
+
+**What the student will learn**:
+ * Working with an existing, well-established software project
+ * The hidden complications of implementing TLS support
+   * ...in the presence of automatic failover...
+   * ...and a multi-threaded environment.
+
+ [lmc]: https://github.com/algernon/libmongo-client
 
 AMQP source
 -----------
