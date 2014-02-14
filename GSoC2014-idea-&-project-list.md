@@ -11,8 +11,9 @@ Table of contents
   1. [Integration with config management systems](#wiki-integration-with-config-management-systems)
   2. [XMPP destination](#wiki-xmpp-destination)
   3. [Configuration visualisation](#wiki-configuration-visualisation)
-  4. [ZMQ transport](#wiki-zmq-transport)
-  5. [Type hinting from the start](#wiki-type-hinting-from-the-start)
+  4. [AMQP source](#wiki-amqp-source)
+  5. [ZMQ transport](#wiki-zmq-transport)
+  6. [Type hinting from the start](#wiki-type-hinting-from-the-start)
 
  [gh:talien]: https://github.com/talien
  [gh:algernon]: https://github.com/algernon
@@ -187,6 +188,47 @@ external part that does the actual visualization.
  * Working with an existing, well-established software project
  * How complex configuration is read and stored in syslog-ng
  * How to graphically display the complex internal state of an application
+
+AMQP source
+-----------
+
+AMQP (Advanced Message Queuing Protocol) is an industry standard,
+enterprise messaging protocol standard, backed by many big names in
+the industry. While syslog-ng already supports sending messages
+towards an AMQP server, it does not support receiving messages from
+one. The aim of this project is to fix that.
+
+**Proposed by**: [Gergely Nagy][gh:algernon]
+
+**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor
+  [Viktor Tusa][gh:talien])
+
+**Difficulty**: Medium
+
+**Student**:
+
+**Deliverables of the project**:
+ * A new source plugin that can receive messages from an AMQP server
+ * The source should support subscribing to topics
+ * If in header mode, the headers should be put into ther internal,
+   syslog-ng-style representation. (The inverse of what the AMQP
+   destination does by default)
+ * Any underlying core library work, such as a generic threaded source
+   driver class (optional).
+
+**Desirable skills**:
+ * A reasonable amount of syslog-ng knowledge, at least at a user
+   level
+ * Experience in writing C code, and working with third party
+   libraries (librabbitmq-c, in this case)
+ * Familiarity with messaging protocols is strongly encouraged
+
+**What the student will learn**:
+ * Working with an existing, well-established software project
+ * Multi-threaded programming in C
+ * Basic Bison & Flex skills, an introduction into writing parsers and
+   grammars
+ * Deeper understanding of enterprise-level messaging protocols
 
 ZMQ transport
 -------------
