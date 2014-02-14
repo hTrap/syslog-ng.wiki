@@ -330,6 +330,10 @@ implement the feature at, without noticable loss of performance.
 
  [sng:type-hinting]: http://asylum.madhouse-project.org/blog/2013/09/05/what-is-cooking-in-syslog-ng-3.5/#f:type-hinting
 
+While this task is hard, and may sound scary: it is less scary, and
+easier than it sounds. With the correct architecture, the coding part
+should be fairly easy!
+
 **Proposed by**: [Gergely Nagy][gh:algernon]
 
 **Mentor**: [Gergely Nagy][gh:algernon]
@@ -339,7 +343,12 @@ implement the feature at, without noticable loss of performance.
 **Student**:
 
 **Deliverables of the project**:
- * *in progress...*
+ * Support in the core of syslog-ng for type hinting settable by
+   sources and parsers.
+ * Improving PatternDB to support type-hints
+ * And improved JSON parser that can set type-hints
+ * Type hints set by sources and parsers flow through the program, and
+   need not be set on the destination side.
 
 **Desirable skills**:
  * Strong syslog-ng knowledge, at least on a user level
@@ -349,4 +358,8 @@ implement the feature at, without noticable loss of performance.
    deeply inter-linked code bases.
 
 **What the student will learn**:
- * *in progress...*
+ * Architecting changes in an existing code base that has deep
+   consequences, and need follow-up changes throughout the code base.
+ * Deep understanding of syslog-ng's internal message representation
+   and architecture.
+
