@@ -18,6 +18,7 @@ Table of contents
 
  [gh:talien]: https://github.com/talien
  [gh:algernon]: https://github.com/algernon
+ [gh:deirf]: https://github.com/deirf
  [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
  [sng-irc]: irc://chat.freenode.net/#syslog-ng
 
@@ -246,7 +247,7 @@ one. The aim of this project is to fix that.
 **Proposed by**: [Gergely Nagy][gh:algernon]
 
 **Mentor**: [Gergely Nagy][gh:algernon] (co-mentor
-  [Viktor Tusa][gh:talien])
+  [Zoltán Fried][gh:deirf])
 
 **Difficulty**: Medium
 
