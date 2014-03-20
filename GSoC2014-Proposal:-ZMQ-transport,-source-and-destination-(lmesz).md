@@ -71,5 +71,9 @@ I think implementation contains testing too. I would like to write functional te
 
 ## About me:
 
-I am a student at Széchenyi István University, learning software engineering (I will graduate next year). I began to use linux from 2008 at home and at work. During that period mostly I used ubuntu, but I also used red hat, centos, suse. I used solaris only user level.
-I have experience in programming c, java, python, php. my favourite from scripting language is python because, despite it is very easy to use, it is easy to build complex system based on that language. I know syslog-ng from 2008. I like its config syntax, its usage and how to debug it. I started to get to know its code base from last year, read its mailing list. I still didn't contribute on any open source project, but one of my aim to do it and I think it is a good initial point. And I like the community which is around both zmq and syslog-ng.
+I am a student at Széchenyi István University, learning software engineering (I will graduate next year). I began to use linux from 2008 at home and at work. I mostly use ubuntu, but I also used red hat, centos, suse. I used solaris only user level.
+I have knowledge about network security, , 
+I have experience in programming c, java, python, php, bash.
+My favourite from scripting language is python because, despite it is very easy to use, it is easy to build complex systems also based on that language, if I have to choose a typical not-interpreted language I choose C because of its efficiency.
+First I met logs at Nokia Siemens Networks where I had to create a webservice based on PHP which could easily parse nightly build results, that were stored in xml, in really huge xmls (I haven't seen such a big xmls since then). There I heard about syntax of logs and why those are so important and useful .
+I know syslog-ng from 2008. I like its config syntax, its usage and how to debug it. I started to get to know its code base from last year, read its mailing list. I still didn't contribute on any open source project, but one of my aim to do it and I think it is a good initial point. I belive that an open source project can be popular or useful only if it solves at least one problem and this project could solve at least one. The other part why I choose that project is the community around syslog-ng and zeromq.
