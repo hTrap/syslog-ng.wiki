@@ -18,4 +18,4 @@ Submitted proposals
 
  [gh:zmq-transport]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport,-source-and-destination-(lmesz)
  [gh:zmq-transport1]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport-(arunmathew88)
- [gh:mobile-log]: https://github.com/balabit/syslog-ng/wiki/Mobile-log-access-through-AMQP-exchange-(rray)
+ [gh:mobile-log]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposa:-Mobile-log-access-through-AMQP-exchange-(rray)
