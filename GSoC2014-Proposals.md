@@ -14,4 +14,4 @@ Submitted proposals
  * [ZMQ transport, source and destination (lmesz)][gh:zmq-transport]
  * *Your link here!*
 
- [zmq-transport]: source and destination]https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport,-source-and-destination-(lmesz)
+ [gh:zmq-transport]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport,-source-and-destination-(lmesz)
