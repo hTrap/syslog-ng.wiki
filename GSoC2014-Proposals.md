@@ -14,8 +14,10 @@ Submitted proposals
  * [ZMQ transport, source and destination (lmesz)][gh:zmq-transport]
  * [Mobile log access through AMQP exchange (rray)][gh:mobile-log]
  * [ZMQ transport (arunmathew88)][gh:zmq-transport1]
+ * [ZMQ transport (sanidhya)][gh:zmq-transport2]
  * *Your link here!*
 
  [gh:zmq-transport]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport,-source-and-destination-(lmesz)
  [gh:zmq-transport1]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport-(arunmathew88)
+[gh:zmq-transport2]: https://github.com/balabit/syslog-ng/wiki/GSOC2014-Proposal:-ZMQ-transport-(sanidhya)
  [gh:mobile-log]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Mobile-log-access-through-AMQP-exchange-(rray)
