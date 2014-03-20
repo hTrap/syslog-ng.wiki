@@ -1,5 +1,5 @@
 # Introduction
-Syslog-ng is a feature rich and highly customiyable log management infrastructure. As the Swiss army knife of logging, it is widely used in the industry and constantly gaining momentum in the cloud area. As the world moves towards to the Cloud and  Big Data,  system administrators need to manage hundreds of thousands of machines. The configurations of these computers are almost the same but the configuration maintenance requires a huge amount of time and work. The configuration management and deployment automation systems solve these problems, but the most widely known ones lack the proper plugin for syslog-ng configuration. 
+Syslog-ng is a feature rich and highly customizable log management infrastructure. As the Swiss army knife of logging, it is widely used in the industry and constantly gaining momentum in the cloud area. As the world moves towards to the Cloud and  Big Data,  system administrators need to manage hundreds of thousands of machines. The configurations of these computers are almost the same but the configuration maintenance requires a huge amount of time and work. The configuration management and deployment automation systems solve these problems, but the most widely known ones lack the proper plugin for syslog-ng configuration. 
 
 Syslog-ng uses its own configuration file format. Taking care of a lot of instances of the same configuration is boring and can be automated. With plugins for the best known CMS systems, syslog-ng could gain a lot of popularity in the cloud. The goal of this project to write syslog-ng plugins for Salt, Chef and Puppet applications.
 
@@ -32,6 +32,16 @@ plugin for Salt, Chef and Puppet to generate syslog-ng configuration
 the generated configuration should include sources, destinations, filters
 # Nice to have
 Optimize the generated configuration, so adding a source S1 and destination D1, then S2 and D1 would create a junction, no two different log paths
+
+# Timeline
+I am not planning any holidays in summer, but I will have 3 - 4 exams in June.
+* week 1 - 2: creating a general configuration model
+* week 3 - 5: writing plugin for Salt with documentation
+* week 6     : getting familiar with Ruby
+* week 7 - 9: writing plugin for Chef and documenting it
+* week 10 - 11: writing plugin for Puppet
+* week 12: code cleaning, writing documentation 
+
 # About me
 My name is Tibor Benke, I'm a first year MSc student at Budapest University of Technology and Economics, where I study Computer Science. I heard about GSoC and the most interesting organization was the syslog-ng project. I've professional experience in C/C++, Java, Python and worked with git.
 
