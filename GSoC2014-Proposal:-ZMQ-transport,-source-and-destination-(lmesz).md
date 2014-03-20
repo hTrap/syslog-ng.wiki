@@ -65,7 +65,8 @@ I think implementation contains testing too. I would like to write functional te
  * Added new tests
  * Make the code cleaner. Talkative functions and variables names, decrease code duplication
  * Measure performance and check bottlenecks (perf, valgrind ...)
-(original time(time with some buffer)) (These times contain some buffer if any unexpected happen)
+
+(These times contain some buffer if any unexpected happen)
 
 ***
 
