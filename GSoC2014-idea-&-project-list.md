@@ -5,6 +5,7 @@ Table of contents
 
   1. [Hosting, license and other bits of information](#wiki-hosting-license-and-other-bits-of-information)
   2. [Adding a new idea](#wiki-adding-a-new-idea)
+  3. [Submitting a proposal](#wiki-submitting-a-proposal)
 
 2. [Ideas](#wiki-ideas)
 
@@ -73,6 +74,13 @@ community and the mentors (see above), and then follow the template
 set by other ideas: A title, a brief description, expected
 results, skills required, difficulty, and topics the student may
 learn. See the existing ideas below!
+
+Submitting a proposal
+---------------------
+
+To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2014:proposal], and don't forget to record it on Melange too, with a link back to the created wiki page.
+
+ [wiki:gsoc2014:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposals
 
 ------------------------------------------------------------------------
 
