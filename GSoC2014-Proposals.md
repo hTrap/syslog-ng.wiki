@@ -1,0 +1,15 @@
+How to add a proposal?
+----------------------
+
+To add a new proposal, click the [New Page][gh:new-page] button, and set the page name to `GSoC2014 Proposal: your project name (username)` (eg: `GSoC2014 Proposal: Type hinting from the start (algernon)`), and write your proposal there like you'd do it on Melange. When done, please write a proposal on Melange too, but do not copy the text there, just write a link back to the WiKi page you created here.
+
+ [gh:new-page]: https://github.com/balabit/syslog-ng/wiki/_new
+
+If you already wrote a proposal on Melange, you can copy that over here. The reason we ask this, is because this way, the proposals can still be improved upon past the application deadline, and once accepted, we can add further information like progress and repository URLs.
+
+And as a final step, when the proposal wiki page is created, add it to this page too, to the list below:
+
+Submitted proposals
+-------------------
+
+ * *Your link here!*
