@@ -58,4 +58,6 @@ My name is György Demarcsek. I'm 20 years old, and studying Computer Engineerin
 I am especially interested in IT security and software development - these are not just my field of studies, but also my primary hobbies. I'm a security enthusiast, I passionately love coding, designing and hacking software. I've been doing IT since I was 11 - I already knew back then, that I want to be a programmer or IT security expert. Therefore, I have some programming experience not just from university projects, but own experiments too. I have a solid understanding of the concepts and building blocks of cryptography, networking, and security. Particularly, I'm quite familiar with the basic concepts and architecture of the syslog-ng suite and I also get on with it at user level. I also have experience of RDBMS software and also a basic understanding of NoSQL databases like MongoDB. (Please consult my CV for full list of technical competencies.) I consider myself hard-working, co-operative and ambitious. I like music, dance and literature, especially poems.  
 
 Note: upon request, this proposal is also available in Hungarian
+
 Additional info: https://www.dropbox.com/s/m2tb9pf7kbnkiwm/gsoc.zip
+Melange link: https://www.google-melange.com/gsoc/proposal/review/student/google/gsoc2014/dgyjr92/5629499534213120
