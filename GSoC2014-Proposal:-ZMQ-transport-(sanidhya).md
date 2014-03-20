@@ -36,17 +36,13 @@ There are other difficulties such as udp based transfer (SOCK_DGRAM), but ZMQ pr
 
 ##  Deliverables road-map:
 
-Week 1 -- Get more familiar with the latest codebase of syslog-ng and discuss about the actual implementation details with the community.
+Week 1,2 -- Get more familiar with the latest codebase of syslog-ng and discuss about the actual implementation details with the community.
 
-Week 2,3 -- Modify the LogTransport mechanism and make the required changes to the client and server, which can run only with ZMQ. 
+Week 3,4,5 -- Modify the LogTransport mechanism and make the required changes to the client and server, which can run only with ZMQ. 
 
-Week 4 -- Submit the patch for review and design the basic tests for ZMQ base LogTransport. 
+Week 6 -- Submit the patch for review and design the basic tests for ZMQ base LogTransport. 
 
-Week 5 -- Provide the abstraction to the LogTransport which can support the existing LogTransport mechanism along with ZMQ. This will be configured when the source code is compiled. 
-
-Week 6,7 -- Implement the LogWriter mechanism with ZMQ support. 
-
-Week 8,9 -- Implement the LogPipe mechanism with ZMQ support.
+Week 7,8,9 -- Provide the abstraction to the LogTransport which can support the existing LogTransport mechanism along with ZMQ. This will be configured when the source code is compiled. 
 
 Week 10, 11 -- Test the code extensively and send the code for review and incorporate the suggestions given by the community as well as write the tests. 
 
