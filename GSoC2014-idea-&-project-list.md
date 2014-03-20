@@ -36,11 +36,11 @@ is highly recommended for students.
 Being accepted as a Google Summer of Code student isn't an easy task,
 it is competitive. Researching the desired topic in depth, and being
 in contact with the mentor and the community is a great tool in a
-student's arsenal. When creating a new proposal, we recommend talking
+student's arsenal. When creating a new idea, we recommend talking
 to the community at large, and the developers too, to ensure that
 there will be a mentor for the project, if selected.
 
-In case no specific contact is given for a particular proposal,
+In case no specific contact is given for a particular idea,
 questions can be asked on the [mailing list][sng-ose-list] or on
 [IRC][sng-irc].
 
@@ -72,7 +72,7 @@ Before adding a new idea, it is recommended to consult the
 community and the mentors (see above), and then follow the template
 set by other ideas: A title, a brief description, expected
 results, skills required, difficulty, and topics the student may
-learn. See the existing proposals below!
+learn. See the existing ideas below!
 
 ------------------------------------------------------------------------
 
