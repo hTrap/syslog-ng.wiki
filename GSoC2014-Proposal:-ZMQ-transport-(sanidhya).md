@@ -32,13 +32,7 @@ So, the version of struct will be of the below mentioned type:
 
 Here, I guess, we don’t need to use fd, as it will be already taken care by the zmq. I have used the zctx which is a high level c binding for libzmq.
 
-Another change that is required is in case of LogWriter which is the core part of syslog-ng and transfers the data to the destination by relying on queue as well as writes data to disk. There, the transfer mechanism can be ported to the zmq based transport mechanism where we might even not require the queue (discussion is required) which can be directly handled by the existing zmq mechanism.
-
 There are other difficulties such as udp based transfer (SOCK_DGRAM), but ZMQ provides pgm based udp - a reliable multicast transfer mechanism. Thus, we need to discuss about the udp support that exists in transport-mapper-inet.c file. Besides this, we also need to decide the messaging pattern that will be used.
-
-Since, the ZMQ library does not provide the stream based transfer, we need to use pair based transfer which in a way provide stream based transfer of the data.
-
-Last but not the least, since I have not explored much of LogPipe structure, but by reading it, I have think that we can use the ZMQ based pipeline messaging pattern. Though, it is still debatable which will get clarified in some time.
 
 ##  Deliverables road-map:
 
