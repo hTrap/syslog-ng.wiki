@@ -4,7 +4,7 @@ Table of contents
 1. [Guidelines](#wiki-guidelines)
 
   1. [Hosting, license and other bits of information](#wiki-hosting-license-and-other-bits-of-information)
-  2. [Adding a new proposal](#wiki-adding-a-new-proposal)
+  2. [Adding a new idea](#wiki-adding-a-new-idea)
 
 2. [Ideas](#wiki-ideas)
 
