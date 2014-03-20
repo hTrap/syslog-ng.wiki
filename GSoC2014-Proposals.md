@@ -24,4 +24,4 @@ Submitted proposals
 [gh:zmq-transport2]: https://github.com/balabit/syslog-ng/wiki/GSOC2014-Proposal:-ZMQ-transport-(sanidhya)
  [gh:mobile-log]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Mobile-log-access-through-AMQP-exchange-(rray)
  [gh:config-mgmt]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Integration-with-configuration-management-systems-(ihrwein)
- [gh:tls-mongodb] https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-TLS-support-for-the-MongoDB-destination-(sirius)
+ [gh:tls-mongodb]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-TLS-support-for-the-MongoDB-destination-(sirius)
