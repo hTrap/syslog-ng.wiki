@@ -12,7 +12,7 @@ And as a final step, when the proposal wiki page is created, add it to this page
 Submitted proposals
 -------------------
  * [ZMQ transport, source and destination (lmesz)][gh:zmq-transport]
- * Mobile log access through AMQP exchange (rray)][gh:mobile-log]
+ * [Mobile log access through AMQP exchange (rray)][gh:mobile-log]
  * *Your link here!*
 
  [gh:zmq-transport]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport,-source-and-destination-(lmesz)
