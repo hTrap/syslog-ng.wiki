@@ -16,6 +16,7 @@ Submitted proposals
  * [ZMQ transport (arunmathew88)][gh:zmq-transport1]
  * [ZMQ transport (sanidhya)][gh:zmq-transport2]
  * [Integration with configuration management systems (ihrwein)][gh:config-mgmt]
+ * [TLS support for the MongoDB destination][gh:tls-mongodb]
  * *Your link here!*
 
  [gh:zmq-transport]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport,-source-and-destination-(lmesz)
@@ -23,3 +24,4 @@ Submitted proposals
 [gh:zmq-transport2]: https://github.com/balabit/syslog-ng/wiki/GSOC2014-Proposal:-ZMQ-transport-(sanidhya)
  [gh:mobile-log]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Mobile-log-access-through-AMQP-exchange-(rray)
  [gh:config-mgmt]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Integration-with-configuration-management-systems-(ihrwein)
+ [gh:tls-mongodb] https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-TLS-support-for-the-MongoDB-destination-(sirius)
