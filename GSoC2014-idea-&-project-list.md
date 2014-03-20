@@ -96,8 +96,6 @@ configuration from the model.
 
 **Difficulty**: Easy
 
-**Student**:
-
 **Deliverables of the project**:
  * Syslog-ng config management plugins for Chef, Puppet, or Salt.
 
@@ -124,8 +122,6 @@ jid) or a publish/subscribe model should be supported.
 **Mentor**: [Viktor Tusa][gh:talien] (co-mentor [Gergely Nagy][gh:algernon])
 
 **Difficulty**: Easy-Medium
-
-**Student**:
 
 **Deliverables of the project**:
  * A simple XMPP destination to communicate with an XMPP server, and
@@ -168,8 +164,6 @@ external part that does the actual visualization.
 
 **Difficulty**: Medium
 
-**Student**:
-
 **Deliverables of the project**:
  * A new feature added to syslog-ng that can
    * observe the configuration in use, and
@@ -206,8 +200,6 @@ comfortable doable within the scope of Google Summer of Code!)
   [Viktor Tusa][gh:talien])
 
 **Difficulty**: Medium
-
-**Student**:
 
 **Deliverables of the project**:
  * An improved [libmongo-client][lmc], that supports communication
@@ -251,8 +243,6 @@ one. The aim of this project is to fix that.
 
 **Difficulty**: Medium
 
-**Student**:
-
 **Deliverables of the project**:
  * A new source plugin that can receive messages from an AMQP server
  * The source should support subscribing to topics
@@ -293,8 +283,6 @@ so on) for distributing logs and events.
 **Mentor**: [Viktor Tusa][gh:talien] (co-mentor [Gergely Nagy][gh:algernon])
 
 **Difficulty**: Medium-Hard
-
-**Student**:
 
 **Deliverables of the project**:
  * A full 0MQ transport implementation to send and receive messages
@@ -341,8 +329,6 @@ should be fairly easy!
 
 **Difficulty**: Hard
 
-**Student**:
-
 **Deliverables of the project**:
  * Support in the core of syslog-ng for type hinting settable by
    sources and parsers.
@@ -363,4 +349,3 @@ should be fairly easy!
    consequences, and need follow-up changes throughout the code base.
  * Deep understanding of syslog-ng's internal message representation
    and architecture.
-
