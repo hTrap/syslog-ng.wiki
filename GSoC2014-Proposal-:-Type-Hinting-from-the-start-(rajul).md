@@ -54,13 +54,13 @@ At present, type hinting features are implemented for the mongodb() destination 
 
 The syntax to add hints is fairly simple; we simple wrap the template with the hinted data type as key-value pair:
 
-mongodb(
+`mongodb(`
 
- value-pairs(pair("date", datetime("$UNIXDATE"))
+ `value-pairs(pair("date", datetime("$UNIXDATE"))`
 
-             pair("pid", int64("$PID")))
+             `pair("pid", int64("$PID")))`
 
-);
+`);`
 
 The types that are supported for type hinting at present are: boolean (anything starting with 't' or 'T' or 1 : TRUE, anything starting with 'f' or 'F' or 0 : FALSE), string, literal, int32 (common int), int64, datetime(only UNIX timestamps are supported for time hinting as of now, anything else results in casting error).
 
@@ -72,15 +72,15 @@ In case of type casting failures, it is possible to specify the actions as one o
 
 •         fall back to string.
 
-options {
+`options {`
 
- typecast(on-error(silently-drop-property));
+ `typecast(on-error(silently-drop-property));`
 
-};
+`};`
 
 Similarly, the property is used by $(format-json) too:
 
-$(format-json date=datetime("$UNIXDATE") pid=int64("$PID"))
+`$(format-json date=datetime("$UNIXDATE") pid=int64("$PID"))`
 
 This feature enables us to store non-string values with their proper types.
 
