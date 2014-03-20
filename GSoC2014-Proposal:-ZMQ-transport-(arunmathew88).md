@@ -6,8 +6,9 @@
 <p>syslog-ng already has many destination drivers and source drivers. AMQP has only a destination driver and not a source driver. This project aims at implementing a transport based on Zero MQ, a high performance low latency messaging library for intra/inter process and across the system messaging. This will enhance the performance of client - server and client - relay - server configurations of syslog-ng, especially when there are multiple servers to which we need to send the logs to. [As in the case of high availability].</p>
 <h2>Deliverables</h2>
 <ul>
-<li>A destination driver zmq() to send messages using zeromq.</li>
-<li>A source driver zmq() to receive messages via zeromq.</li>
+<li>A transport implementation for zmq() to facilitate basic read/write methods.</li>
+<li>A destination driver zmq() to send messages using zeromq transport.</li>
+<li>A source driver zmq() to receive messages via zeromq transport.</li>
 <li>Appropriate configuration options &amp; flags to operate the zeromq connection in</li>
 <ul>
 <li>point to point [client - server]</li>
@@ -19,19 +20,29 @@
 <tbody>
 <tr>
 <td width="100px">Apr 21 - May 19</td>
-<td>Understand the syslog-ng source/destination driver codes &amp; design in detail. Learn any coding conventions used.</td>
+<td>
+<p>Understand the syslog-ng source/destination driver codes &amp; design in detail. Learn any coding conventions used.</p>
+<p>Understand the polling mechanisms and other designs used in syslog-ng by looking at modules/affile modules/afsocket etc and their dependencies.</p>
+</td>
 </tr>
 <tr>
-<td>May 19 - Jun 3</td>
+<td>May 19 - May 27</td>
+<td>
+<p>Implement the zmq transport methods in lib/logtransport.h</p>
+<p>Specifically implement following functions in lib/logtransport.h<br />log_transport_zmq_new<br />log_transport_zmq_read_method<br />log_transport_zmq_write_method<br />log_transport_zmq_free_method&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td>May 28 - Jun 3</td>
+<td>Design polling and other protocol layers as necessary to facilitate the source and destination drivers.</td>
+</tr>
+<tr>
+<td>Jun 4 - Jun 14</td>
+<td>Implement polling and other protocol layers.</td>
+</tr>
+<tr>
+<td>Jun 15 - Jun 22</td>
 <td>Initial Implementation of zmq() destination driver. Tested against a test zmq server, with test cases to verify the basic working on a point to point configuration.</td>
-</tr>
-<tr>
-<td>Jun 4 - Jun 18</td>
-<td>Initial Implementation of zmq() source driver. Tested against a test zmq client, with test cases to verify the basic working on a point to point configuration.</td>
-</tr>
-<tr>
-<td>Jun 19 - Jun 22</td>
-<td>Integration testing with basic configuration. Actual syslog-ng agent with zmq source and destination drivers.</td>
 </tr>
 <tr>
 <td>Jun 23 - Jun 27</td>
@@ -39,14 +50,21 @@
 </tr>
 <tr>
 <td>Jun 28 - Jul 13</td>
-<td>Adding configuration options and flags to the basic source and destination driver implementations so that we can tweak the zmq parameters. Adding the additional test cases to test each parameter.</td>
+<td>Initial Implementation of zmq() source driver. Tested against a test zmq client, with test cases to verify the basic working on a point to point configuration. [More time here than destination driver since this will need to make use of polling and other &nbsp;structures, so chances of bugfixing]</td>
 </tr>
 <tr>
-<td>Jul 14 - Jul 25</td>
-<td>Add configuration options for pub-sub model to support multi destination sending using transport. Add test cases for the scenario.</td>
+<td>Jul 14 - Jul 17</td>
+<td>Integration testing with basic configuration. Actual syslog-ng agent with zmq source and destination drivers.</td>
 </tr>
 <tr>
-<td>Jul 26 - Aug 10</td>
+<td>Jul 18 - Jul 29</td>
+<td>
+<p>Adding configuration options and flags to the basic source and destination driver implementations so that we can tweak the zmq parameters. Adding the additional test cases to test each parameter.</p>
+<p>Add configuration options for pub-sub model to support multi destination sending using transport. Add test cases for the scenario.</p>
+</td>
+</tr>
+<tr>
+<td>Jul 30 - Aug 10</td>
 <td>End to end testing of all scenarios. Bux Fixing. Test case enhancements. Documentation and buffer time.</td>
 </tr>
 <tr>
