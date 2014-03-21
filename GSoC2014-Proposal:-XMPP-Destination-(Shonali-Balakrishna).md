@@ -61,6 +61,7 @@ Integration with Syslog-ng:
 Syslog-ng is an enhanced log daemon, which receives and sends RFC3164 and RFC5424 style syslog messages, supporting a wide range of input and output methods.
 Source: The various sources from where syslog-ng gets its log messages include internal messages, from text files, from named pipes, from accounting logs on Linux, from external applications, using the IETF syslog protocol, the system-specific log messages of various platforms, from remote hosts using the BSD syslog protocol, messages from UNIX domain sockets.
 For each of these sources, polling is done in the event loop and every time the log is updated, the xmpp_run_once() can be called. Connection handlers can be defined for each of these events, from where stanza’s (log notifications) can be sent to the XMPP server with configurable node, jid, password, and destination jid.
+
 Once done with the implementation, I will write code for functional test units to test the working of my XMPP destination. For the purpose of testing the XMPP destination, I will be setting up an XMPP server on my system. Having gone through the available options, I have decided to set up an ejabberd XMPP server.
  
 **Deliverable**
