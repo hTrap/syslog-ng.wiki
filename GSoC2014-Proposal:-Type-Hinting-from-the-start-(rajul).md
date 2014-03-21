@@ -41,10 +41,6 @@ A destination is where a log message is sent if the filtering rules match. Simil
 8. Sending messages to UNIX domain sockets
 9. Sending messages to a user terminal — usertty() destination
 
-### Syslog-ng Token based input method
-
-Syslog-ng supports Token-based input method which brings additional security and is independent of the actual source IP address. Token-based input is a single TCP connection where each log line contains a token which uniquely identifies the destination log. The token can be used anywhere in the event separated by a white space from the entry content. This is suitable for platform providers with centralized logging. It is also suitable for logging sources which change public IP address (and thus Plain TCP/UDP cannot be used) or you have to log from multiple sources with the same public IP address.
-
 ### Current Type Hinting Support in Syslog-ng
 
 Earlier logging used to be simple writing of strings to the logging destination. However, now as these destinations listed above support numerous data types besides string, it just makes sense to make full use of this availability of multiple data type options. Hence, the concept of type hinting was introduced in syslog-ng, which enabled the passing templates, annotated with type hints, to some destinations and template functions wherever multiple data types were supported, for the destination driver to optimally use them.
