@@ -1,15 +1,14 @@
-
-	Name: Shonali Balakrishna
-	Date of birth: 02-02-1990
-	Sex: Female
-	Nationality: Indian
-	Email: shon.balakrishna@gmail.com
-	Location: Bangalore, India
-	University: TU Delft
-	Major: Electrical Engineering (Telecommunications and Sensing Systems)
-	Year of Graduation : 2016
-	Degree: Master of Science
-	Phone number: +919036083277
+•	Name: Shonali Balakrishna
+•	Date of birth: 02-02-1990
+•	Sex: Female
+•	Nationality: Indian
+•	Email: shon.balakrishna@gmail.com
+•	Location: Bangalore, India
+•	University: TU Delft
+•	Major: Electrical Engineering (Telecommunications and Sensing Systems)
+•	Year of Graduation : 2016
+•	Degree: Master of Science
+•	Phone number: +919036083277
  
 **Project Proposal**
 The goal of this project is to deliver an XMPP destination which pushes log messages as XMPP messages to XMPP servers. This will be achieved in two parts – firstly, with a simple message push model and secondly, with publish/subscribe model. The Libstrophe library will be used to achieve the same. The Libstrophe library is well documented, easy to use, easy to extend and has minimum dependencies, is configurable on various environments. It is reasonably easy to integrate with syslog-ng as well.
