@@ -1,4 +1,3 @@
-**XMPP Destination**
 
 	Name: Shonali Balakrishna
 	Date of birth: 02-02-1990
