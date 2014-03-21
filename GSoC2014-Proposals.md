@@ -27,5 +27,5 @@ Submitted proposals
  [gh:mobile-log]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Mobile-log-access-through-AMQP-exchange-(rray)
  [gh:config-mgmt]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Integration-with-configuration-management-systems-(ihrwein)
  [gh:tls-mongodb]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-TLS-support-for-the-MongoDB-destination-(sirius)
- [gh:type-hinting]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal-:-Type-Hinting-from-the-start-%28rajul%29
+ [gh:type-hinting]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-Type-Hinting-from-the-start-%28rajul%29
  [gh:amqp]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-AMQP-source-(sajtos)
