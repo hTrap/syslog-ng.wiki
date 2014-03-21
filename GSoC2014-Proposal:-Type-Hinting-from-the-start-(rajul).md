@@ -27,7 +27,6 @@ The various sources from where syslog-ng gets its log messages
 9. Collecting messages from remote hosts using the BSD syslog protocol
 10. Collecting messages from UNIX domain sockets
 
-
 ### Syslog-ng destinations
 
 A destination is where a log message is sent if the filtering rules match. Similarly to sources, destinations consist of one or more drivers, each defining where and how messages are sent.
