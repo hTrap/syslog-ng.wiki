@@ -72,34 +72,31 @@ A simple XMPP destination to communicate with an XMPP server, and deliver messag
 An XMPP destination that also communicates with the XMPP server using the publish/subscribe model.
  
 **Timeline and Schedule**
-1.	Community bonding period
-•	Getting familiar with the mentors.
-•	Studying the Libstrophe library and the syslog source code, writing sample code
-•	Discussing the ways of implementation with mentor.
-2.	19th May - 1st June
-•	Develop a simple XMPP client using Libstrophe. 
-•	Develop a XMPP server for testing. 
-•	Set up a working environment.
-3.	2nd - 23th June
-•	Write code for xmpp connection handlers for each part/module of syslog event loop.
-4.	23th – 27th June
-•	Mid Term evaluations
-5.	28th June - 13th July
-•	Write test cases and comprehensively test the code written
-6.	14th - 27th July
-•	Buffer/Nice to have (Write code for publish/subscribe model)
-7.	28th July - 10th Aug
-•	Buffer/Nice to have (Implement and test publish/subscribe model)
-8.	11th – 18th Aug
-•	Look for bugs in the code, tests, code samples, evaluation
-•	Start wrapping it up for merging
-•	Write documentation
-•	Code submission
-9.	18th – 22nd Aug
-•	Final Evaluation
-
-
-
+1. 1.	Community bonding period
+1. 	Getting familiar with the mentors.
+1. 	Studying the Libstrophe library and the syslog source code, writing sample code
+1. 	Discussing the ways of implementation with mentor.
+1. 2.	19th May - 1st June
+1. 	Develop a simple XMPP client using Libstrophe. 
+1. 	Develop a XMPP server for testing. 
+1. 	Set up a working environment.
+1. 3.	2nd - 23th June
+1. 	Write code for xmpp connection handlers for each part/module of syslog event loop.
+1. 4.	23th – 27th June
+1. 	Mid Term evaluations
+1. 5.	28th June - 13th July
+1. 	Write test cases and comprehensively test the code written
+1. 6.	14th - 27th July
+1. 	Buffer/Nice to have (Write code for publish/subscribe model)
+1. 7.	28th July - 10th Aug
+1. 	Buffer/Nice to have (Implement and test publish/subscribe model)
+1. 8.	11th – 18th Aug
+1. 	Look for bugs in the code, tests, code samples, evaluation
+1. 	Start wrapping it up for merging
+1. 	Write documentation
+1. 	Code submission
+1. 9.	18th – 22nd Aug
+1. 	Final Evaluation
  
 **Academic & Industry experience**
 I will be starting graduate study at TU Delft this fall (Sept 2014) in Electrical Engineering (Telecommunications and Sensing Systems) (2014-2016(expected)). I hold an undergraduate Bachelor of Engineering degree in Electronics and Telecommunication Engineering (2008-2012) from PES Institute of Technology, Bangalore, India and my undergraduate studies has led to a strong inclination towards computer networking.
