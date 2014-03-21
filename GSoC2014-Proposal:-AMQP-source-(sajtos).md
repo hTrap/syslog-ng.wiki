@@ -14,7 +14,11 @@ Also, it became an OASIS standard of messaging at the end of 2012, so future app
 
 Message queuing is a technique used in data processing. Without this technique both the sender and the receiver of the message need to be ready at the same time to communicate. With this technique, this is not needed, because the sender can put the message into a queue and the receiver can get its messages from the queue independently. The performance of the whole system is improved using this technique, because certain waiting times are completely eliminated.
 
-### Benefits of using Advanced Message Queuing Protocol
+### Benefits of using Advanced Message Queuing Protocol:
+
+AMQP supports some useful features like end-to-end message signing, and/or encryption, integrity checks.
+AMQP can be used in simple peer-to-peer systems and in larger, richer messaging networks. As mentioned earlier, the interoperability of AMQP is the most important advantage.
+Features like message properties, annotations and headers make it a good for a enterprise applications.
 
 ## Project Deliverables:
 
@@ -67,3 +71,12 @@ I was always interested in programming, especially making a model to non-trivial
 In the meantime, I am a junior developer of Sophos Hungary Ltd. for seven months.
 I am quite familiar with C, C++, C#, Java, Perl, Verilog, and I really want to learn Go, Haskell and LISP. The methodologies of the open source development is not unknown to me. To be honest, I fanatically love git, and I can learn always something fascinating about it.
 Currently I am using Arch Linux as primary operating system and Gentoo as a secondary one. (Maybe this behaviour reflects some kind of masochism.)
+
+## References:
+* https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol
+* http://blogs.vmware.com/vfabric/2013/02/choosing-your-messaging-protocol-amqp-mqtt-or-stomp.html
+* http://publib.boulder.ibm.com/infocenter/wmqv6/v6r0/topic/com.ibm.mq.csqzal.doc/fg10240_.htm
+* https://en.wikipedia.org/wiki/Message-oriented_middleware
+* http://docs.oasis-open.org/amqp/core/v1.0/amqp-core-messaging-v1.0.html
+
+Last but not least I want to express my gratitude to Gergely Nagy for sharing me his helpful thoughts about this project.
