@@ -19,8 +19,10 @@ Submitted proposals
  * [TLS support for the MongoDB destination (sirius)][gh:tls-mongodb]
  * [Type Hinting from the start (rajul)][gh:type-hinting]
  * [AMQP source (sajtos)][gh:amqp]
+ * [XMPP Destination (Shonali Balakrishna)][gh:xmpp]
  * *Your link here!*
 
+ [gh:xmpp]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-XMPP-Destination-(Shonali-Balakrishna)
  [gh:zmq-transport]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport,-source-and-destination-(lmesz)
  [gh:zmq-transport1]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposal:-ZMQ-transport-(arunmathew88)
 [gh:zmq-transport2]: https://github.com/balabit/syslog-ng/wiki/GSOC2014-Proposal:-ZMQ-transport-(sanidhya)
