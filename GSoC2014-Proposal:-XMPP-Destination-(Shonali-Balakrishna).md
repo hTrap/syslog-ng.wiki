@@ -72,27 +72,27 @@ An XMPP destination that also communicates with the XMPP server using the publis
 **Timeline and Schedule**
 *  	Community bonding period:
   	a. Getting familiar with the mentors.
-  	b. Studying the Libstrophe library and the syslog source code, writing sample code
+  	b. Studying the Libstrophe library and the syslog source code, writing sample code.
   	c. Discussing the ways of implementation with mentor.
 *  	19th May - 1st June:
   	a. Develop a simple XMPP client using Libstrophe. 
   	b. Develop a XMPP server for testing. 
   	c. Set up a working environment.
 * 	2nd - 23th June:
-  	a. Write code for xmpp connection handlers for each part/module of syslog event loop.
+  	Write code for xmpp connection handlers for each part/module of syslog event loop.
 * 	23th – 27th June:
   	Mid Term evaluations
 * 	28th June - 13th July:
-  	a. Write test cases and comprehensively test the code written
+  	Write test cases and comprehensively test the code written.
 * 	14th - 27th July:
- 	a. Buffer/Nice to have (Write code for publish/subscribe model)
+ 	Buffer/Nice to have (Write code for publish/subscribe model).
 * 	28th July - 10th Aug:
- 	a. Buffer/Nice to have (Implement and test publish/subscribe model)
+ 	Buffer/Nice to have (Implement and test publish/subscribe model).
 * 	11th – 18th Aug:
-  	a. Look for bugs in the code, tests, code samples, evaluation
-  	b. Start wrapping it up for merging
-  	c. Write documentation
-  	d. Code submission
+  	a. Look for bugs in the code, tests, code samples, evaluation.
+  	b. Start wrapping it up for merging.
+  	c. Write documentation.
+  	d. Code submission.
 * 	18th – 22nd Aug:
  	Final Evaluation
  
