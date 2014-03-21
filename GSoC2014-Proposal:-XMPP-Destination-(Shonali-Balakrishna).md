@@ -98,9 +98,13 @@ An XMPP destination that also communicates with the XMPP server using the publis
  
 **Academic & Industry experience**
 I will be starting graduate study at TU Delft this fall (Sept 2014) in Electrical Engineering (Telecommunications and Sensing Systems) (2014-2016(expected)). I hold an undergraduate Bachelor of Engineering degree in Electronics and Telecommunication Engineering (2008-2012) from PES Institute of Technology, Bangalore, India and my undergraduate studies has led to a strong inclination towards computer networking.
+
 During my undergraduate study, I had two courses in C programming and as a part of the advanced second course, I programmed for a 2-player game of Tic-Tac-Toe using Turbo C/C++ 3.0 IDE. I also had courses in Computer Communication Networks – Theory and Laboratory, Unix programming – Theory and Laboratory and Embedded Systems – Theory and Laboratory, which I believe will help me greatly while working on this project.
+
 I have always been interested and active in programming projects. Through my undergraduate degree, I was involved in two intensive research projects in the fields of Wireless Sensor Networking (Optimal sensor power allocations for robustness of detection) and Computer Vision (Algorithms for Real-Time Video Tracking) respectively, involving extensive programming in C and C++. The Computer Vision project involved programming for real time object tracking using a combination of detection and prediction algorithms in C++ on Microsoft Visual Studio with OpenCV libraries and then programming an autonomous robot (Atmega 128 controller) to track and follow a soccer ball using the same algorithm. These research projects eventually led to two publications (one at the IEEE level) and greatly honed my programming skills.
+
 I’m currently working on scripting/programming (Shell, Perl, Java) for automation tools for network and cloning related tasks in the Cloud division at Oracle (June 2012-present). One such automation project involved working with XMPP and XML to create an automated notification system. I have also completed my CCNA certification in this period. This industry exposure has given me a strong hold on systems and networking protocols and programming in general and on Linux networking in particular.
+
 To sum up, I am proficient in programming/scripting in C, C++, Java and Perl. I have hands on experience with working on XML and XMPP through an automation project at Oracle. I have user level familiarity with syslog-ng and have been familiarizing myself with the syslog-ng source code in the last month. Most importantly, I enjoy learning and am always willing to learning something new.  
  
 **How much time will I have during GSoC to work on your project?**
