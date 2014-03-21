@@ -1,16 +1,16 @@
 **XMPP Destination**
 
-  Name: Shonali Balakrishna
-  Date of birth: 02-02-1990
-  Sex: Female
-  Nationality: Indian
-  Email: shon.balakrishna@gmail.com
-  Location: Bangalore, India
-  University: TU Delft
-  Major: Electrical Engineering (Telecommunications and Sensing Systems)
-  Year of Graduation : 2016
-  Degree: Master of Science
-  Phone number: +919036083277
+	Name: Shonali Balakrishna
+	Date of birth: 02-02-1990
+	Sex: Female
+	Nationality: Indian
+	Email: shon.balakrishna@gmail.com
+	Location: Bangalore, India
+	University: TU Delft
+	Major: Electrical Engineering (Telecommunications and Sensing Systems)
+	Year of Graduation : 2016
+	Degree: Master of Science
+	Phone number: +919036083277
  
 **Project Proposal**
 The goal of this project is to deliver an XMPP destination which pushes log messages as XMPP messages to XMPP servers. This will be achieved in two parts – firstly, with a simple message push model and secondly, with publish/subscribe model. The Libstrophe library will be used to achieve the same. The Libstrophe library is well documented, easy to use, easy to extend and has minimum dependencies, is configurable on various environments. It is reasonably easy to integrate with syslog-ng as well.
@@ -72,29 +72,31 @@ A simple XMPP destination to communicate with an XMPP server, and deliver messag
 An XMPP destination that also communicates with the XMPP server using the publish/subscribe model.
  
 **Timeline and Schedule**
-1.      Community bonding period
-  * Getting familiar with the mentors.
-  * Studying the Libstrophe library and the syslog source code, writing sample code
-  * Discussing the ways of implementation with mentor.
-2.      19th May - 1st June
-  * Develop a simple XMPP client using Libstrophe. Develop a XMPP server for testing. Set up a working environment.
-3.      2nd - 23th June
-  * Write code for xmpp connection handlers for each part/module of syslog event loop.
-4.      23th – 27th June
-  * Mid Term evaluations
-5.      28th June - 13th July
-  * Write test cases and comprehensively test the code written
-6.      14th - 27th July
-  * Buffer/Nice to have (Write code for publish/subscribe model)
-7.      28th July - 10th Aug
-  * Buffer/Nice to have (Implement and test publish/subscribe model)
-8.      11th – 18th Aug
-  * Look for bugs in the code, tests, code samples, evaluation
-  * Start wrapping it up for merging
-  * Write documentation
-  * Code submission
-9.      18th – 22nd Aug
-  * Final Evaluation
+1.	Community bonding period
+•	Getting familiar with the mentors.
+•	Studying the Libstrophe library and the syslog source code, writing sample code
+•	Discussing the ways of implementation with mentor.
+2.	19th May - 1st June
+•	Develop a simple XMPP client using Libstrophe. 
+•	Develop a XMPP server for testing. 
+•	Set up a working environment.
+3.	2nd - 23th June
+•	Write code for xmpp connection handlers for each part/module of syslog event loop.
+4.	23th – 27th June
+•	Mid Term evaluations
+5.	28th June - 13th July
+•	Write test cases and comprehensively test the code written
+6.	14th - 27th July
+•	Buffer/Nice to have (Write code for publish/subscribe model)
+7.	28th July - 10th Aug
+•	Buffer/Nice to have (Implement and test publish/subscribe model code)
+8.	11th – 18th Aug
+•	Look for bugs in the code, tests, code samples, evaluation
+•	Start wrapping it up for merging
+•	Write documentation
+•	Code submission
+9.	18th – 22nd Aug
+•	Final Evaluation
  
 **Academic & Industry experience**
 I will be starting graduate study at TU Delft this fall (Sept 2014) in Electrical Engineering (Telecommunications and Sensing Systems) (2014-2016(expected)). I hold an undergraduate Bachelor of Engineering degree in Electronics and Telecommunication Engineering (2008-2012) from PES Institute of Technology, Bangalore, India and my undergraduate studies has led to a strong inclination towards computer networking.
