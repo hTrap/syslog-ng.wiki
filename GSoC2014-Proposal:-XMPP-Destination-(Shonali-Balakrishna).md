@@ -50,11 +50,11 @@ Why Libstrophe?
 Libstrophe is a lightweight XMPP client library written in C. It has minimal dependencies and is configurable for various environments. It runs well on both Linux, Unix, and Windows based platforms. Its goals are usable quickly, well documented and reliable. While most XMPP libraries and implementations are focused on chat-based applications, Libstrophe takes a grander view. It has been used to implement real-time games, notification systems, search engines, as well as traditional instant messaging. The implementations are production ready, well documented, easy to use, and easy to extend. Since we intend to use XMPP in syslog as essentially a notification system, and since syslog has its own event loop, this library is most suited for this project among the options available, as it allows for such a custom implementation and is fairly integrable with syslog.
 Since syslog has its own event loops, xmpp_run_once() can be called from there and then can respond and react to events as they come in.
 These functions manage the Strophe event loop:
-void     xmpp_run_once (xmpp_ctx_t *ctx, const unsigned long timeout)
+1. void     xmpp_run_once (xmpp_ctx_t *ctx, const unsigned long timeout)
             Run the event loop once.
-void     xmpp_run (xmpp_ctx_t *ctx)
+2. void     xmpp_run (xmpp_ctx_t *ctx)
             Start the event loop.
-void     xmpp_stop (xmpp_ctx_t *ctx)
+3. void     xmpp_stop (xmpp_ctx_t *ctx)
             Stop the event loop. 
  
 Integration with Syslog-ng:
@@ -70,30 +70,30 @@ A simple XMPP destination to communicate with an XMPP server, and deliver messag
 An XMPP destination that also communicates with the XMPP server using the publish/subscribe model.
  
 **Timeline and Schedule**
-*  	Community bonding period
+*  	Community bonding period:
   	a. Getting familiar with the mentors.
   	b. Studying the Libstrophe library and the syslog source code, writing sample code
   	c. Discussing the ways of implementation with mentor.
-*  	19th May - 1st June
+*  	19th May - 1st June:
   	a. Develop a simple XMPP client using Libstrophe. 
   	b. Develop a XMPP server for testing. 
   	c. Set up a working environment.
-* 	2nd - 23th June
+* 	2nd - 23th June:
   	a. Write code for xmpp connection handlers for each part/module of syslog event loop.
-* 	23th – 27th June
+* 	23th – 27th June:
   	Mid Term evaluations
-* 	28th June - 13th July
+* 	28th June - 13th July:
   	a. Write test cases and comprehensively test the code written
-* 	14th - 27th July
+* 	14th - 27th July:
  	a. Buffer/Nice to have (Write code for publish/subscribe model)
-* 	28th July - 10th Aug
+* 	28th July - 10th Aug:
  	a. Buffer/Nice to have (Implement and test publish/subscribe model)
-* 	11th – 18th Aug
+* 	11th – 18th Aug:
   	a. Look for bugs in the code, tests, code samples, evaluation
   	b. Start wrapping it up for merging
   	c. Write documentation
   	d. Code submission
-* 	18th – 22nd Aug
+* 	18th – 22nd Aug:
  	Final Evaluation
  
 **Academic & Industry experience**
