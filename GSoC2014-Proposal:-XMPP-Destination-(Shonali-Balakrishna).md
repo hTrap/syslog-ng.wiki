@@ -1,14 +1,14 @@
-•	Name: Shonali Balakrishna
-•	Date of birth: 02-02-1990
-•	Sex: Female
-•	Nationality: Indian
-•	Email: shon.balakrishna@gmail.com
-•	Location: Bangalore, India
-•	University: TU Delft
-•	Major: Electrical Engineering (Telecommunications and Sensing Systems)
-•	Year of Graduation : 2016
-•	Degree: Master of Science
-•	Phone number: +919036083277
+* 	Name: Shonali Balakrishna
+* 	Date of birth: 02-02-1990
+* 	Sex: Female
+* 	Nationality: Indian
+* 	Email: shon.balakrishna@gmail.com
+* 	Location: Bangalore, India
+* 	University: TU Delft
+* 	Major: Electrical Engineering (Telecommunications and Sensing Systems)
+* 	Year of Graduation : 2016
+* 	Degree: Master of Science
+* 	Phone number: +919036083277
  
 **Project Proposal**
 The goal of this project is to deliver an XMPP destination which pushes log messages as XMPP messages to XMPP servers. This will be achieved in two parts – firstly, with a simple message push model and secondly, with publish/subscribe model. The Libstrophe library will be used to achieve the same. The Libstrophe library is well documented, easy to use, easy to extend and has minimum dependencies, is configurable on various environments. It is reasonably easy to integrate with syslog-ng as well.
@@ -30,6 +30,8 @@ The process whereby a client connects to a server, exchanges XML stanzas, and en
 7. Exchange an unbounded number of XML stanzas with other entities on the network.
 8. Close the XML stream.
 9. Close the TCP connection
+
+
  
 The general flow of a client request:
 1. A client opens a socket to the server.
@@ -87,7 +89,7 @@ An XMPP destination that also communicates with the XMPP server using the publis
 6.	14th - 27th July
 •	Buffer/Nice to have (Write code for publish/subscribe model)
 7.	28th July - 10th Aug
-•	Buffer/Nice to have (Implement and test publish/subscribe model code)
+•	Buffer/Nice to have (Implement and test publish/subscribe model)
 8.	11th – 18th Aug
 •	Look for bugs in the code, tests, code samples, evaluation
 •	Start wrapping it up for merging
@@ -95,6 +97,9 @@ An XMPP destination that also communicates with the XMPP server using the publis
 •	Code submission
 9.	18th – 22nd Aug
 •	Final Evaluation
+
+
+
  
 **Academic & Industry experience**
 I will be starting graduate study at TU Delft this fall (Sept 2014) in Electrical Engineering (Telecommunications and Sensing Systems) (2014-2016(expected)). I hold an undergraduate Bachelor of Engineering degree in Electronics and Telecommunication Engineering (2008-2012) from PES Institute of Technology, Bangalore, India and my undergraduate studies has led to a strong inclination towards computer networking.
