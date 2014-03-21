@@ -72,30 +72,30 @@ A simple XMPP destination to communicate with an XMPP server, and deliver messag
 An XMPP destination that also communicates with the XMPP server using the publish/subscribe model.
  
 **Timeline and Schedule**
-1. 	Community bonding period
- 	Getting familiar with the mentors.
- 	Studying the Libstrophe library and the syslog source code, writing sample code
- 	Discussing the ways of implementation with mentor.
-2. 	19th May - 1st June
- 	Develop a simple XMPP client using Libstrophe. 
- 	Develop a XMPP server for testing. 
- 	Set up a working environment.
-3.	2nd - 23th June
- 	Write code for xmpp connection handlers for each part/module of syslog event loop.
-4.	23th – 27th June
- 	Mid Term evaluations
-5.	28th June - 13th July
- 	Write test cases and comprehensively test the code written
-6.	14th - 27th July
+*  	Community bonding period
+  	Getting familiar with the mentors.
+  	Studying the Libstrophe library and the syslog source code, writing sample code
+  	Discussing the ways of implementation with mentor.
+*  	19th May - 1st June
+  	Develop a simple XMPP client using Libstrophe. 
+  	Develop a XMPP server for testing. 
+  	Set up a working environment.
+* 	2nd - 23th June
+  	Write code for xmpp connection handlers for each part/module of syslog event loop.
+* 	23th – 27th June
+  	Mid Term evaluations
+* 	28th June - 13th July
+  	Write test cases and comprehensively test the code written
+* 	14th - 27th July
  	Buffer/Nice to have (Write code for publish/subscribe model)
-7.	28th July - 10th Aug
+* 	28th July - 10th Aug
  	Buffer/Nice to have (Implement and test publish/subscribe model)
-8.	11th – 18th Aug
- 	Look for bugs in the code, tests, code samples, evaluation
- 	Start wrapping it up for merging
- 	Write documentation
- 	Code submission
-9.	18th – 22nd Aug
+* 	11th – 18th Aug
+  	Look for bugs in the code, tests, code samples, evaluation
+  	Start wrapping it up for merging
+  	Write documentation
+  	Code submission
+* 	18th – 22nd Aug
  	Final Evaluation
  
 **Academic & Industry experience**
