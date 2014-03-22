@@ -22,18 +22,15 @@ A destination is where a log message is sent if the filtering rules match. Simil
 
 ### Current Type Hinting Support in Syslog-ng
 
-Earlier logging used to be simple writing of strings to the logging destination. However, now as these destinations listed above support numerous data types besides string, it just makes sense to make full use of this availability of multiple data type options. Hence, the concept of type hinting was introduced in syslog-ng, which enabled the passing templates, annotated with type hints, to some destinations and template functions wherever multiple data types were supported, for the destination driver to optimally use them.
+Earlier logging used to be simple writing of strings to the logging destination. However, now as many of the destinations listed above support numerous data types besides string, it just makes sense to make full use of this availability of multiple data type options. Hence, the concept of type hinting was introduced in syslog-ng, which enabled the passing templates, annotated with type hints, to some destinations and template functions wherever multiple data types were supported, for the destination driver to optimally use them.
 
 At present, type hinting features are implemented for the mongodb() destination and the $(format-json) template. They are present in the /modules/afmongodb/afmongo.c and /modules/json/format-json.c files respectively. The primary code for type hinting is present in lib/type-hinting.* files.
 
 The syntax to add hints is fairly simple; we simple wrap the template with the hinted data type as key-value pair:
 
 `mongodb(`
-
  `value-pairs(pair("date", datetime("$UNIXDATE"))`
-
              `pair("pid", int64("$PID")))`
-
 `);`
 
 The types that are supported for type hinting at present are: boolean (anything starting with 't' or 'T' or 1 : TRUE, anything starting with 'f' or 'F' or 0 : FALSE), string, literal, int32 (common int), int64, datetime(only UNIX timestamps are supported for time hinting as of now, anything else results in casting error).
