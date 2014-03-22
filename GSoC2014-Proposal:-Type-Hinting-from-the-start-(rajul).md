@@ -36,7 +36,7 @@ The syntax to add hints is fairly simple; we simple wrap the template with the h
 The types that are supported for type hinting at present are: boolean (anything starting with 't' or 'T' or 1 : TRUE, anything starting with 'f' or 'F' or 0 : FALSE), string, literal, int32 (common int), int64, datetime(only UNIX timestamps are supported for time hinting as of now, anything else results in casting error).
 
 In case of type casting failures, it is possible to specify the actions as one of the three. All of these properties may also be specified to work silently:
-<pre>
+<pre while-space:"pre-wrap">
 •         syslog-ng can drop the whole message
 •         drop the property (the syslog-ng application converts every message it receives to a set of name-value pairs called properties)
 •         fall back to string.
