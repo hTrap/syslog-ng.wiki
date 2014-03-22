@@ -38,7 +38,9 @@ The types that are supported for type hinting at present are: boolean (anything 
 In case of type casting failures, it is possible to specify the actions as one of the three. All of these properties may also be specified to work silently:
 
 •         syslog-ng can drop the whole message
+
 •         drop the property (the syslog-ng application converts every message it receives to a set of name-value pairs called properties)
+
 •         fall back to string.
 <pre>
 options {
@@ -52,7 +54,7 @@ Similarly, the property is used by $(format-json) too:
 
 This feature enables us to store non-string values with their proper types.
 
- ## Project Idea and Design      
+## Project Idea and Design      
 
 Syslog-ng has the ability to directly log to SQL databases, TLS-encrypted message queues, and also has the ability to modify the content of log messages, that is parse and identify messages based on a pattern database. It can also correlate log messages to identify events, serving as a log analysing engine at the same as serving as the log daemon.
 
