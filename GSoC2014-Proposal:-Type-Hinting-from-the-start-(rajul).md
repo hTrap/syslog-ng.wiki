@@ -14,32 +14,11 @@ Syslog-ng has support for various logging destinations, like data stores and mes
 
 ### Syslog-ng Sources
 
-The various sources from where syslog-ng gets its log messages
-
-1. Collecting internal messages
-2. Collecting messages from text files
-3. Collecting messages from named pipes
-4. Collecting process accounting logs on Linux
-5. Receiving messages from external applications
-6. Collecting messages on Sun Solaris
-7. Collecting messages using the IETF syslog protocol
-8. Collecting the system-specific log messages of a platform
-9. Collecting messages from remote hosts using the BSD syslog protocol
-10. Collecting messages from UNIX domain sockets
+Syslog-ng gets its log messages from various sources: Collecting internal messages, from text files, named pipes, process accounting logs on Linux, from external applications, on Sun Solaris, using the IETF syslog protocol, the system-specific log messages of a platform, from remote hosts using the BSD syslog protocol, from UNIX domain sockets.
 
 ### Syslog-ng destinations
 
-A destination is where a log message is sent if the filtering rules match. Similarly to sources, destinations consist of one or more drivers, each defining where and how messages are sent.
-
-1. Storing messages in plain-text files
-2. Storing messages in a MongoDB database
-3. Sending messages to named pipes
-4. Sending messages to external applications
-5. Storing messages in an SQL database
-6. Sending messages to a remote logserver using the IETF-syslog protocol
-7. Sending messages to a remote logserver using the legacy BSD-syslog protocol
-8. Sending messages to UNIX domain sockets
-9. Sending messages to a user terminal — usertty() destination
+A destination is where a log message is sent if the filtering rules match. Similarly to sources, destinations consist of one or more drivers, each defining where and how messages are sent: Storing messages in plain-text files, a MongoDB database, to named pipes, to external applications, in an SQL database, to a remote logserver using the IETF-syslog protocol, to a remote logserver using the legacy BSD-syslog protocol, to UNIX domain sockets, to a user terminal — usertty() destination
 
 ### Current Type Hinting Support in Syslog-ng
 
