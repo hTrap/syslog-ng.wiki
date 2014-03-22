@@ -127,16 +127,16 @@ Depending on the data type at hand different types of field specific validations
 
  ### Different types of checks:
 
-        Allowed character checks Checks that ascertain that only expected characters are present in a field.
-        Check digits Used for numerical data.
-        Data type checks Checks the data type of the input
-        Format or picture check Checks that the data is in a specified format (template). Regular expressions should be considered for this type of validation.
-        Length check checks the data isn't too short or too long
-        Limit check Unlike range checks, data are checked for one limit only, upper OR lower
-        Logic check Checks that an input does not yield a logical error,
-        Presence check Checks that important data is actually present and have not been missed out
-        Range check Checks that the data lie within a specified range of values
-        Table Look Up Check A table look up check takes the entered data item and compares it to a valid list of entries
+        Allowed character checks | Checks that ascertain that only expected characters are present in a field.
+        Check digits | Used for numerical data.
+        Data type checks | Checks the data type of the input
+        Format or picture check | Checks that the data is in a specified format (template). Regular expressions should be considered for this type of validation.
+        Length check | Checks the data isn't too short or too long
+        Limit check | Unlike range checks, data are checked for one limit only, upper OR lower
+        Logic check | Checks that an input does not yield a logical error,
+        Presence check | Checks that important data is actually present and have not been missed out
+        Range check | Checks that the data lie within a specified range of values
+        Table Look Up | Check A table look up check takes the entered data item and compares it to a valid list of entries
 
  Field types already existing for Type Hinting
 
