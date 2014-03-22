@@ -60,7 +60,7 @@ Syslog-ng has the ability to directly log to SQL databases, TLS-encrypted messag
 
 Syslog-ng Object Definitions in configuration files
 
-<pre white-space="pre-wrap">
+<pre>
 Object definitions (also called statements) in syslog-ng configuration files have the following syntax:
 
     object_type object_id {<options>};
