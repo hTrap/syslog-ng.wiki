@@ -73,9 +73,7 @@ Object definitions (also called statements) in syslog-ng configuration files hav
        template_escape(no);
    };
 
-We may want to specify the desired type for the various 
-values and then pass them to the destination specified by 
-the token.
+We may want to specify the desired type for the various values and then pass them to the destination specified by the token.
 </pre>
 
 ### Type Hinting
