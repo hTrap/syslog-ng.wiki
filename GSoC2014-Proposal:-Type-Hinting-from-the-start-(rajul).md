@@ -60,23 +60,23 @@ Syslog-ng has the ability to directly log to SQL databases, TLS-encrypted messag
 
 Syslog-ng Object Definitions in configuration files
 
+<pre>
 Object definitions (also called statements) in syslog-ng configuration files have the following syntax:
 
- object_type object_id {<options>};
-
+    object_type object_id {<options>};
+         
  Type of the object: One of source, destination, log, filter, parser, rewrite rule, or template.
-
  For example for a template:
 
- template demoTemplate {
-
-template("TOKEN_HERE $ISODATE $HOST $MSG\n"); 
- template_escape(no); 
-};
+   template demoTemplate {
+       template("TOKEN_HERE $ISODATE $HOST $MSG\n"); 
+       template_escape(no);
+   };
 
 We may want to specify the desired type for the various 
 values and then pass them to the destination specified by 
 the token.
+</pre>
 
 ### Type Hinting
 
