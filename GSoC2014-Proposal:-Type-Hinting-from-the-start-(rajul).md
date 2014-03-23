@@ -185,6 +185,15 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ## Brief Timeline
 
+| Contact Field        | Details |
+| ------------- |:-------------:|
+| **21 April to 19 May** | * Community Bonding period * Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng |
+| E-mail | rajul.iitkgp@gmail.com |
+| IRC | rajul@freenode.net |
+| Instant Messaging | GTalk: rajul09@gmail.com |
+| Phone Number | +91 80166 17078 |
+| Physical Address | A – 270, L.I.G., Govindpur Colony, Allahabad, Uttar Pradesh – 211004 India |
+
 **21 April to 19 May**
 * Community Bonding period
 * Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng
