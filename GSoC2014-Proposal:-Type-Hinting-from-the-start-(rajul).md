@@ -234,6 +234,13 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ### Contact information
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
 | ------------- |:-------------:|
 | Name | Rajul |
 | E-mail |rajul.iitkgp@gmail.com |
