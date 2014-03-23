@@ -239,54 +239,52 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ## Brief Timeline
 
-|| :21 April to 19 May: |
-
-
-| Community Bonding period |
-| Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng |
+:21 April to 19 May:
+* Community Bonding period
+* Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng
 
 :19 May to 31 May:
-Comprehensively Study and document the area in the codebase that need to be overhauled to teach sources to set the hint themselves, and push that hint through the whole of syslog-ng
+* Comprehensively Study and document the area in the codebase that need to be overhauled to teach sources to set the hint themselves, and push that hint through the whole of syslog-ng
 
 :1 June to  10 June:
-Enhance the LogMessage object to include type hints to develop functionalities to set type hints at source/parser itself
+* Enhance the LogMessage object to include type hints to develop functionalities to set type hints at source/parser itself
 
 :11 June to 14 June:
-Implement Priority table to deal with conflicts when a template in LogMessage has values of more than one data type, to convert them all to one data type
+* Implement Priority table to deal with conflicts when a template in LogMessage has values of more than one data type, to convert them all to one data type
 
 :15 June to 22 June:
-Implement type validation and casting error failure mechanisms
+* Implement type validation and casting error failure mechanisms
 
 :23 June to 27 June:
-Mid-Term Evaluation
+* Mid-Term Evaluation
 
 :28 June to 3 July:
-Improve PatternDB to support type-hints
+* Improve PatternDB to support type-hints
 
 :4 July to 5 July:
-Improve JSON parser to enable it to set type-hints
+* Improve JSON parser to enable it to set type-hints
 
 :6 July to 12 July:
-Look into adding the support for Include type-hinting support for more data types and also implement user-defined type hinting facility for destinations that support it.
+* Look into adding the support for Include type-hinting support for more data types and also implement user-defined type hinting facility for destinations that support it.
 
 :13 July to 19 July:
-Implement type validation and casting error handling mechanisms for newly added types
+* Implement type validation and casting error handling mechanisms for newly added types
 
 :20 July to 27 July:
-Buffer time for final catch-up on any left-over work before testing begins
+* Buffer time for final catch-up on any left-over work before testing begins
 
 :28 July to 3 August:
-Write test cases and comprehensively test the code I develop by developing unit tests
+* Write test cases and comprehensively test the code I develop by developing unit tests
 
 :4 August to 10 August:
-Document my work developing both developer and user guides
-Integrate the code into the mainline code branch
+* Document my work developing both developer and user guides
+* Integrate the code into the mainline code branch
 
 :11 August to 18 August:
-BUFFER TIME
+* BUFFER TIME
 
 :18 August to 22 August:
-Final Evaluation
+* Final Evaluation
 
 ### Contact information
 Name                                       :           Rajul
