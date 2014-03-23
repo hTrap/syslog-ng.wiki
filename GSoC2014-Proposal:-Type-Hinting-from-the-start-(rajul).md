@@ -244,16 +244,6 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 * Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng |
 
 
-| ------------- |:-------------:|
-| boolean | Return TRUE for "1", anything starting with "t" or "T". FALSE is returned for "0", anything starting with "f" or "F". NULL is returned for all non-boolean values. |
-| string and literals | Length checks, Allowed character checks, Presence checks, Table Look-up checks |
-| int32 and int64 | range checks, limit checks, logic checks, check digits, data type checks, table look-up checks |
-| date | range checks, limit checks, table look-up checks, Format or picture check |
-
-
-
-
-
 :19 May to 31 May:
 * Comprehensively Study and document the area in the codebase that need to be overhauled to teach sources to set the hint themselves, and push that hint through the whole of syslog-ng
 
