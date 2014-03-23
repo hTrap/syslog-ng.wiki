@@ -233,37 +233,12 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 * Final Evaluation
 
 ### Contact information
-Name                                       :           Rajul
 
- 
-
-E-mail                                      :           rajul.iitkgp@gmail.com           (preferred)
-
-                                                            rajul09@googlemail.com
-
-                                                            rajul09@yahoo.com
-
- 
-
-Instant Messaging                   :           Google Talk                 rajul09@googlemail.com
-
-                                                            Yahoo Messenger        rajul09@yahoo.com
-
- 
-
-Phone Number                                    :           +91 80166 17078
-
- 
-
-Backup contact                                   :           1. +91 93350 49971
-
-                                                            2. +91 532 2541007
-
-(The above are my father's personal phone number and my home's landline number respectively who can be contacted in a highly unlikely event of my going missing) 
-
-Physical Address
-
-A – 270, L.I.G., Govindpur Colony, Allahabad, Uttar Pradesh – 211004 India 
+| Name        | Rajul           |
+| E-mail |rajul.iitkgp@gmail.com|
+| Instant Messaging | GTalk: rajul09@gmail.com |
+| Phone Number      | +91 80166 17078      |
+| Physical Address | A – 270, L.I.G., Govindpur Colony, Allahabad, Uttar Pradesh – 211004 India |
 
 ### My past work experience:
 
