@@ -156,12 +156,10 @@ In case of casting errors, it is possible to specify the actions as one of the t
         drop the property (the syslog-ng application converts every message it receives to a set of name-value pairs called properties)
         fall back to string.
 
- A feature that can facilitate failure mechanisms:
+_**A feature that can facilitate failure mechanisms:**_
+We can implement functionality to specify criticality (severity level) of a particular property along side its type hint. The specifying of criticality will be optional and will default to lowest severity level. Based on that criticality we can make decisions about what actions need to be taken.
 
- We can implement functionality to specify criticality (severity level) of a particular property along side its type hint. The specifying of criticality will be optional and will default to lowest severity level. Based on that criticality we can make decisions about what actions need to be taken.
-
- Options that can specified along side type-hinting
-
+Options that can specified along side type-hinting
 * Ability to specify specifically the type of a value or a near about type, for example, we can specify keep whatever int-looking (to encompass all types of integers), that'd be an option or restrict the type of different ints (signed/unsigned, how big, etc)
 * We can implement functionality for a boolean, to specify what values map to True, and what map to False, and what map to NULL
 * For string we can have implement options to specify, limits on the string length, the words in the string, characters, etc.
@@ -169,8 +167,7 @@ In case of casting errors, it is possible to specify the actions as one of the t
 * Ability to specify criticality (severity level) of a particular property along side its type hint. The specifying of criticality will be optional and will default to lowest severity level. Based on that criticality we can make decisions about what actions need to be taken.
 * All the above functionalities can be specified for separate values or can be placed in a main configuration file to apply to all values.
 
- So, additional failing mechanisms that can be implemented beside the ones stated above:
-
+So, additional failing mechanisms that can be implemented beside the ones stated above:
 * boolean values : we can log NULL value if the passed value translates to neither True or False
 * int values, if int32 casting fails, we can try casting to int64 before dropping to string
 * Take any of the the existing three actions with a log message being logged specifying that casting failed, with the logging level based on the criticality of field
