@@ -310,9 +310,7 @@ As far as I can as I can anticipate, I shall be having all the time to myself to
 I hereby thank Mr. Gergely Nagy and Mr. Viktor Tusa, who gave me extremely valuable suggestion that enabled me to come up with this proposal. 
 
 ### References:
-
-<pre>
-    https://github.com/balabit/syslog-ng/wiki/GSoC2014-idea-&-project-list#wiki-type-hinting-from-the-start
-    http://asylum.madhouse-project.org/blog/2013/09/05/what-is-cooking-in-syslog-ng-3.5/#f:type-hinting
-    http://www.balabit.com/sites/default/files/documents/syslog-ng-ose-3.3-guides/en/syslog-ng-ose-v3.3-guide-admin-en/html/index.html
-</pre>
+* https://github.com/balabit/syslog-ng/wiki/GSoC2014-idea-&-project-list#wiki-type-hinting-from-the-start
+* http://asylum.madhouse-project.org/blog/2013/09/05/what-is-cooking-in-syslog-ng-3.5/#f:type-hinting
+* http://www.balabit.com/sites/default/files/documents/syslog-ng-ose-3.3-guides/en/syslog-ng-ose-v3.3-guide-admin-en/html/index.html
+* http://en.wikipedia.org/wiki/Data_validation
