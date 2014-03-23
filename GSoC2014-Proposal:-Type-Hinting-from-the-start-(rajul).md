@@ -116,11 +116,11 @@ The level of Data validation of a field will be based on two criteria:
 
 Depending on the data type at hand different types of field specific validations can be made available for different purposes. The different techniques and what kind of data they apply to and how to effectively use them.
 
-        Range Validation: This usually applies to numeric values or even dates. They perform a test to make sure that a value entered is within a range of specific values. Note that this could apply to characters as well.
-        Lookup Validation: Typically, this type of validation is done when a value entered needs to be compared to a list of possible values.
-        Masked Input Validation: Examples like an email address, URL, IP address, all have one thing in common, they have a specific Input pattern that should be respected when entered and when read to assure that the right information is read from the source and written to destination.
+| Range Validation: | This usually applies to numeric values or even dates. They perform a test to make sure that a value entered is within a range of specific values. Note that this could apply to characters as well. |
+| Lookup Validation: | Typically, this type of validation is done when a value entered needs to be compared to a list of possible values. |
+| Masked Input Validation: | Examples like an email address, URL, IP address, all have one thing in common, they have a specific Input pattern that should be respected when entered and when read to assure that the right information is read from the source and written to destination. | 
 
- ### Different types of checks:
+### Different types of checks:
 
 | Check        | Description |
 | ------------- |:-------------:|
