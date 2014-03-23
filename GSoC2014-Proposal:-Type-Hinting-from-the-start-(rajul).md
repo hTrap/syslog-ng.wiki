@@ -12,11 +12,9 @@ With Type hinting, logging becomes self-defining and self-documenting and the pa
 
 Syslog-ng has support for various logging destinations, like data stores and message queues, for example, SQL, MongoDB, JSON, AMPQ etc.
 
-### Syslog-ng Sources
+### Syslog-ng Sources and Destinationss
 
 Syslog-ng collects its log messages from various sources: internal messages, text files, named pipes, process accounting logs on Linux, external applications, on Sun Solaris, the IETF syslog protocol, the system-specific log messages of a platform, remote hosts using the BSD syslog protocol, UNIX domain sockets.
-
-### Syslog-ng destinations
 
 A destination is where a log message is sent if the filtering rules match. Similarly to sources, destinations consist of one or more drivers, each defining where and how messages are sent. Syslog-ng can store messages in a number of destinations plain-text files, a MongoDB database, named pipes, external applications, a SQL database, a remote logserver using the IETF-syslog protocol, a remote logserver using the legacy BSD-syslog protocol, UNIX domain sockets, a user terminal — usertty() destination
 
