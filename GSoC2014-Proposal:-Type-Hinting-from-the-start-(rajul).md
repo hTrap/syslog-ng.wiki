@@ -104,15 +104,13 @@ b.      However, we can deal with these cases like $FOO $BAR , we can specify a 
 Data validation is about having valid data for a given type of variable. Data validation is making sure that all data (whether user input variables, read from file or read from a database) are valid for their intended data types and stay valid throughout the application that is driving this data.
 
 The level of Data validation of a field will be based on two criteria:
+* degree of importance (can be specified alongside the type hint. Default to least critical)
+* actual type of the data
 
-        it's degree of importance (can be specified alongside the type hint. Default to least critical)
-        the actual type of the data
-
- Different levels of validation required in syslog-ng
-
-        Log Template (Field) Level Validation
-        Log Message Level Validation
-        Data Saving Validation: This type of validation is performed at the routine that will be performing the actual logging of the information to the file or database record or some other destination.
+Different levels of validation required in syslog-ng
+* Log Template (Field) Level Validation
+* Log Message Level Validation
+* Data Saving Validation: This type of validation is performed at the routine that will be performing the actual logging of the information to the file or database record or some other destination.
 
 Depending on the data type at hand different types of field specific validations can be made available for different purposes. The different techniques and what kind of data they apply to and how to effectively use them.
 
