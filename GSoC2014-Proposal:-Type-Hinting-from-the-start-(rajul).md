@@ -126,7 +126,8 @@ Depending on the data type at hand different types of field specific validations
         Masked Input Validation: Examples like an email address, URL, IP address, all have one thing in common, they have a specific Input pattern that should be respected when entered and when read to assure that the right information is read from the source and written to destination.
 
  ### Different types of checks:
-
+        | Check | Description |
+        | ------| ----------- |
         | Allowed character checks | Ascertains that only expected characters are present in a field. |
         | Check digits | Used for numerical data. |
         | Data type checks | Checks the data type of the input |
