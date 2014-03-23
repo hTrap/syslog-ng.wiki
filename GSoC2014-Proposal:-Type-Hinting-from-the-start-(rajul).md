@@ -49,22 +49,8 @@ This feature enables us to store non-string values with their proper types.
 
 Syslog-ng has the ability to directly log to SQL databases, TLS-encrypted message queues, and also has the ability to modify the content of log messages, that is parse and identify messages based on a pattern database. It can also correlate log messages to identify events, serving as a log analysing engine at the same as serving as the log daemon.
 
-Object definitions (also called statements) in syslog-ng configuration files have the following syntax:
-
-   `object_type object_id {<options>};`
-         
-Type of the object: One of source, destination, log, filter, parser, rewrite rule, or template.
-For example for a template:
-
-<pre>
-   template demoTemplate {
-       template("TOKEN_HERE $ISODATE $HOST $MSG\n"); 
-       template_escape(no);
-   };
-</pre>
-
-We may want to specify the desired type for the various values and then pass them to the destination specified by the token.
-
+Object definitions (also called statements and can be one of source, destination, log, filter, parser, rewrite rule, or template) in syslog-ng configuration files have the following syntax: `object_type object_id {<options>};`
+        
 ### Type Hinting
 
 Type Hinting was introduced in syslog-ng for a number of destinations and template functions (MongoDB and $(format-json)), making it possible to utilize these destination's ability to store various data types besides strings and storing the values from the log messages in their original data types making them more cost effective and proper.
