@@ -150,13 +150,11 @@ So, additional failing mechanisms that can be implemented beside the ones stated
 
 ## Project Deliverables
 
-1.    Support in the core of syslog-ng for type hinting settable by sources and parsers.
-
-| Do away with the need of specifying data types of all values everytime we are logging to some destination and these values should be internally marked with their hinted data types |
-| This can be achieved by implementing type hinting facility in the LogMessage object itself, as is described above in the Project Idea and Design section |
-| And when they are passed to the destination driver, it can act on these values in whatever way it wants. That is, we still want to be able to override the type hints set by sources. For example, if I have a $PID which is marked int, we may want to store that as a string for whatever reason, so string($PID) should override the type-hint there |
-
-•         Also, if a template in LogMessage has values of more than one data type, we need to implement a priority table dealing with it to convert them all to one data type
+1. Support in the core of syslog-ng for type hinting settable by sources and parsers.
+  * Do away with the need of specifying data types of all values everytime we are logging to some destination and these values should be internally marked with their hinted data types
+  * This can be achieved by implementing type hinting facility in the LogMessage object itself, as is described above in the Project Idea and Design section
+  * And when they are passed to the destination driver, it can act on these values in whatever way it wants. That is, we still want to be able to override the type hints set by sources. For example, if I have a $PID which is marked int, we may want to store that as a string for whatever reason, so string($PID) should override the type-hint there
+  * Also, if a template in LogMessage has values of more than one data type, we need to implement a priority table dealing with it to convert them all to one data type
 
 2.    Type hints set by sources and parsers flow through the program, and need not be set on the destination side.
 
