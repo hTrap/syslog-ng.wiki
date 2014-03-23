@@ -151,10 +151,9 @@ Various examples of Type Validation checks on them that can be performed on alre
 ### Casting Failure Mechanism Enhancement (in case of casting error)
 
 In case of casting errors, it is possible to specify the actions as one of the three. All of these properties may also be specified to work silently:
-
-        syslog-ng can drop the whole message
-        drop the property (the syslog-ng application converts every message it receives to a set of name-value pairs called properties)
-        fall back to string.
+* syslog-ng can drop the whole message
+* drop the property (the syslog-ng application converts every message it receives to a set of name-value pairs called properties)
+* fall back to string.
 
 _**A feature that can facilitate failure mechanisms:**_
 We can implement functionality to specify criticality (severity level) of a particular property along side its type hint. The specifying of criticality will be optional and will default to lowest severity level. Based on that criticality we can make decisions about what actions need to be taken.
