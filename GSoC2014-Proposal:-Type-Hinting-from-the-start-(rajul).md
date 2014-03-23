@@ -234,7 +234,15 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ### Contact information
 
-| ### Contact information |
+--------------------------------------------------
+| No | Sadly        | There is none              |
+--------------------------------------------------
+| Except this, which is a poor alternative       |
+--------------------------------------------------
+| There really      | should be one              |
+--------------------------------------------------
+
+|A|B|
 | ------------- |:-------------:|
 | Name        | Rajul           |
 | E-mail | rajul.iitkgp@gmail.com |
