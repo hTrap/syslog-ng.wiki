@@ -162,21 +162,21 @@ In case of casting errors, it is possible to specify the actions as one of the t
 
  Options that can specified along side type-hinting
 
-        Ability to specify specifically the type of a value or a near about type, for example, we can specify keep whatever int-looking (to encompass all types of integers), that'd be an option or restrict the type of different ints (signed/unsigned, how big, etc)
-        We can implement functionality for a boolean, to specify what values map to True, and what map to False, and what map to NULL
-        For string we can have implement options to specify, limits on the string length, the words in the string, characters, etc.
-        For integers, dates we can have functionality to specify range within which the values must lie
-        Ability to specify criticality (severity level) of a particular property along side its type hint. The specifying of criticality will be optional and will default to lowest severity level. Based on that criticality we can make decisions about what actions need to be taken.
-        All the above functionalities can be specified for separate values or can be placed in a main configuration file to apply to all values.
+* Ability to specify specifically the type of a value or a near about type, for example, we can specify keep whatever int-looking (to encompass all types of integers), that'd be an option or restrict the type of different ints (signed/unsigned, how big, etc)
+* We can implement functionality for a boolean, to specify what values map to True, and what map to False, and what map to NULL
+* For string we can have implement options to specify, limits on the string length, the words in the string, characters, etc.
+* For integers, dates we can have functionality to specify range within which the values must lie
+* Ability to specify criticality (severity level) of a particular property along side its type hint. The specifying of criticality will be optional and will default to lowest severity level. Based on that criticality we can make decisions about what actions need to be taken.
+* All the above functionalities can be specified for separate values or can be placed in a main configuration file to apply to all values.
 
  So, additional failing mechanisms that can be implemented beside the ones stated above:
 
-        In case of boolean values we can log NULL value if the passed value translates to neither True or False
-        In case on int values, if int32 casting fails, we can try casting to int64 before dropping to string
-        Take any of the the existing three actions with a log message being logged specifying that casting failed, with the logging level based on the criticality of field
-        If data marked as non-critical level, fall to string and pass the data to destination unchanged, but take advisory actions and send a message to the source actor indicating those validation issues that were encountered.
-        If data marked critical, drop the property or drop the entire message based on the critical level of property, and send a message to the source to make a change that brings the data into compliance
-        Give an option of verification, which when enabled, the source actor is asked to verify that this data is what they would really want to enter, in the light of a suggestion to the contrary. Here, the check step suggests an alternative. The source has the option of accepting the recommendation or keeping their version.
+* boolean values : we can log NULL value if the passed value translates to neither True or False
+* int values, if int32 casting fails, we can try casting to int64 before dropping to string
+* Take any of the the existing three actions with a log message being logged specifying that casting failed, with the logging level based on the criticality of field
+* If data marked as non-critical level, fall to string and pass the data to destination unchanged, but take advisory actions and send a message to the source actor indicating those validation issues that were encountered.
+* If data marked critical, drop the property or drop the entire message based on the critical level of property, and send a message to the source to make a change that brings the data into compliance
+* Give an option of verification, which when enabled, the source actor is asked to verify that this data is what they would really want to enter, in the light of a suggestion to the contrary. Here, the check step suggests an alternative. The source has the option of accepting the recommendation or keeping their version.
 
 ## Project Deliverables
 
