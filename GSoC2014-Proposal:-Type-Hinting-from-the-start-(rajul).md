@@ -233,7 +233,7 @@ As far as I can as I can anticipate, I shall be having all the time to myself to
 
 ### Acknowledgement:
 
-I hereby thank Mr. Gergely Nagy Mr. Viktor Tusa and Mr. Fabien Wernli, who gave me extremely valuable suggestion that enabled me to come up with this proposal. 
+I hereby thank Mr. Gergely Nagy, Mr. Fabien Wernli and Mr. Viktor Tusa, who gave me extremely valuable suggestion that enabled me to come up with this proposal. 
 
 ### References:
 * https://github.com/balabit/syslog-ng/wiki/GSoC2014-idea-&-project-list#wiki-type-hinting-from-the-start
