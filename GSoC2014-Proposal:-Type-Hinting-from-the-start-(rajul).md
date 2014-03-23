@@ -239,11 +239,9 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ## Brief Timeline
 
-21 April to 19 May:
-
-•                     Community Bonding period
-
-•                     Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng
+| 21 April to 19 May |
+| Community Bonding period |
+| Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng |
 
  
 
@@ -361,7 +359,8 @@ I hereby thank Mr. Gergely Nagy and Mr. Viktor Tusa, who gave me extremely valua
 
 ### References:
 
+<pre>
     https://github.com/balabit/syslog-ng/wiki/GSoC2014-idea-&-project-list#wiki-type-hinting-from-the-start
     http://asylum.madhouse-project.org/blog/2013/09/05/what-is-cooking-in-syslog-ng-3.5/#f:type-hinting
     http://www.balabit.com/sites/default/files/documents/syslog-ng-ose-3.3-guides/en/syslog-ng-ose-v3.3-guide-admin-en/html/index.html
-
+</pre>
