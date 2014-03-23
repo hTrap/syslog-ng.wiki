@@ -156,50 +156,30 @@ So, additional failing mechanisms that can be implemented beside the ones stated
   * And when they are passed to the destination driver, it can act on these values in whatever way it wants. That is, we still want to be able to override the type hints set by sources. For example, if I have a $PID which is marked int, we may want to store that as a string for whatever reason, so string($PID) should override the type-hint there
   * Also, if a template in LogMessage has values of more than one data type, we need to implement a priority table dealing with it to convert them all to one data type
 
-2.    Type hints set by sources and parsers flow through the program, and need not be set on the destination side.
+1. Type hints set by sources and parsers flow through the program, and need not be set on the destination side.
+  * At present, to use type hinting, we need to tell the “destination”, that we want a particular value with a different type. But this shall lead to becoming very verbose if we have more than a handful of properties that would benefit from type hinting.
+  * For example, we may need to write statements like : $(format-json PID=int($PID) DATE=datetime($UNIXTIME) ...)
+  * But, we  aim to write the same thing, without the need of explicitly passing types: int, datetime etc, as:  $(format-json( PID=$PID DATE=$UNIXTIME)
+  * And for that, the sources that make $PID and $UNIXTIME available need to be able to set a type hint.
 
-•         At present, to use type hinting, we need to tell the “destination”, that we want a particular value with a different type. But this shall lead to becoming very verbose if we have more than a handful of properties that would benefit from type hinting.
+1. Improving PatternDB to support type-hints
+  * PatternDB should also have the ability to support type hints. PatternDB segregates log message based on various patterns as in comparing the passed patterns to pre-defined patterns. PatternDB should be able to set the type hint.
+  * Once a string segment is parsed, patterndb should be able to set a type hint on that segment. For example, if we have program[1234], and patterndb can split that into "program" and "1234", where "1234" is the pid, it could set "1234" to int . This needs some syntax extension for patterndb as it can't automatically figure out the type.
+  * Also the user can tell patterndb which type is a particular segment. For example, if we write @ESTRING:program:[@@ESTRING:pid:]@ now to parse the above , if we can have if @ESTRING:program:[@@EINT:pid:]@, that shall be very much desirable.
+  * PatternDB already has a few typed parsers, so it can figure out the type of an item, if we use the proper parser. But we need a couple of new parsers and a few improvements to existing ones.
 
-•         For example, we may need to write statements like : $(format-json PID=int($PID) DATE=datetime($UNIXTIME) ...)
+1. An improved JSON parser that can set type-hints
+  * An improved JSON parser that can set type-hints, meaning, that json-parser should have the ability to set the type-hints on LogMessage objects.
+  * For example, if we have {"foo":1} coming in. Currently, that stores the 1 as a string: "1", with no type hint. Once sources/parsers can set type hints, json-parser could store the type hint there too, that it is an int.
+  * Although the json-parser “knows” the intended type of a value, but it can't store that anywhere currently. But it should be able to so it.
 
-•         But, we  aim to write the same thing, without the need of explicitly passing types: int, datetime etc, as:  $(format-json( PID=$PID DATE=$UNIXTIME)
+1. Implement type validation and casting error failure mechanism
+  * In case of casting errors, it is possible to specify three possible actions as described in the Casting Failure Mechanism above. Implement more refined and fine-grained casting mechanisms and casting error handling
 
-•         And for that, the sources that make $PID and $UNIXTIME available need to be able to set a type hint.
-
-3.    Improving PatternDB to support type-hints
-
-•         PatternDB should also have the ability to support type hints. PatternDB segregates log message based on various patterns as in comparing the passed patterns to pre-defined patterns. PatternDB should be able to set the type hint.
-
-•         Once a string segment is parsed, patterndb should be able to set a type hint on that segment. For example, if we have program[1234], and patterndb can split that into "program" and "1234", where "1234" is the pid, it could set "1234" to int . This needs some syntax extension for patterndb as it can't automatically figure out the type.
-
-•         Also the user can tell patterndb which type is a particular segment. For example, if we write @ESTRING:program:[@@ESTRING:pid:]@ now to parse the above , if we can have if @ESTRING:program:[@@EINT:pid:]@, that shall be very much desirable.
-
-•         PatternDB already has a few typed parsers, so it can figure out the type of an item, if we use the proper parser. But we need a couple of new parsers and a few improvements to existing ones.
-
-4.    An improved JSON parser that can set type-hints
-
-•         An improved JSON parser that can set type-hints, meaning, that json-parser should have the ability to set the type-hints on LogMessage objects.
-
-•         For example, if we have {"foo":1} coming in. Currently, that stores the 1 as a string: "1", with no type hint. Once sources/parsers can set type hints, json-parser could store the type hint there too, that it is an int.
-
-•         The thing is that although the json-parser “knows” the intended type of a value, but it can't store that anywhere currently. But it should be able to so it.
-
-5.    Implement type validation and casting error failure mechanism
-
-•         In case of casting errors, it is possible to specify the actions as one of the three. All of these properties may also be specified to work silently:
-
-        syslog-ng can drop the whole message
-        drop the property (the syslog-ng application converts every message it receives to a set of name-value pairs called properties)
-        fall back to string.
-    Implement more refined and fine-grained casting mechanisms and casting error handling
-
-6.    Include type-hinting support for more data types and also implement user-defined type hinting facility for destinations that support it.
-
-•         At present, we have support for 6 basic data types. There is a need to add more data types.
-
-•         The functionality to include user-defined data types, for such drivers that support custom type definitions, may be desired. So that the user may define his desired data type there, and then can pass objects of that type to that destination marked with that custom data type that is defined for that destination.
-
-•         For example, for the Lua destination syslog-ng supports, where we can write your destination in Lua, instead of C. That is high level enough to support custom data types in a reasonable way.
+1. Include type-hinting support for more data types and also implement user-defined type hinting facility for destinations that support it.
+  * At present, we have support for 6 basic data types. There is a need to add more data types.
+  * The functionality to include user-defined data types, for such drivers that support custom type definitions, may be desired. So that the user may define his desired data type there, and then can pass objects of that type to that destination marked with that custom data type that is defined for that destination.
+  * For example, for the Lua destination syslog-ng supports, where we can write your destination in Lua, instead of C. That is high level enough to support custom data types in a reasonable way.
 
 Ultimately, we plan to achieve complete type-hinting support. For example: for all parsers, like csv parsers, or any other things which can set a value in the log message.
 
