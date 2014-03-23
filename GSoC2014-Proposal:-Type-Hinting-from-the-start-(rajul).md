@@ -49,14 +49,12 @@ This feature enables us to store non-string values with their proper types.
 
 Syslog-ng has the ability to directly log to SQL databases, TLS-encrypted message queues, and also has the ability to modify the content of log messages, that is parse and identify messages based on a pattern database. It can also correlate log messages to identify events, serving as a log analysing engine at the same as serving as the log daemon.
 
-Syslog-ng Object Definitions in configuration files
-
 Object definitions (also called statements) in syslog-ng configuration files have the following syntax:
 
    `object_type object_id {<options>};`
          
- Type of the object: One of source, destination, log, filter, parser, rewrite rule, or template.
- For example for a template:
+Type of the object: One of source, destination, log, filter, parser, rewrite rule, or template.
+For example for a template:
 
 <pre>
    template demoTemplate {
@@ -66,7 +64,6 @@ Object definitions (also called statements) in syslog-ng configuration files hav
 </pre>
 
 We may want to specify the desired type for the various values and then pass them to the destination specified by the token.
-</pre>
 
 ### Type Hinting
 
@@ -88,13 +85,10 @@ The goal of the project is to teach sources to set the hint themselves, and push
 
 ### Various ways of doing that can be:
 
-1.      The type hint will be stored along to $PID values, $UNIXTIME values, as an attribute in the LogMessage object, which needs to be expanded. LogMessage uses something called nvtable (name-value table) to store key-value pairs, and it shall be the best place to add a type hint. And then expand the LogTemplate formatting functionalities, to look at type hints within nvtable.
-
-a.       But there may be some corner cases. For example, a template like "$FOO $BAR", where $FOO has a type-hint of int, while $BAR is string. We can't type-cast the whole template to int (because type-hints need to be template-bound when they get to the destinations, but they're property-bound when they leave the parser/source and templates can reference multiple properties (or name-value pairs within the LogMessage).
-
-b.      However, we can deal with these cases like $FOO $BAR , we can specify a priority list like say if $FOO is int and $BAR is string , then treat the entire template as string hinted, for some template that has multiple data types, we can determine an overall data type based on this priority table. This is similar to automatic type conversion, like when we divide an integer by a float, the entire resulting value is converted to float.
-
-2.      Another simple way of doing it can be, for the value and type to be wrapped in a structure and then passed to the destination. And then the destination can determine the type hint and take appropriate action.
+1. The type hint will be stored along to $PID values, $UNIXTIME values, as an attribute in the LogMessage object, which needs to be expanded. LogMessage uses something called nvtable (name-value table) to store key-value pairs, and it shall be the best place to add a type hint. And then expand the LogTemplate formatting functionalities, to look at type hints within nvtable.
+* But there may be some corner cases. For example, a template like "$FOO $BAR", where $FOO has a type-hint of int, while $BAR is string. We can't type-cast the whole template to int (because type-hints need to be template-bound when they get to the destinations, but they're property-bound when they leave the parser/source and templates can reference multiple properties (or name-value pairs within the LogMessage).
+* However, we can deal with these cases like $FOO $BAR , we can specify a priority list like say if $FOO is int and $BAR is string , then treat the entire template as string hinted, for some template that has multiple data types, we can determine an overall data type based on this priority table. This is similar to automatic type conversion, like when we divide an integer by a float, the entire resulting value is converted to float.
+1. Another simple way of doing it can be, for the value and type to be wrapped in a structure and then passed to the destination. And then the destination can determine the type hint and take appropriate action.
 
 ## Data Type Validation
 
