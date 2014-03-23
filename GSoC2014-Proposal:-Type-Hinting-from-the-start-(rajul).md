@@ -144,16 +144,6 @@ Field types already existing for Type Hinting: boolean, string, literal, int32, 
 
 Various examples of Type Validation checks on them that can be performed on already existing data types hints are:
 
-| Check        | Description |
-| ------------- |:-------------:|
-| Allowed character checks | Ascertains that only expected characters are present in a field |
-| Check digits | Used for numerical data |
-| Data type checks | Checks the data type of the input |
-| Format or picture check | Checks that the data is in a specified format (template). Regular expressions should be considered for this type of validation |
-| Length check | Checks the data isn't too short or too long |
-| Limit check | Unlike range checks, data are checked for one limit only, upper OR lower |
-
-
 | Data Types        | Validation Checks |
 | ------------- |:-------------:|
 | boolean | Return TRUE for "1", anything starting with "t" or "T". FALSE is returned for "0", anything starting with "f" or "F". NULL is returned for all non-boolean values. |
