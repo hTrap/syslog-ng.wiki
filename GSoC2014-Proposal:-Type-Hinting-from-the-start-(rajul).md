@@ -240,6 +240,38 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 ## Brief Timeline
 
 
+:Community bonding period (April 21 — May 18):
+ Read the Ginga documentation and explore its class structure in order to get a preliminary sense of how its functionality might be extended via plugins. Read the pertinent documentation in ``sunpy.database`` and experiment with SunPy’s database functionality. Become proficient in programming with the Qt library by reading the documentation and trying out some smaller programs.
+
+:May 19 — May 25 (1 week):
+ Create a plan for implementing a global Ginga plugin that allows for the use of a solar world coordinate system using ``astropy.coordinates``. The Astropy coordinates package is expected to undergo a major redesign as part of APE5 (Astropy Proposal for Enhancement 5), so this part will involve figuring out these changes and potentially communicating with another GSoC student if another coordinate reimplementation project is selected.
+
+:May 26 — June 8 (2 weeks):
+ Implement the world coordinate system plugin spelled out in the previous week. Ginga is sufficiently flexible to allow for an easy shift in world coordinates with ``AstroImage.set_wcsClass(customWCS)`` where ``customWCS`` is a coordinate system class that implements certain important functions. Therefore, this plugin should present little difficulty from an integration standpoint and I can focus instead on ensuring the correct functionality of the coordinate system.
+
+:June 9 — June 15 (1 week):
+ Establish the basis for future code to add database functionality to Ginga. This will entail adapting the API in ``sunpy.database``, which allows users to save retrieved data, to a form that will be usable for visual representation of databases. Create functions designed to handle the metadata in local or remote databases and retrieve linked data from file, making use of the ``Database.query()`` method. ``sunpy.database`` also contains a caching feature, so that should be a useful part of this intermediate API.
+
+:June 23 — June 29 (1 week):
+ Since this is the week of mid-term evaluations and the project should be at least halfway completed, use this week to write up extensive documentation for the current WCS functionality and create tests I might have missed in previous weeks.
+
+:June 30 — July 13 (1 week):
+ Use the intermediate API designed two weeks before to implement a local Ginga plugin for high-level viewing of database records. Make sure to communicate with the project mentor about how to format the GUI in Qt, so as to ensure that this and other plugins will be as useful as possible for SunPy's user base.
+
+:July 14 — July 20 (1 week):
+ Use the intermediate database API to implement another local Ginga plugin (or simply extend the functionality of the first plugin) for previewing database records in greater depth and examining their associated data.
+
+:July 21 — August 3 (2 weeks):
+ Look for other possible plugins to add to Ginga or for ways to extend its current functionality so as to make the tool more useful for SunPy users. For example, this might involve working on a tool for handling 3-dimensional data in FITS files.
+
+:August 4 — August 10 (1 week):
+ This week will serve as a buffer period in case earlier parts of the project require more time or unforeseen difficulties arise. If everything has gone according to schedule, use this week to improve documentation and provide thorough testing.
+
+:August 11 (suggested pencils down date) — August 22 (final evaluation deadline):
+ Write documentation for all previous code and add any tests I may have missed during the main coding period. Look for potential bugs and fix any that arise.
+
+
+
 | :21 April to 19 May: |
 
 
