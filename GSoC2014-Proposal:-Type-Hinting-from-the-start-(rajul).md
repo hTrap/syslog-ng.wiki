@@ -185,7 +185,7 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ## Brief Timeline
 
-
+| Timeline |
 | :-------------: |
 | **21 April to 19 May**  
 * Community Bonding period 
