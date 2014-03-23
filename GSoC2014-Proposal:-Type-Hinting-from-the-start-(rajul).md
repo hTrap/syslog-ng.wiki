@@ -1,4 +1,4 @@
-## Project Title: Type Hinting from the start
+# Type Hinting from the start
 
 ## Project Goals
 
