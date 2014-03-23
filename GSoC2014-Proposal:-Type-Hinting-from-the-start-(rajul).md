@@ -186,7 +186,7 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 ## Brief Timeline
 
 | Time Period | Task Description |
-| :-------------: | :------------- |
+| :-------------: | :-------------: |
 | **21 April to 18 May** | Community Bonding period. Besides I shall also like to utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng |
 | **19 May to 31 May** | Comprehensively Study and document the area in the codebase that need to be overhauled to teach sources to set the hint themselves, and push that hint through the whole of syslog-ng |
 | **1 June to  10 June** | Enhance the LogMessage object to include type hints to develop functionalities to set type hints at source/parser itself |
