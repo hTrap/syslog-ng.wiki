@@ -41,9 +41,7 @@ options {
 };
 </pre>
 
-Similarly, the property is used by $(format-json) too:
-
-`$(format-json date=datetime("$UNIXDATE") pid=int64("$PID"))`
+Similarly, the property is used by $(format-json) too: `$(format-json date=datetime("$UNIXDATE") pid=int64("$PID"))`
 
 This feature enables us to store non-string values with their proper types.
 
@@ -53,18 +51,19 @@ Syslog-ng has the ability to directly log to SQL databases, TLS-encrypted messag
 
 Syslog-ng Object Definitions in configuration files
 
-<pre>
 Object definitions (also called statements) in syslog-ng configuration files have the following syntax:
 
-    object_type object_id {<options>};
+   `object_type object_id {<options>};`
          
  Type of the object: One of source, destination, log, filter, parser, rewrite rule, or template.
  For example for a template:
 
+<pre>
    template demoTemplate {
        template("TOKEN_HERE $ISODATE $HOST $MSG\n"); 
        template_escape(no);
    };
+</pre>
 
 We may want to specify the desired type for the various values and then pass them to the destination specified by the token.
 </pre>
