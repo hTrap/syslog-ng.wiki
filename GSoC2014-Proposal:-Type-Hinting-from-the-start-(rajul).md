@@ -126,27 +126,19 @@ Depending on the data type at hand different types of field specific validations
         Masked Input Validation: Examples like an email address, URL, IP address, all have one thing in common, they have a specific Input pattern that should be respected when entered and when read to assure that the right information is read from the source and written to destination.
 
  ### Different types of checks:
-        | Check | Description |
-        | ------| ----------- |
-        | Allowed character checks | Ascertains that only expected characters are present in a field. |
-        | Check digits | Used for numerical data. |
-        | Data type checks | Checks the data type of the input |
-        | Format or picture check | Checks that the data is in a specified format (template). Regular expressions should be considered for this type of validation.| 
-        | Length check | Checks the data isn't too short or too long |
-        | Limit check | Unlike range checks, data are checked for one limit only, upper OR lower| 
-        | Logic check | Checks that an input does not yield a logical error |
-        | Presence check | Checks that important data is actually present and have not been missed out |
-        | Range check | Checks that the data lie within a specified range of values |
-        | Table Look Up | Check A table look up check takes the entered data item and compares it to a valid list of entries |
 
- Field types already existing for Type Hinting
+        Allowed character checks | Ascertains that only expected characters are present in a field.
+        Check digits | Used for numerical data.
+        Data type checks | Checks the data type of the input
+        Format or picture check | Checks that the data is in a specified format (template). Regular expressions should be considered for this type of validation.
+        Length check | Checks the data isn't too short or too long
+        Limit check | Unlike range checks, data are checked for one limit only, upper OR lower
+        Logic check | Checks that an input does not yield a logical error
+        Presence check | Checks that important data is actually present and have not been missed out
+        Range check | Checks that the data lie within a specified range of values
+        Table Look Up | Check A table look up check takes the entered data item and compares it to a valid list of entries
 
-        boolean
-        string
-        literal
-        int32
-        int64
-        date
+Field types already existing for Type Hinting: boolean, string, literal, int32, int64, date
 
 Other examples of desirable field types that can be implemented in future: float, URL, E-mail addresses, IP addresses, Regular Expressions, Lists, Maps/Dictionaries, Arrays, etc......
 
