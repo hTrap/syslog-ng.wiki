@@ -128,7 +128,7 @@ Depending on the data type at hand different types of field specific validations
  ### Different types of checks:
 
 
-| Tables        | Are           |
+| Check        | Description |
 | ------------- |:-------------:|
 | Allowed character checks | Ascertains that only expected characters are present in a field |
 | Check digits | Used for numerical data |
@@ -144,11 +144,12 @@ Depending on the data type at hand different types of field specific validations
 Field types already existing for Type Hinting: boolean, string, literal, int32, int64, date. Other examples of desirable field types that can be implemented in future: float, URL, E-mail addresses, IP addresses, Regular Expressions, Lists, Maps/Dictionaries, Arrays, etc......
 
 Various examples of Type Validation checks on them that can be performed on already existing data types hints are:
-
-boolean | Return TRUE for "1", anything starting with "t" or "T". FALSE is returned for "0", anything starting with "f" or "F". NULL is returned for all non-boolean values.
-string and literals | Length checks, Allowed character checks, Presence checks, Table Look-up checks
-int32 and int64 | range checks, limit checks, logic checks, check digits, data type checks, table look-up checks
-date | range checks, limit checks, table look-up checks, Format or picture check
+| Data Types        | Validation Checks |
+| ------------- |:-------------:|
+| boolean | Return TRUE for "1", anything starting with "t" or "T". FALSE is returned for "0", anything starting with "f" or "F". NULL is returned for all non-boolean values. |
+| string and literals | Length checks, Allowed character checks, Presence checks, Table Look-up checks |
+| int32 and int64 | range checks, limit checks, logic checks, check digits, data type checks, table look-up checks |
+| date | range checks, limit checks, table look-up checks, Format or picture check |
 
  
 
