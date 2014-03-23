@@ -234,19 +234,13 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ### Contact information
 
-|         |            |
-|  ||
-|  | GTalk: rajul09@gmail.com |
-|       |       |
-|  |  |
-
+| ------------- |:-------------:|
 | Name        | Rajul           |
 | E-mail |rajul.iitkgp@gmail.com|
 | Instant Messaging      | GTalk: rajul09@gmail.com |
 | Phone Number      | +91 80166 17078      |
 | Physical Address | A – 270, L.I.G., Govindpur Colony, Allahabad, Uttar Pradesh – 211004 India      |
 | IRC | rajul@freenode.net      |
-
 
 ### My past work experience:
 
