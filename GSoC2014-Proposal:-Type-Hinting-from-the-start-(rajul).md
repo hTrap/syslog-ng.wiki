@@ -187,9 +187,7 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 | Timeline |
 | :-------------: |
-| **21 April to 19 May**  
-* Community Bonding period 
-* Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng |
+| **21 April to 19 May** * Community Bonding period * Besides I shall utilize this time to come up to speed with the Documentation and Design and codebase of the syslog-ng |
 
 
 **21 April to 19 May**
