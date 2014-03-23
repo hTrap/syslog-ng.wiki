@@ -234,7 +234,8 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 
 ### Contact information
 
-
+| Tables        | Are           |
+| ------------- |:-------------:|
 | Name        | Rajul           |
 | E-mail | rajul.iitkgp@gmail.com |
 | IRC | rajul@freenode.net |
