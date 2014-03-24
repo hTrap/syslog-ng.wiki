@@ -29,7 +29,7 @@ The syntax to add hints is fairly simple; we simple wrap the template with the h
 <pre>mongodb(
          value-pairs(pair("date", datetime("$UNIXDATE"))
          pair("pid", int64("$PID")))
- );</pre>
+);</pre>
 
 The types that are supported for type hinting at present are: boolean (anything starting with 't' or 'T' or 1 : TRUE, anything starting with 'f' or 'F' or 0 : FALSE), string, literal, int32 (common int), int64, datetime(only UNIX timestamps are supported for time hinting as of now, anything else results in casting error).
 
