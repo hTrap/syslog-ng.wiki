@@ -196,12 +196,12 @@ Ultimately, we plan to achieve complete type-hinting support. For example: for a
 | **18 June to 27 June** | Modify destination drivers for such destinations that can support type hinting and benefit from it. _**23 June to 27 June**_: Mid-Term Evaluation |
 | **28 June to 30 June** | Implement Priority table to deal with conflicts when a template in LogMessage has values of more than one data type, to convert them all to one data type |
 | **1 July to 10 July** | Implement type validation and casting error failure mechanisms |
-| **11 July to 19 July** | Improve PatternDB to support type-hints. Improve JSON parser to enable it to set type-hints |
-| **20 July to 27 July** | Buffer time for final catch-up on any left-over work before testing begins |
-| **28 July to 3 August** | Write test cases and comprehensively test the code I develop by developing unit tests |
-| **4 August to 10 August** | Document my work developing both developer and user guides. Integrate the code into the mainline code branch |
-| **11 August to 18 August** | BUFFER TIME |
-| **18 August to 22 August** | Final Evaluation |
+| **11 July to 17 July** | Improve PatternDB to support type-hints |
+| **18 July to 20 July** | Improve JSON parser to enable it to set type-hints |
+| **21 July to 27 July** | Buffer time for final catch-up on any left-over work before testing begins |
+| **28 July to 5 August** | Write test cases and comprehensively test the code I develop by developing unit tests |
+| **6 August to 12 August** | Document my work developing both developer and user guides. Integrate the code into the mainline code branch |
+| **13 August to 22 August** | BUFFER TIME. _**18 August to 22 August**_: Final Evaluation |
 
 ### Contact information
 
