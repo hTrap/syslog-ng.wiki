@@ -2,23 +2,15 @@
 
 syslog-ng now has built-in support to send messages to an AMQP server, but there
 are few tools out there that make heavy use of this feature.
-This project aims to set up an AMQP exchange capable of receiving logs from a
-syslog-ng instance and then broadcasting them to a set of dynamic subscribers.
-The main focus of this project will be to implement the AMQP exchange, and a
-client android app for subscribing to the messages.
+This project aims implement a client android app for subscribing to these log messages and viewing them on the go.
 
 
 ## Benefits
 
 The project carries with it the inherent benefit of enabling users to read logs
 on the go. This can be essential for when one only has access to mobile phones,
-   since there is no good interface for reading logs from specific servers on
-   mobiles yet.
-
-Another benefit of this project is the creation of a basic template for
-configuring an AMQP server and its communication with the syslog-ng instance and
-the client apps, which will make development of client apps for other platforms
-like personal computers or even webapps much easier.
+since there is no good interface for reading logs from specific servers on
+mobiles yet.
 
 Overall, a major focus of the project will be the convenience it brings to the
 users and developers alike who wish to implement remote-viewing of logs.
@@ -46,11 +38,9 @@ and other criteria like word filters.
 2-3 to absorb the syslog-ng codebase and get a good grasp of how it interacts
 with an AMQP server.
 
-2-3 weeks to get the server to work ( without authorization support )
+1 week to get the server to work ( with authorization and encryption support )
 
-2 weeks to implement encryption and authorization support for the AMQP server.
-
-3 weeks to create the android app and get it to handle ssl connections to the
+5-6 weeks to create the android app and get it to handle ssl connections to the
 AMQP exchange.
 
 2 weeks spent reviewing/testing/cleaning the code.
