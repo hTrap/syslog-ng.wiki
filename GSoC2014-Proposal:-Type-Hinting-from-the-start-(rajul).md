@@ -194,7 +194,7 @@ So, additional failing mechanisms that can be implemented beside the ones stated
 | **6 August to 12 August** | Document my work developing both developer and user guides. Integrate the code into the mainline code branch |
 | **13 August to 22 August** | BUFFER TIME. _**18 August to 22 August**_: Final Evaluation |
 
-## Future Ideas for extending Type Hinting
+### Future Ideas for extending Type Hinting
 
 Include type-hinting support for more data types and also implement user-defined type hinting facility for destinations that support it.
   * At present, we have support for 6 basic data types. There is a need to add more data types.
