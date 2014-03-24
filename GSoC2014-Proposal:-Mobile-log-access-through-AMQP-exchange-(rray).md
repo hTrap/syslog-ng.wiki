@@ -40,8 +40,9 @@ with an AMQP server.
 
 1 week to get the server to work ( with authorization and encryption support )
 
-5-6 weeks to create the android app and get it to handle ssl connections to the
-AMQP exchange.
+2-3 weeks to create the android app with encryption and authorization support.
+
+2-3 weeks to implement the GUI for the app.
 
 2 weeks spent reviewing/testing/cleaning the code.
 
