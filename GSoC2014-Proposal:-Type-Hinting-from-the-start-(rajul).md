@@ -22,7 +22,7 @@ A destination is where a log message is sent if the filtering rules match. Simil
 
 Earlier logging used to be simple writing of strings to the logging destination. However, now as many of the destinations listed above support numerous data types besides string, it just makes sense to make full use of this availability of multiple data type options. Hence, the concept of type hinting was introduced in syslog-ng, which enabled the passing templates, annotated with type hints, to some destinations and template functions wherever multiple data types were supported, for the destination driver to optimally use them.
 
-At present, type hinting features are implemented for the `mongodb()` destination and the `$(format-json)` template. They are present in the /modules/afmongodb/afmongo.c and /modules/json/format-json.c files respectively. The primary code for type hinting is present in lib/type-hinting.* files.
+At present, type hinting features are implemented for the `mongodb()` destination and the `$(format-json)` template. They are present in the [/modules/afmongodb/afmongodb.c](https://github.com/balabit/syslog-ng/blob/master/modules/afmongodb/afmongodb.c) and [/modules/json/format-json.c](https://github.com/balabit/syslog-ng/blob/master/modules/json/format-json.c) files respectively. The primary code for type hinting is present in [lib/type-hinting.c](https://github.com/balabit/syslog-ng/blob/master/lib/type-hinting.c), [lib/type-hinting.h](https://github.com/balabit/syslog-ng/blob/master/lib/type-hinting.h) files.
 
 The syntax to add hints is fairly simple; we simple wrap the template with the hinted data type as key-value pair:
 
