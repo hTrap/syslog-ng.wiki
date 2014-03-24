@@ -176,7 +176,9 @@ So, additional failing mechanisms that can be implemented beside the ones stated
 1. Implement type validation and casting error failure mechanism
   * In case of casting errors, it is possible to specify three possible actions as described in the Casting Failure Mechanism above. Implement more refined and fine-grained casting mechanisms and casting error handling
 
-1. Include type-hinting support for more data types and also implement user-defined type hinting facility for destinations that support it.
+## Future Ideas for extending Type Hinting
+
+Include type-hinting support for more data types and also implement user-defined type hinting facility for destinations that support it.
   * At present, we have support for 6 basic data types. There is a need to add more data types.
   * The functionality to include user-defined data types, for such drivers that support custom type definitions, may be desired. So that the user may define his desired data type there, and then can pass objects of that type to that destination marked with that custom data type that is defined for that destination.
   * For example, for the Lua destination syslog-ng supports, where we can write your destination in Lua, instead of C. That is high level enough to support custom data types in a reasonable way.
