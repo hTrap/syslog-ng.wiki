@@ -184,7 +184,7 @@ So, additional failing mechanisms that can be implemented beside the ones stated
 | **19 May to 31 May** | Comprehensively Study and document the area in the code-base that need to be overhauled to teach sources to set the hint themselves, and push that hint through the whole of syslog-ng |
 | **1 June to  7 June** | Modify the source/parser handling drivers to set type hints |
 | **8 June to  17 June** | Enhance the LogMessage object to include type hints to develop functionalities to set type hints at source/parser itself, for sources that support it |
-| **18 June to 27 June** | Modify destination drivers for such destinations that can support type hinting and benefit from it. _**23 June to 27 June**_: Mid-Term Evaluation |
+| **18 June to 27 June** | Modify destination drivers that can support and benefit from type hinting. _**23 June to 27 June**_: Mid-Term Evaluation |
 | **28 June to 30 June** | Implement Priority table to deal with conflicts when a template in LogMessage has values of more than one data type, to convert them all to one data type |
 | **1 July to 10 July** | Implement type validation and casting error failure mechanisms |
 | **11 July to 17 July** | Improve PatternDB to support type-hints |
