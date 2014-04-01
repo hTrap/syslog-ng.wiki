@@ -225,7 +225,7 @@ I have always been interested in programming and in the past I have participated
 
 I am presently a final year undergraduate student at the Indian Institute of Technology Kharagpur. My major is Chemistry. As I am pursuing an Integrated Master’s degree, I expect to graduate in 2014.
 
-### How much time I will have during GSoC to work on your project?
+### How much time I will have during GSoC to work on my project?
 
 As mentioned earlier, my main focus during the period of GSoC, shall be development for GSoC itself. I suppose that I shall be able to devote my full attention and time to it and can easily work on the project for like 35-40 hours per week. However, I am ready to put in any extra time and effort that might be demanded by the project.
 
