@@ -1,1 +1,0 @@
-* [GSoC 2014](https://github.com/balabit/syslog-ng/wiki/GSoC2014)
