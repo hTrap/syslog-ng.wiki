@@ -26,6 +26,9 @@ Table of contents
   5. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
+  6. [New destination](#new-destination)
+     1. [Project: Riak destination](#project-riak-destination)
+
 [gh:jviktor]: https://github.com/juhaszviktor
 [gh:pzolee]: https://github.com/pzoleex
 [gh:talien]: https://github.com/talien
@@ -390,3 +393,41 @@ This is an offline syslog-ng:
 **What the student will learn**:
  * How to implement a source in syslog-ng (stdin source)
  * How to create a command line tool from an application designed for being a server app.
+
+New destination
+---------------
+
+### Project: Riak destination
+**Brief description**
+
+[Riak](https://basho.com/riak/) is a distributed database. It is a
+nice fit for scale-able, reliable and analyzable log storage, due to
+its integration with Solr and the built-in Map/Reduce capabilities.
+
+**Proposed by**: [Gergely Nagy][gh:algernon]
+
+**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor: ?)
+
+**Difficulty**: Easy-Medium
+
+**Deliverables of the project**:
+ * At first, a simple destination that places each log message in its
+   own, unique key, under a configurable (template-able) bucket.
+ * Later, added support for data types (most likely Sets), including
+   batching.
+ * Support for HTTP and/or Protocol Buffer APIs.
+ * Riak Security (authentication & encryption) support.
+
+**Desirable skills**:
+ * Familiarity with syslog-ng on at least a strong user level
+ * Familiarity with the C, Java or Python languages
+ * Familiarity with key-value databases, not necessarily with Riak
+
+**What the student will learn**:
+ * How to implement a destination driver in the chosen language (Java
+   and Python have limitations, but there is no official C driver for
+   Riak - although libcurl could work).
+ * How to model log data for a key-value stores
+ * How to set up and configure Solr Schemas for log search
+ * A bit of Erlang, to play with Riak Map/Reduce
+ * How to work with REST APIs
