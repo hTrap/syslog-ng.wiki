@@ -400,9 +400,7 @@ New destination
 ### Project: Riak destination
 **Brief description**
 
-[Riak](https://basho.com/riak/) is a distributed database. It is a
-nice fit for scale-able, reliable and analyzable log storage, due to
-its integration with Solr and the built-in Map/Reduce capabilities.
+[Riak](https://basho.com/riak/) is a distributed database. It is a nice fit for scale-able, reliable and analyzable log storage, due to its integration with Solr and the built-in Map/Reduce capabilities.
 
 **Proposed by**: [Gergely Nagy][gh:algernon]
 
@@ -411,10 +409,8 @@ its integration with Solr and the built-in Map/Reduce capabilities.
 **Difficulty**: Easy-Medium
 
 **Deliverables of the project**:
- * At first, a simple destination that places each log message in its
-   own, unique key, under a configurable (template-able) bucket.
- * Later, added support for data types (most likely Sets), including
-   batching.
+ * At first, a simple destination that places each log message in its own, unique key, under a configurable (template-able) bucket.
+ * Later, added support for data types (most likely Sets), including batching.
  * Support for HTTP and/or Protocol Buffer APIs.
  * Riak Security (authentication & encryption) support.
 
@@ -424,9 +420,7 @@ its integration with Solr and the built-in Map/Reduce capabilities.
  * Familiarity with key-value databases, not necessarily with Riak
 
 **What the student will learn**:
- * How to implement a destination driver in the chosen language (Java
-   and Python have limitations, but there is no official C driver for
-   Riak - although libcurl could work).
+ * How to implement a destination driver in the chosen language (Java and Python have limitations, but there is no official C driver for Riak - although libcurl could work).
  * How to model log data for a key-value stores
  * How to set up and configure Solr Schemas for log search
  * A bit of Erlang, to play with Riak Map/Reduce
