@@ -404,7 +404,7 @@ New destination
 
 **Proposed by**: [Gergely Nagy][gh:algernon]
 
-**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor: Viktor Tusa)
+**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor: [Viktor Tusa][gh:talien])
 
 **Difficulty**: Easy-Medium
 
