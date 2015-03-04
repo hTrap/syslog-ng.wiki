@@ -339,7 +339,7 @@ Creating a complicated configuration for syslog-ng, especially one that spans mu
 
 **Proposed by**: [Viktor Tusa][gh:talien]
 
-**Mentor**: [Viktor Juhasz][gh:jviktor] (co-mentor: [Viktor Tusa][gh:talien])
+**Mentor**: [Viktor Tusa][gh:talien] (co-mentor: [Viktor Juhasz][gh:jviktor])
 
 **Difficulty**: Medium
 
