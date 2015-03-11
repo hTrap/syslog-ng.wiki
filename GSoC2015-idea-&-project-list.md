@@ -94,9 +94,9 @@ See the existing ideas below!
 Submitting a proposal
 ---------------------
 
-To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2014:proposal], and don't forget to record it on Melange too, with a link back to the created wiki page.
+To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2015:proposal], and don't forget to record it on Melange too, with a link back to the created wiki page.
 
- [wiki:gsoc2014:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposals
+ [wiki:gsoc2015:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposals
 
 ------------------------------------------------------------------------
 Ideas
