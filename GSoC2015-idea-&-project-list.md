@@ -37,6 +37,7 @@ Table of contents
 [gh:deirf]: https://github.com/deirf
 [gh:lbudai]: https://github.com/lbudai
 [gh:bazsi]: https://github.com/bazsi
+[gh:dnsjts]: https://github.com/dnsjts
 [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
 [sng-irc]: irc://chat.freenode.net/#syslog-ng
 
@@ -339,7 +340,7 @@ Creating a complicated configuration for syslog-ng, especially one that spans mu
 
 **Proposed by**: [Viktor Tusa][gh:talien]
 
-**Mentor**: [Viktor Tusa][gh:talien] (co-mentor: [Viktor Juhasz][gh:jviktor])
+**Mentor**: [Viktor Tusa][gh:talien] (co-mentor: [Ádám Mózes][gh:dnsjts])
 
 **Difficulty**: Medium
 
