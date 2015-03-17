@@ -30,6 +30,7 @@ Table of contents
      1. [Project: Riak destination](#project-riak-destination)
 
 [gh:jviktor]: https://github.com/juhaszviktor
+[gh:ngergo]: https://github.com/gregory094
 [gh:pzolee]: https://github.com/pzoleex
 [gh:talien]: https://github.com/talien
 [gh:lmesz]: https://github.com/lmesz
@@ -311,7 +312,7 @@ Helping troubleshooting
 
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor [Juhasz Viktor][gh:jviktor])
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor [Nagy Gergo][gh:ngergo])
 
 **Difficulty**: Medium
 
