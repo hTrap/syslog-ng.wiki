@@ -311,7 +311,7 @@ Helping troubleshooting
 
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor [Gergo Nagy][gh:gregory094])
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor [Juhasz Viktor][gh:jviktor])
 
 **Difficulty**: Medium
 
