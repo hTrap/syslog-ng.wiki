@@ -21,7 +21,7 @@ Second it will benefit me for long(improve my coding ability, especially when I 
 * **Jun 13 - Jun 19:** Implement Java connectors for template function and make unit test.
 * **Jun 20 - Jun 30:** Implement Java connectors for rewrite rules, parsers and make unit test.
 * **Jul 1 - Jul 7:** Implement Java connectors for source and make unit test.
-* **Jul 8 - Jul 20:** Conduct debug and performance test, making improvements, 
+* **Jul 8 - Jul 20:** Conduct debug and performance test, making improvements, making improvements such make code style clean and organization good etc, reconstruct the code if necessary
 * **Jul 21 - Jul 31:** Fully integrate the code into syslog-ng-incubator and syslog-ng, making it configured and complied through command line correctly. 
 * **Aug 1 - Aug 15:** Conduct global tests and write examples for each connectors and detailed documentation.
 * **Aug 15 - Aug 23:** Revision, Deployment.
