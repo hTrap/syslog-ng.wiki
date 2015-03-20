@@ -14,10 +14,14 @@ First it will benefit the syslog-ng, namely, it extends the syslog-ng modules ma
 Second it will benefit me for long(improve my coding ability, especially when I finding an intern or a job), I will working with an existing, well-established software project using Java Native Interface, and get experience on how to extend a legacy code with other programming languages. And it will improve my cooerative abilities when communicating with the Mentors.
 
 #Timeline:
-* **Apr 27 - May 24:** Preparation(this period is Google' Official Community bounding time). During this period, I will dive deep into the sources(understand the syslog-ng and incubator's frameworks) and related documetations(syslog-ng-ose-3.6-guides and docs related to incubator, especially on filter, rewrite rules etc.) 
-* **May 25 - Jun 1:** Design and create the skeleton before I implement
-* **Jun 2 - Jun 30:** Implement Java connectors for syslog-ng filters, rewrite rules, parsers, template functions and sources.
-* **Jul 1 - Jul 20:** Conduct debug and performance test, making improvements, 
+* **Apr 27 - May 15:** Preparation(this period is Google' Official Community bounding time). During this period, I will dive deep into the sources(understand the syslog-ng and incubator's frameworks) and related documetations(syslog-ng-ose-3.6-guides and docs related to incubator, especially on filter, rewrite rules etc.) 
+* **May 16 - May 24:** Get knowledge about autoconfig etc. try to figure out how to extend functionality on the existing framework
+* **May 25 - Jun 1:** Design and create the skeleton before I implement, make some try to extend the codes.
+* **Jun 2 - Jun 12:** Implement Java connectors for syslog-ng filters, meet every definition in the syslog-ng guide, and create unit test on codes.
+* **Jun 13 - Jun 19:** Implement Java connectors for template function and make unit test.
+* **Jun 20 - Jun 30:** Implement Java connectors for rewrite rules, parsers and make unit test.
+* **Jul 1 - Jul 7:** Implement Java connectors for source and make unit test.
+* **Jul 8 - Jul 20:** Conduct debug and performance test, making improvements, 
 * **Jul 21 - Jul 31:** Fully integrate the code into syslog-ng-incubator and syslog-ng, making it configured and complied through command line correctly. 
 * **Aug 1 - Aug 15:** Conduct global tests and write examples for each connectors and detailed documentation.
 * **Aug 15 - Aug 23:** Revision, Deployment.
