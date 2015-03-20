@@ -34,6 +34,8 @@ During all the work I should keep tightly with the Mentor for good coding style 
 #My Past Experience:
 I am interested in coding, so I choose to major in Computer Science when entering Zhejiang University. Now I am a first year postgraduate student pursuing a Master Degree. I am quite familiar with C, C++, Java and Python. I am familiar with Machine Learning and Deep Learning, have used Python and other languages doing text mining and Image Classification, And have developed some Java projects and an Android App, I also use C/C++ to develop an game(based on cocos-2d framework) when I worked as an intern in a game company. Further I have working under Unix-like system more than 2 years. So I think my past experience satisfies the requirements of this project, And I am willing to learn more in this project.
 
+#GSoC Proposal Link:
+[GSoC2015 Proposal: syslog ng for Java (Binbin Xu)](http://www.google-melange.com/gsoc/proposal/public/google/gsoc2015/binbinxu/5629499534213120)
 #references:
 * [http://www.balabit.com/sites/default/files/documents/syslog-ng-ose-3.6-guides/en/syslog-ng-ose-guide-admin/html-single/index.html](http://www.balabit.com/sites/default/files/documents/syslog-ng-ose-3.6-guides/en/syslog-ng-ose-guide-admin/html-single/index.html)
 * [https://github.com/balabit/syslog-ng](https://github.com/balabit/syslog-ng)
