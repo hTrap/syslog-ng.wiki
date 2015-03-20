@@ -11,3 +11,5 @@ And as a final step, when the proposal wiki page is created, add it to this page
 
 Submitted proposals
 -------------------
+
+[GSoC2015 Proposal: syslog ng for Java (Binbin Xu)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-for-Java-(Binbin-Xu))
