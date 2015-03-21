@@ -39,7 +39,8 @@ During all the work I should keep tightly with the Mentor for good coding style 
 I am interested in coding, so I choose to major in Computer Science when entering Zhejiang University. Now I am a first year postgraduate student pursuing a Master Degree. I am quite familiar with C, C++, Java and Python. I am familiar with Machine Learning and Deep Learning, have used Python and other languages to do Natural Language Processing, Data Mining and Computer Vision, And have developed some Java projects and an Android App, I also use C/C++ to develop an game(based on cocos-2d framework) when I worked as an intern in a game company. Further I have working under Unix-like system more than 2 years. So I think my past experience satisfies the requirements of this project, And I am willing to learn more in this project.
 
 #Task Solution Link:
-My solution to the simple task that Viktor asks: 
+My solution to the simple task that Viktor asks:
+
 [https://github.com/freesouls/syslog-ng-incubator/tree/f/for_gsoc_task](https://github.com/freesouls/syslog-ng-incubator/tree/f/for_gsoc_task)
 
 #GSoC Proposal Link:
