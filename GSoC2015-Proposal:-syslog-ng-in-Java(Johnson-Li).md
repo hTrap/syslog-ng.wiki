@@ -9,6 +9,7 @@ Benefits
 ### For syslog-ng
 
 Syslog-ng is powerful mostly for its flexible configuration. In [The syslog-ng Open Source Edition 3.6 Administrator Guide](http://www.balabit.com/sites/default/files/documents/syslog-ng-ose-latest-guides/en/syslog-ng-ose-guide-admin/html/index.html), a demo configuration to receive and parse log from Tomcat is provided. But it's truly more convenient if the user can write source and parse in java. By this way, it's also possible to write a highly structured message. On the other hand, a java programmer can easily extent the functionality of syslog-ng by using java APIs. And that feature can make great use of existing java library, like string parsing, socket communication, file operation and so on. 
+
 In all, this project will improve syslog-ng's functionality by providing flexible api for java, and thus make it take advantage of so many existing java libraries, as well as features provided by java.
 
 
@@ -22,7 +23,9 @@ Details
 ### Structure in language level
 
 The task of this project can be briefly split into two parts: java and c. Java is responsible of providing high level interface or API to concrete java code wirten by users. On the other hand, c is supposed to play the role of an interpreter, making it possible for java code to communicate with syslog-ng core. And it's obvious that c coding should take up most of the time.
+
 Java files are compiled and packaged into SyslogNg.jar, then deployed to syslog-ng module directory. And c files are compiled into both static and dynamic library file, then deployed to syslog-ng module directory too. Both of them will be loaded by system-ng when it's started. The work of this project is none of official repository, but is a module for syslog-ng, as described in [syslog-ng-incubator home page](https://github.com/balabit/syslog-ng-incubator).
+
 More technically, java create native methods and c implements them using jni. These c codes are called proxy in structure, meaning that they only transfer data from java code to syslog-ng core or the other direction. But to complete these proxies, it's essential to have a global view over syslog-ng and know which function or variable to use when delivering 'message'.
 
 ### Structure in functionality level
@@ -63,6 +66,7 @@ About me
  > - Email: 12307130211@fudan.edu.cn, johnsonli1993@gmail.com
 
 I'm a third year b.s. student at Fudan University, School of Computer Science and I'm good at c and Java. In operating system class, I completed [ucore lab](https://github.com/chyyuu/mooc_os_lab)  independently, which requires students to complete part of linux kernel based on version 2.4. That proves my ability in c. As to java, I gained much experience in software development during my internship. My work experience is related to Continuous Integration, Continuous Delivery, web development based on spring and so on. Besides, as a linux user, I'm familiar with shell script as well as some useful tools, including syslog-ng. 
+
 It's the first time that I work for open source community. But since the first time that I know coding, I have used numerous open source projects. And I's really exciting if I can contribute to syslog-ng.
 
 Additional Information
