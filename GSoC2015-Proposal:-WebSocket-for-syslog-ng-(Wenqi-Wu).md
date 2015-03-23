@@ -81,5 +81,3 @@ Timezone: UTC +08:00
 University: National University of Singapore (NUS)
 
 Degree: Computer Science
-
-CAP: 4.69 / 5.00
