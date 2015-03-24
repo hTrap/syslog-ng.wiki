@@ -3,7 +3,7 @@ The syslog-ng application is a flexible and highly scalable system logging appli
 
 While syslog-ng-incubator is a collection of tools and modules. The purpose of Incubator is to be a place of experimental modules and an easier way to enter the world syslog-ng devlopment.
 
-The Java module in syslog-ng-incubator provides Java destination support for syslog-ng.
+The Java module in syslog-ng-incubator already provides Java destination support for syslog-ng.
 
 #The Goal of This Project:
 Sometimes using the C programming language can be painful and difficult to maintain. 
@@ -51,7 +51,7 @@ Second it will benefit me for long(improve my coding ability, especially when I 
 During all the work I should keep tightly with the Mentor for good coding style and organization and for efficient developing.
 
 #Availability
-I will be able to commit 20 or more hours per week on May, and 30-40 hours per week from Jun to Aug. And I won't participate any internship or involved in other big social program.
+I will be able to commit 20 or more hours per week on May, and 30-40 hours per week from Jun to Aug. And I won't participate in any internship or any other big social program.
 
 #Contact Information:
 * **Real Name:** Binbin Xu
