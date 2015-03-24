@@ -17,3 +17,5 @@ Submitted proposals
 [GSoC2015 Proposal: syslog ng in Java(Johnson Li)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-in-Java%28Johnson-Li%29)
 
 [GSoC2015 Proposal: Riak Destination (htrap)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-Riak-destination-(htrap))
+
+[GSoC2015 Proposal: WebSocket-for-syslog-ng (htrap)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-WebSocket-for-syslog-ng-(tsboj17))
