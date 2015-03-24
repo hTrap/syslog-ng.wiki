@@ -26,7 +26,7 @@ Second it will benefit me for long(improve my coding ability, especially when I 
     * Design and create the skeleton to extend functionality on the existing framework, and by making some small tries.
 * **May 26 - Jun 15:** 
     * Implement Java connectors for syslog-ng filters, meet every definition in the syslog-ng guide, and do unit test.
-    * since it is the begin of coding, and I also think filter is the most important part, it may need more time to implement
+    * since it is the begin of coding, and I also think filter is the most important part, it may need 20 days to just implement filters. 
     * adjust the design skeleton according to the implementation of filters, since the design at the beginning does not mean perfect
 * **Jun 16 - Jul 5:** 
     * Implement Java connectors for template function and make unit test.
