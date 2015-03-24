@@ -48,7 +48,7 @@ Second it will benefit me for long(improve my coding ability, especially when I 
     * Make annotation on codes that is important or difficult for understanding
     * Deployment.
 
-During all the work I should keep tightly with the Mentor for good coding style and organization and for efficient developing.
+During all the work I should keep tightly with the Mentor for good understanding of syslog-ng's framework,good coding style and organization and efficient developing.
 
 #Availability
 I will be able to commit 20 or more hours per week on May, and 30-40 hours per week from Jun to Aug. And I won't participate in any internship or any other big social program.
