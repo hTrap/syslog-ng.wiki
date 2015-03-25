@@ -1,0 +1,53 @@
+## Introduction
+
+The syslog-ng daemon is a well-known highly scaleable logging solution which is widely used in creating the centralized logging solutions. It can process logs from different sources, apply different filters and rules on collected logs and send them to different destinations. All of these are supported on different platforms, leading to a remarkable and undeniable choice for many system and network administrators. The syslog-ng is running as a daemon but there are some situations having a command line tool to simulating the whole process could be very useful. In these cases the syslog-ng user can inject the logs using the standard input device(command line) and see the results ( by applying the rules or filters read from configuration file) in the standard output too. This proposal aiming this ``goal.
+
+## Project Goals
+
+The goal of this project is implementing a standalone command-line tool to gather the logs from the command-line(stdin) and showing the results on the screen(stdout).
+* This command-line tool should be able to read and process the configuration file of syslog-ng.
+* It Should be easy to use and efficient both for new users and expert users.
+* It should be implemented using C/C++ languages. 
+
+## Advantages for me
+
+I had an experience of contributing in developing a SIEM tool for collecting logs from IDSs and send them to a central processing unit for correlation using syslog and IDMEF. During that project I got familiar with sylog-ng and its capabilities, and know with this project I can significantly improve my knowledge and skills and contribute in a project which is used much more widely. This also can improve my skills in C/C++ programming by building a reliable and efficient tool.
+
+## Implementation
+To implement this project my first preferred IDE is Eclips ( I currently use it for Java/JSP/Servlet and plug-in development for Eclips).On of the challenging part of the project would be the unit testing phase to cover as much as different conditions a command line tool would encounter with. 
+
+## TimeLine 
+
+* May(3 weeks) : 
+      * Reading and reviewing the syslog-ng documentations and architecture and configuration file.
+      * Getting familiar with syslog-ng code base and code structure and repository
+      * Discussing with project mentors about the scope, deliverables and functionalities of the project      
+      * Preparing a more detailed tasks, deliverables and scheduling of the project 
+* May-June ( 4 weeks):
+      * Designing a standalone application with basic syslog-ng functionalities with the help of the mentors. To figure out how a deamon style system could be used as command line tool.
+      * Implementing the basic standalone application ( simple log in/out, source/destination drivers and log parsers)
+      * Writing and running the unit tests for different filters and rules and fix bugs
+      * Getting feedback from the mentor and redefine and modify the next phase details( if required)
+* June-July( 5 weeks)
+      * Designing the remaining functionalities of the system ( processing the filters and rules)
+      * Implementing the system to cover more configuration file parameters ( based on the scope of the system)
+      * Writing and running the unit tests and fixing the bugs
+      * Getting feedback from the mentor and redefine and modify the remaining details
+* July-August (2-3 weeks)
+      * Integrating all the codes, programming the remaining features or fixing the bugs 
+      * Revisit all the codes and make annotation on important or hard to understand code 
+      * Applying some code stylings
+      * Deployment
+
+Availability
+I will be able to commit 20-25 hours per week on May, and also 30-40( even more if required) hours per week from June to August.I have don't have internships.
+
+About me
+
+I am a graduate student pursuing the software and information systems major in the University of North Carolina at Charlotte(UNCC) who expect to graduate in 2017. I am also one the contributors of the [OWSP ASIDE](https://www.owasp.org/index.php/OWASP_ASIDE_Project) project which is an open source project about interactive static analysis to help the developers find and remove the security bugs during the development time.I had years of developing softwares in different areas in different languages as Java and C#. I mainly use Mac OS X and also Ubuntu. I have experiences in software development as team member or coordinator. Currently I am mainly programming in Java ( both for assignments and ASIDE project) and C# and some times C/C++. I am also studying about using the unit testing for security purposes. 
+I had an experience of working with log management systems to develop a SIEM system to collecting, normalizing and correlating the logs from different sources such as IDS or network firewalls and during this project I got familiar with syslog-ng and its capabilities.
+
+Hopefully this project can improve my skills in software design, implementing and testing by contributing in real world and industry used open source project.
+
+
+
