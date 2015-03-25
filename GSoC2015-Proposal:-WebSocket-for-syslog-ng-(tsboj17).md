@@ -69,7 +69,7 @@ At the header, it is a good idea to use templates because these data can be gene
 I would make an own struct whose super class is the LogThrDestDriver. Something like this:
 
 ```C 
-typedef struct`
+typedef struct
 {
   LogThrDestDriver super;
 
