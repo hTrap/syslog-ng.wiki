@@ -43,10 +43,6 @@ I want to implement the WebSocket as simple source and destination like tcp/udp,
 For the sake of the cause I would like to use the libwebsockets library which is a lightweight pure C library built to use minimal CPU and memory resources, and provide fast throughput in both directions.
 I think the developers have to write tests, especially unit tests. With those, the functions can be tested and the problems are avoidable. The functional tests are requisites too because the work can be proved.
 
-### Receiving
-
-My module gets key-pair from Syslog-ng. Here I have to implement the callback functions. 
-
 ### Sending
 
 I would write these functions:
