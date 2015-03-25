@@ -93,11 +93,11 @@ I am a RedHat Certified Engineer and have been a Linux user for long. I am passi
 
 ### Language Proficiency
 
-Advanced : C, Java
+Advanced  : C, Java
 
 Average   : C#
 
-Beginner    Python, Objective C, R Programming
+Beginner  : Python, Objective C, R Programming
 
 ## Additional Information
 
