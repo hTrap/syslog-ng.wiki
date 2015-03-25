@@ -89,7 +89,7 @@ self->super.worker.insert = ws_worker_insert;
 The ws_worker_insert would handle the log sending.
 
 ### Receiving
-As I noticed the receiver does not have any global solutions to handle the blocked loops. I'm planning to create a few functions:
+As I noticed the receiver does not have any global solutions to handle the blocked loops. I'm planning to create a few functions where I create loop with exit signal:
 
 ```C 
 ws_consumer_loop()
@@ -97,7 +97,7 @@ ws_request_to_stop()
 ```
 
 The consumer_loop handles the receiving.
-I use the `main_loop_create_worker_thread()` with the proper parameter (previous functions for example).
+I use the `main_loop_create_worker_thread()` with the proper parameter (previous functions for example) and this could handle the proper interrupts.
 
 ### Bi-direction
 
