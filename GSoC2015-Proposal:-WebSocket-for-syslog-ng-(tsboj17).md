@@ -73,3 +73,11 @@ Because of my system administrator title, I am familiar with Syslog-ng configura
 
 
 Last but not least I want to express my gratitude to Ádám Mózes for sharing his helpful thoughts about this project with me.
+
+## References
+
+* https://github.com/balabit/syslog-ng
+* http://en.wikipedia.org/wiki/WebSocket
+* https://libwebsockets.org/trac/libwebsockets
+* http://lucumr.pocoo.org/2012/9/24/websockets-101/
+* http://www.codepool.biz/tech-frontier/libwebsockets-introduction.html
