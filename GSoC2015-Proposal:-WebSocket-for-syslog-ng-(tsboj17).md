@@ -72,7 +72,7 @@ I have experience programming in C, C++, Python. Besides of these, I used Java, 
 Because of my system administrator title, I am familiar with Syslog-ng configuration. I know the syntax, the usage and how to debug. I like to learn new things, should it be protocol, programming language, code base, does not matter. I am an enthusiastic guy who always does his job conscientiously.
 
 
-Last but not least I want to express my gratitude to Ádám Mózes for sharing his helpful thoughts about this project with me.
+Last but not least I want to express my gratitude to László Mészáros and Ádám Mózes for sharing their helpful thoughts about this project with me.
 
 ## References
 
