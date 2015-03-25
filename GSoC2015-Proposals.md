@@ -22,4 +22,4 @@ Submitted proposals
 
 [GSoC2015 Proposal: syslog-ng configuration editor using Qt (mamenyaka)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-configuration-editor-using-Qt-(mamenyaka))
 
-[GSoC2015 Proposal: Syslog ng as a command line tool(mahmoodm2)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-Syslog-ng-as-a-command-line-tool(mahmoodm2))
+[GSoC2015 Proposal: Syslog-ng as a command line tool(mahmoodm2)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-Syslog-ng-as-a-command-line-tool(mahmoodm2))
