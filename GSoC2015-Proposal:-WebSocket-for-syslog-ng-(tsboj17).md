@@ -44,20 +44,20 @@ For the sake of the cause I would like to use the libwebsockets library which is
 I think the developers have to write tests, especially unit tests. With those, the functions can be tested and the problems are avoidable. The functional tests are requisites too because the work can be proved.
 
 ## Timeline
-* Apr 28th – May 12th
+* Apr 28th – May 23th
 	* Getting deeper knowledge of WebSocket and Syslog-ng source and destination
 	* Getting familiar with Syslog-ng code base
-* May 13th – Jun 15th
+* May 23th – Jun 23th
 	* Designing the structure of new source
   	* Implementing WebSocket source to Syslog-ng
 	* Writing unit tests and end-to-end tests
-* Jun 16th – Jul 15th
+* Jun 24th – Jul 26th
 	* Designing the structure of new destination
 	* Implementing WebSocket destination to Syslog-ng
 	* Writing unit tests and end-to-end tests
-* Jul 15th – Aug 2nd
+* Jul 26th – Aug 5th
 	* Measuring the code: code coverage, leak hunting, etc.
-* Aug 3rd – Aug 17th
+* Aug 6th – Aug 17th
 	* Finalizing the code
 	* Review and code cleanup → The code has to fit to the rules of clean code (of course not so strictly)
 	* Performance measuring
