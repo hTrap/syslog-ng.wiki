@@ -19,3 +19,5 @@ Submitted proposals
 [GSoC2015 Proposal: Riak Destination (htrap)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-Riak-destination-(htrap))
 
 [GSoC2015 Proposal: WebSocket-for-syslog-ng (tsboj17)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-WebSocket-for-syslog-ng-(tsboj17))
+
+[GSoC2015 Proposal: syslog-ng configuration editor using Qt (mamenyaka)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-configuration-editor-using-Qt-(mamenyaka))
