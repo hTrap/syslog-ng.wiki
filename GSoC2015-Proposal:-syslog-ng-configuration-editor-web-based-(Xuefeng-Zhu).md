@@ -14,7 +14,7 @@ Have a GUI interface to config syslog will make it more user friendly and clear.
 
 Moreover, web-based implantation is much better than native implementation. Users can use web application across multiple devices. Users do not need to wary about compatibly and installation of native application. Just enter the url and following the instruction, and everything will be good to go.
 
-## Implantation
+## Implementation
 I am using Angular to handle front-end user interaction. I will use Bootstrap to write basic user interface. If back-end is needed, I will write REST based on Flask backend service. For Angular, there are tons of nice open source library to perform drag and drop operation. There are also many libraries to perform yaml config file manipulation.
 
 ## Timeline
