@@ -50,5 +50,5 @@ I'm interested in algorithm theory especially when it comes to performance. I al
 I learned algorithm theory for two years, so I've seen several algorithms that might be useful for this project. I've participated in a few projects related to OpenCV, OpenGL and OpenCL. I'm familiar with C, C# and C++. I've alredy worked on a small issue (#197) at syslog-ng, so I've got a basic view of the code base.
 
 # Contact information
-### name: Tamás Bence Gedai 
-### e-mail: gedai.bence@gmail.com  
+name: Tamás Bence Gedai 
+e-mail: gedai.bence@gmail.com  
