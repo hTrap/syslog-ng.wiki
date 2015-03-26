@@ -20,20 +20,29 @@ For the visualization I'd like to use graphviz, an opensource tool, that uses DO
 Optionally the resolution of the graph will be adjustable. By default I'd like to display a directed graph, where an arc represent's the direction of the data flow and a node stands for either a source, destination, filter, rewrite or a parser.
 
 # Timeline
-From 25 May to 2 June:
+March 27- April 26
 Reading documentation of syslog-ng and examining the syslog-ng's grammar file.
-Getting familiar with the syslog-ng's configuration files and how it's parsed.
+Getting familiar with the syslog-ng's configuration files and how it's parsed, especially with CfgTree and LogExpNode.
 
-From 2 June to 27 June:
-Implementing the basic 
+April 27 - May 24
+Planning possible implementations of the project and discuccing them with mentors
 
-From 28 June to 3 August:
+May 25 - June 26
+Implementing the embedded part of the project
 
-From 4 August to 17 August:
-Writing tests, improving documentation
+June 27 - July 3
+Testing
+Finalizing mid-term tasks
 
-From 18 August to 22 August:
-Finalizing the code for the final evaluation
+June 4 - Aug 11
+Planning the visualizer module and discuss them with mentors
+
+Aug 12 - Aug 21
+Implementing the visualizer
+
+Aug 22 - Aug 28
+Testing
+Submitting final code
 
 # About me
 I'm an undergraduate student at Budapest University of Technology and Economics, Hungary learning Computer Science.
