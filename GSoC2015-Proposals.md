@@ -31,3 +31,5 @@ Submitted proposals
 [GSoC2015 Proposal: syslog ng configuration editor web based (Xuefeng Zhu)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-configuration-editor-web-based-(Xuefeng-Zhu))
 
 [GSoC2015 Proposal: syslog ng for Python(Kumar Nishant)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-for-Python(Kumar-Nishant))
+
+[GSoC2015 Proposal: syslog ng configuration editor using Qt (dkithmal)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-configuration-editor-using-Qt-(dkithmal))
