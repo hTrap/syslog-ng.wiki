@@ -16,7 +16,7 @@ Submitted proposals
 
 [GSoC2015 Proposal: syslog ng in Java(Johnson Li)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-in-Java%28Johnson-Li%29)
 
-[GSoC2015 Proposal: syslog-ng for Java (Garmine)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-for-Java%28Garmine%29)
+[GSoC2015 Proposal: syslog-ng for Java (Garmine)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-for-Java-(Garmine))
 
 [GSoC2015 Proposal: Riak Destination (htrap)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-Riak-destination-(htrap))
 
