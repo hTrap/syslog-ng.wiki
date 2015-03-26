@@ -1,7 +1,5 @@
 Being updated...
 
-Project: Configuration visualization
-
 # Introduction
 Syslog-ng can have complicated configuration files, tha might be hard to follow if something goes wrong. The goal of this project is to implement a new feature in syslog-ng that enables the users to visualize their configuration with all the important parts of the syslog-ng.conf file.
 
@@ -15,7 +13,7 @@ The integrated module would collect the neccesary data for the visualization, an
 
 I'd store the extracted information in a graph, possibly a tree that will be sent into a module which generates the required output that can be sent into a visualizer tool. I'd like to use the DOT format az an output format, as it can be fed directly into graphviz.
 
-For the visualization I'd like to use graphviz, an opensource tool, that uses DOT format by default. With graphviz I'd like display a directed graph about the configuration.
+For the visualization I'd like to use graphviz, an opensource tool, that uses DOT format by default. With graphviz I'd like to display a directed graph about the configuration.
 
 Optionally the resolution of the graph will be adjustable. By default I'd like to display a directed graph, where an arc represent's the direction of the data flow and a node stands for either a source, destination, filter, rewrite or a parser.
 
@@ -53,5 +51,4 @@ I learned algorithm theory for two years, so I've seen several algorithms that m
 
 # Contact information
 Name: Tamás Bence Gedai
-
 e-mail: gedai.bence@gmail.com
