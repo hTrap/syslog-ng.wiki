@@ -8,6 +8,7 @@ The application will be implemented in C++, mostly C++11. The GUI of course will
 ## For the community: 
 * Easy way of editing configuration files for new users, time efficiency of creating a complex configuration file for administrators improves. 
 *  A new GUI tool for syslog-ng which helps its users to use it without getting deeper into documentation. 
+
 ## For the student: 
 *  Learning how to cooperate with a large team of developers. 
 *  Improving GUI designing skills.
