@@ -3,7 +3,7 @@ Being updated...
 Project: Configuration visualization
 
 # Introduction
-Syslog-ng can have complicated configuration files, tha might be hard to follow if something goes wrong. The goal of this project is to implement a new feature in syslog-ng that enables the users to visualize their configuration with all the main part of the syslog-ng.conf file.
+Syslog-ng can have complicated configuration files, tha might be hard to follow if something goes wrong. The goal of this project is to implement a new feature in syslog-ng that enables the users to visualize their configuration with all the important parts of the syslog-ng.conf file.
 
 # Benefits
 This tool would give the user an overview of the configuration therefore it might make it easier to find possible bugs and leaks in the system in a visual way.
