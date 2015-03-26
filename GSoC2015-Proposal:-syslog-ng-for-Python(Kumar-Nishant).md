@@ -2,7 +2,7 @@
 The main aim of this project is to extend the functionality of this project to Python to support developers on a new language. The current module on python needs to be completed by implementing the sources, parsers and modifying the rule system.
 
 ## Goal / Deliverables:
-The final aim of this project is to complete the incomplete modules like sources, filters, parsers, destination and rewriting the rule system. It should be done along with an example suite that would also act as a test suite. The implementation procedure should also contain developing unit tests for checking the effectiveness of modules.
+The final aim of this project is to complete the incomplete modules like sources, filters, parsers, destination and rewriting the rule system. Along with working on other to-do list for the module. It should be done along with an example suite that would also act as a test suite. The implementation procedure should also contain developing unit tests for checking the effectiveness of modules.
 
 ## Benefits:
 I have an active interests in Artificial Intelligence and Intelligent Systems and thus probably can help in coming up with an efficient Rule base, thus benefiting the organization .From a personal point of view I hope to learn from this great community and further hone my coding skills.
