@@ -2,8 +2,8 @@ Being updated...
 
 Project: Configuration visualization
 
-# Project proposal
-The goal of this project is to implement a new feature in syslog-ng that enables the users to visualize their configuration with all the sources and destinations.
+# Introduction
+Syslog-ng can have complicated configuration files, tha might be hard to follow if something goes wrong. The goal of this project is to implement a new feature in syslog-ng that enables the users to visualize their configuration with all the main part of the syslog-ng.conf file.
 
 # Benefits
 This tool would give the user an overview of the configuration therefore it might make it easier to find possible bugs and leaks in the system in a visual way.
@@ -11,11 +11,11 @@ This tool would give the user an overview of the configuration therefore it migh
 # Deliverables
 
 # Implementation
-I'd like to implement this tool separate form syslog-ng. So for the configuration's visualization the syslog-ng won't be needed to be run.
+This new tool would be integrated into syslog-ng and would consist of two main parts. An embedded one in syslog-ng's core and an external tool.
+
+The integrated module would collect the neccesary data for the visualization, and it would build up a structure from the parsed information. Syslog-ng has it's own parser, using Bison and Flex so I'd like to merge my own code with those to get the data. Hopefully I won't have to modify the grammar files. Syslog-ng has a parsed data in a CfgTree, I'm planning to extract information from that.
 
 Optionally the resolution of the graph will be adjustable. By default I'd like to display a directed graph, where an arc represent's the direction of the data flow and a node stands for either a source, destination, filter, rewrite or a parser.
-
-To build up the directed graph that I need for generating the output, I'd like to use Bison, hopefully I'll be able to convert parts of the syslog-ng's grammar file. I'm thinking about parsing the log sections of the config file, then combine them. To combine separate logs, I'd like to look for the same nodes and then merge them.
 
 For storing the graph, I'd like to use glib which is alredy beeing used by syslog-ng. As a graph representation, I'm planning to use n-ary trees.
 
