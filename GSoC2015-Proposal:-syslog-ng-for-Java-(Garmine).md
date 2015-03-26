@@ -1,8 +1,8 @@
 # Syslog-ng for Java
 
 While syslog-ng is already extensible it can mostly be done using
-the C language. While C is awesome it is probably not the best idea
-for every feature.
+the C language. Although C is a great language it is probably not the 
+best idea for the implementation of every feature.
 
 The goal of this project is to make it possible to write filters, 
 parsers, rewrite rules, template functions, and even sources using
@@ -66,6 +66,10 @@ the community which taught me programming.
 
 ## Schedule
 
+Please note that I plan on writing tests, examples and documentation 
+in parallel with (or immediately after) implementing connections/subtasks,
+so the schedule may not state these activities explicitly.
+
 * March 16-29
 
   * Getting familiar with syslog-ng code and the build system
@@ -83,8 +87,7 @@ the community which taught me programming.
 
   * (Refine summer plans)
   * Finalize destination connectivity
-  * Write missing tests, if any
-  * Write documentation
+  * Tests, docs, etc. for destination
 
 * May 4 - August 10
 
@@ -94,12 +97,14 @@ the community which taught me programming.
 * August 10-24
 
   * Final polishing
+  * Stretch goal: additional examples in another JVM language (probably Scala or Jython)
   * (aka buffer weeks)
 
 I don't plan on being away for more than a day occasionally this summer
-and while I'll likely work on other issues I'll find this project is
+and while I'll likely work on other issues I already find this project
 exciting and challenging enough to guarantee that I'll spend most of
-my time completing (maybe even exceeding) the target functionality.
+my time completing (maybe even exceeding) the target functionality in
+the original idea.
 
 # About me
 
