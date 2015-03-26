@@ -1,5 +1,5 @@
 ## Introduction
-Syslog-ng is one of the most famous logging daemon. It can receive log messages from a lot of sources (file, tcp/udp, zmq) and can send logs to lots of destinations (amqp, sql, tcp). It works on lots of platforms.
+Syslog-ng is one of the most famous logging daemons. It can receive log messages from a lot of sources (file, tcp/udp, zmq) and can send logs to lots of destinations (amqp, sql, tcp). It works on lots of platforms.
 The WebSocket is a wordwide full-duplex tcp-based protocol and it has been designed to be implemented in web browsers and web servers, but it can be used by any client or server application.
 It would be great if Syslog-ng could send and receive log messages through WebSocket.
 
