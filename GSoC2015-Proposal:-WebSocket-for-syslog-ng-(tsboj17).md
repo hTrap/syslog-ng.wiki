@@ -43,6 +43,17 @@ I want to implement the WebSocket as simple source and destination like tcp/udp,
 For the sake of the cause I would like to use the libwebsockets library which is a lightweight pure C library built to use minimal CPU and memory resources, and provide fast throughput in both directions.
 I think the developers have to write tests, especially unit tests. With those, the functions can be tested and the problems are avoidable. The functional tests are requisites too because the work can be proved.
 
+### Receiving
+As I noticed the receiver does not have any global solutions to handle the blocked loops. I'm planning to create a few functions where I create loop with exit signal:
+
+```C 
+ws_consumer_loop()
+ws_request_to_stop()
+```
+
+The consumer_loop handles the receiving.
+I use the `main_loop_create_worker_thread()` with the proper parameter (previous functions for example) and this could handle the proper interrupts.
+
 ### Sending
 
 I would write these functions:
@@ -55,7 +66,7 @@ ws_dd_set_host()
 ws_dd_set_port()
 ws_dd_set_http_header()
 ws_dd_add_header()
-ws_dd_send_msg() // --> Here i want to use libwebsocket_callback_on_writable() in libwebsockets.
+ws_worker_insert() // --> This is the sending function. Here i want to use libwebsocket_callback_on_writable() in libwebsockets.
 ws_dd_disconnect()
 ws_dd_deinit()
 wss_dd_free()
@@ -87,17 +98,6 @@ self->super.worker.insert = ws_worker_insert;
 ``` 
 
 The `ws_worker_insert` would handle the log sending.
-
-### Receiving
-As I noticed the receiver does not have any global solutions to handle the blocked loops. I'm planning to create a few functions where I create loop with exit signal:
-
-```C 
-ws_consumer_loop()
-ws_request_to_stop()
-```
-
-The consumer_loop handles the receiving.
-I use the `main_loop_create_worker_thread()` with the proper parameter (previous functions for example) and this could handle the proper interrupts.
 
 ### Bi-direction
 
