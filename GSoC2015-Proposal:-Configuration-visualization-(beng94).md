@@ -18,27 +18,27 @@ For the visualization I'd like to use graphviz, an opensource tool, that uses DO
 Optionally the resolution of the graph will be adjustable. By default I'd like to display a directed graph, where an arc represent's the direction of the data flow and a node stands for either a source, destination, filter, rewrite or a parser.
 
 # Timeline
-March 27- April 26
+March 27- April 26:
 Reading documentation of syslog-ng and examining the syslog-ng's grammar file.
 Getting familiar with the syslog-ng's configuration files and how it's parsed, especially with CfgTree and LogExpNode.
 
-April 27 - May 24
+April 27 - May 24:
 Planning possible implementations of the project and discuccing them with mentors
 
-May 25 - June 26
+May 25 - June 26:
 Implementing the embedded part of the project
 
-June 27 - July 3
+June 27 - July 3:
 Testing
 Finalizing mid-term tasks
 
-June 4 - Aug 11
+June 4 - Aug 11:
 Planning the visualizer module and discuss them with mentors
 
-Aug 12 - Aug 21
+Aug 12 - Aug 21:
 Implementing the visualizer
 
-Aug 22 - Aug 28
+Aug 22 - Aug 28:
 Testing
 Submitting final code
 
@@ -50,5 +50,5 @@ I'm interested in algorithm theory especially when it comes to performance. I al
 I learned algorithm theory for two years, so I've seen several algorithms that might be useful for this project. I've participated in a few projects related to OpenCV, OpenGL and OpenCL. I'm familiar with C, C# and C++. I've alredy worked on a small issue (#197) at syslog-ng, so I've got a basic view of the code base.
 
 # Contact information
-name: Tamás Bence Gedai 
-e-mail: gedai.bence@gmail.com  
+### name: Tamás Bence Gedai 
+### e-mail: gedai.bence@gmail.com  
