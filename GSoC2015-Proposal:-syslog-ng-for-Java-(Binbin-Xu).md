@@ -23,9 +23,9 @@ Second it will benefit me for long(improve my coding ability, especially when I 
     * understand the current java language supporting architecture and the proxy between c and Java
 * **May 16 - May 25:** 
     * Get knowledge about autoconfig and patches etc. that can make compiling via command line with warnings. 
-    * Design and create the skeleton to extend functionality on the existing framework, and by making some small tries. And the foremost thing is to finalize destination connectivity.
+    * Design and create the skeleton to extend functionality on the existing framework, and by making some small tries. And the foremost thing is to finalize the destination connector.
 * **May 26 - Jun 15:** 
-    * Before Implement any connectors, I must finalize the codes for destination connectivity.
+    * Before Implementing other connectors, I must finalize the codes for destination connector.
     * Implement Java connectors for syslog-ng filters, meet every definition in the syslog-ng guide, and do unit test.
     * since it is the begin of coding, and I also think filter is the most important part, it may need 20 days to just implement filters. 
     * adjust the design skeleton according to the implementation of filters, since the design at the beginning does not mean perfect
