@@ -23,8 +23,9 @@ Second it will benefit me for long(improve my coding ability, especially when I 
     * understand the current java language supporting architecture and the proxy between c and Java
 * **May 16 - May 25:** 
     * Get knowledge about autoconfig and patches etc. that can make compiling via command line with warnings. 
-    * Design and create the skeleton to extend functionality on the existing framework, and by making some small tries.
+    * Design and create the skeleton to extend functionality on the existing framework, and by making some small tries. And the foremost thing is to finalize destination connectivity.
 * **May 26 - Jun 15:** 
+    * Before Implement any connectors, I must finalize the codes for destination connectivity.
     * Implement Java connectors for syslog-ng filters, meet every definition in the syslog-ng guide, and do unit test.
     * since it is the begin of coding, and I also think filter is the most important part, it may need 20 days to just implement filters. 
     * adjust the design skeleton according to the implementation of filters, since the design at the beginning does not mean perfect
@@ -63,7 +64,7 @@ I will be able to commit 20 or more hours per week on May, and 30-40 hours per w
 #My Past Experience:
 I am interested in coding, so I choose to major in Computer Science when entering Zhejiang University. Now I am a first year postgraduate student pursuing a Master Degree. 
 * I am quite familiar with C, C++, Java, Python and web development language.
-* I am familiar with Machine Learning and Deep Learning, have used Python and other languages to do Natural Language Processing, Data Mining and Computer Vision. Such as crawling web pages to extract useful information by NLP techs and new classification, implementing spam mail filter, using Caffe and cuda-convnet to do image Classification, Human Pose Estimation.
+* I am familiar with Machine Learning and Deep Learning, have used Python and other languages to do Natural Language Processing, Data Mining and Computer Vision, such as crawling web pages to extract useful information by NLP techs and news classification, implementing spam mail filter, using Caffe and cuda-convnet to do image Classification, Human Pose Estimation.
 * And I have developed some Java projects(such as visualise OpenStreetMap data) and two Android Apps(one is an picture drawing app, and the other is news app)
 * I also use C/C++ to develop an game(based on cocos-2d framework) when I worked as an intern in a game company.
 * Further I have working under Unix-like system more than 2 years. 
