@@ -105,10 +105,11 @@ so the schedule may not state these activities explicitly.
 
   * Remaining elements, possibly start with filter, seems to be the most straightforward
   * Time interval is under precise planning, eta in 24 hours.
-  * May 26: exam period starts, potentially more time for development
-  * June 22: exam period ends, large amount of time for development
+  * May 25: GSoC coding officially begins
+  * May 26: exam period at BUTE starts, potentially more time for development
+  * June 22: exam period at BUTE ends, large amount of time for development
 
-* **August 10-24**
+* **August 10-21**
 
   * Final polishing
   * Stretch goal: additional examples in another JVM language (probably Scala or Jython)
