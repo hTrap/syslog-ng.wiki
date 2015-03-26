@@ -2,6 +2,8 @@
 This project aims to ease testing of the configuration in an interactive way, where using standard in- and output is much more useful and even quicker than waiting for the daemon after every modification.
 ## Deliverables
 At the end of the summer a powerful and easily usable but fairly complex tool should come off which is appropriate for testing and replacing the syslog-ng daemon at the level of setting up and debugging a to-be used configuration.
+## Benefits for the community
+A log manager like this can profit a lot of a command line tool like this. This can improve its' usability, flexibility and make it easier and more efficient to set up. 
 ## Benefits for me
 This opportunity would give me the chance to learn how to start and manage a project as part of a lot bigger open-source conception and cooperate with other programmers understanding, using and extending their code.
 ## Time line
