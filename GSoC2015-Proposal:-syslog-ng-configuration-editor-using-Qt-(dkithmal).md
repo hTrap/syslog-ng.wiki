@@ -12,7 +12,6 @@ I’m working on my level 4 project in complex event processing which needs to c
 
 # Timeline:
 
-Timeline:
 April 27 – May 10:    Community Bonding Period. Get a clear idea about each and every element in the configuration file and clarify my idea regarding the “yaml” file. Design the user interfaces and finalize the designed user interfaces by communication with mentors
 
 May 11 – May 20:    Create parser to “yaml” file .Create the parser to “yaml” file referring input “yaml” file and create Xml structure or proper structure inside the program to further referring
