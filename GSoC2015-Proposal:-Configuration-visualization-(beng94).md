@@ -49,3 +49,4 @@ I learned algorithm theory for two years, so I've seen several algorithms that m
 # Contact information
 Name: Tamás Bence Gedai
 e-mail: gedai.bence@gmail.com
+github:
