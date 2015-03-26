@@ -38,3 +38,5 @@ Submitted proposals
 
 [GSoC2015 Proposal: syslog-ng as a command line tool (ecklm)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-as-a-command-line-tool-(ecklm))
 
+[GSoC2015 Proposal: syslog-ng as a command line tool (ViditTiwari)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-as-a-command-line-tool-(ViditTiwari))
+
