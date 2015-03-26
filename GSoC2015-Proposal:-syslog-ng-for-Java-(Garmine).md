@@ -50,7 +50,7 @@ the community which taught me programming.
 
 ## Goals, tasks & requirements
 
-* Full JVM support:
+* Full Java support:
   * Destinations
   * Filters
   * Rewrite rules
@@ -63,6 +63,18 @@ the community which taught me programming.
   * Plain old text for usage of every feature
   * Java examples for every feature
 * Unit tests
+
+## Wait, is it Java or any JVM language?
+
+Although the original idea only mentions Java (and possible JVM
+connectivity hidden somewhere) the JNI interface required for
+the Java language should be able to support most (every?) language
+running on the Java Virtual Machine.
+
+I'll focus on following the original goal i.e. Java connectivity
+but as I don't see a reason why it shouldn't be easily achievable
+I'll keep on eye on other JVM languages as well. And if time permits
+even write examples in another one of them.
 
 ## Schedule
 
