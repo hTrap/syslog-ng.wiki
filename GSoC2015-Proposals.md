@@ -29,3 +29,5 @@ Submitted proposals
 [GSoC2015 Proposal: syslog ng server monitoring with mobile app (Krishna41)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-server-monitoring-with-mobile-app-(Krishna41))
 
 [GSoC2015 Proposal: syslog ng configuration editor web based (Xuefeng Zhu)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-configuration-editor-web-based-(Xuefeng-Zhu))
+
+[GSoC2015 Proposal: GSoC2015 Proposal: syslog ng for Python(Kumar Nishant)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-for-Python(Kumar-Nishant))
