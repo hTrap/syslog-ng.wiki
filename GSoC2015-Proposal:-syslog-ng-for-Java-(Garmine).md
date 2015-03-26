@@ -82,31 +82,33 @@ Please note that I plan on writing tests, examples and documentation
 in parallel with (or immediately after) implementing connections/subtasks,
 so the schedule may not state these activities explicitly.
 
-* March 16-29
+* **March 16-29**
 
   * Getting familiar with syslog-ng code and the build system
   * Finding and fixing development issues on dev system (Arch Linux)
   * Think, write and apply a lot
 
-* March 30 - April 26
+* **March 30 - April 26**
 
   * Get used to using the mailing list
   * Study syslog-ng pipeline and it's components in depth
   * Examine&extend existing Java destination
   * Research JNI and the possibility to include other JVM languages
 
-* April 27 - May 3
+* **April 27 - May 3**
 
   * (Refine summer plans)
   * Finalize destination connectivity
   * Tests, docs, etc. for destination
 
-* May 4 - August 10
+* **May 4 - August 10**
 
   * Remaining elements, possibly start with filter, seems to be the most straightforward
-  * TODO!
+  * Time interval is under precise planning, eta in 24 hours.
+  * May 26: exam period starts, potentially more time for development
+  * June 22: exam period ends, large amount of time for development
 
-* August 10-24
+* **August 10-24**
 
   * Final polishing
   * Stretch goal: additional examples in another JVM language (probably Scala or Jython)
