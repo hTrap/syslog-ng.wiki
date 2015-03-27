@@ -31,6 +31,7 @@ More technically, java creates native methods and c implements them using jni. T
 ### Structure in functionality level
 
 Syslog-ng provides flexible configuration options and what I care in this project are destination, filter, parser, rule, and template function. As described before, destination functionality has already been implemented, so the rest are most of my work, and they should all follow the design pattern of destination. 
+
 But source functionality is much complex and may be different. For functionality like destination, the running syslong-ng process will invoke its code when needed. So it's synchronized. As to source functionality, it's not the same. Java code should notify syslog-ng process that it has a message, which means that procedure is asynchronized. In operating system we know that cross process communication is much complex than that in one single process. And my design is to use JMX, but it's not decided yet. A further discussion is required.
 
 
