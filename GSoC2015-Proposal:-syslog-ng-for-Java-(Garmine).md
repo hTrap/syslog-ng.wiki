@@ -112,8 +112,8 @@ so the schedule may not state these activities explicitly.
   * I already have some experience regarding this code
   * Used by Pipes, probably a logical place to start with
 
-May 25: GSoC coding officially begins
-May 26: exam period at BUTE starts, potentially more time for development (~20 hrs weekly)
+**May 25**: GSoC coding officially begins
+**May 26**: exam period at BUTE starts, potentially more time for development (~20 hrs weekly)
 
 * **May 30 - June 22**
 
@@ -121,7 +121,7 @@ May 26: exam period at BUTE starts, potentially more time for development (~20 h
   * Seems to be straightforward
   * The first stop of a message after exiting a Source
 
-June 22: exam period at BUTE ends, large amount of time for development (40 or more hrs weekly)
+**June 22**: exam period at BUTE ends, large amount of time for development (40 or more hrs weekly)
 
 * **June 22 - July 8**
 
