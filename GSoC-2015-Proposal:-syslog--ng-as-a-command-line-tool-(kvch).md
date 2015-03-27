@@ -120,5 +120,6 @@ Last but not least, I would like to do it for fun. :)
 
 # References
 
-* https://github.com/balabit/syslog-ng
-* https://en.wikipedia.org/wiki/Syslog-ng
+* [Syslog-ng source code](https://github.com/balabit/syslog-ng)
+* [Wikipedia page of syslog-ng](https://en.wikipedia.org/wiki/Syslog-ng)
+* [Syslog-ng Open Source Edition Admin Guide](http://www.balabit.com/sites/default/files/documents/syslog-ng-ose-latest-guides/en/syslog-ng-ose-guide-admin/html-single/index.html)
