@@ -48,7 +48,7 @@ As I noticed the receiver does not have any global solutions to handle the block
 
 ```C 
 ws_consumer_loop()
-ws_request_to_stop()
+ws_request_to_stop()  // obviously there is no loop in this function
 ```
 
 The consumer_loop handles the receiving.
@@ -56,7 +56,7 @@ I use the `main_loop_create_worker_thread()` with the proper parameter (previous
 
 ### Sending
 
-I would write these functions:
+Without being exhaustive I would write these functions:
 
 ```C 
 ws_dd_init()
