@@ -117,3 +117,8 @@ My main motivation is to deepen my knowledge of syslog-ng. Right now it runs on 
 I like using the command line, and I would like to add new tools to the command line world. My current hobby project is a command line tool, too. But I would like to contribute to a more serious open source software which creates value and used by many people around the world. Also, it is high time I give something back to the community.
 
 Last but not least, I would like to do it for fun. :)
+
+# References
+
+* https://github.com/balabit/syslog-ng
+* https://en.wikipedia.org/wiki/Syslog-ng
