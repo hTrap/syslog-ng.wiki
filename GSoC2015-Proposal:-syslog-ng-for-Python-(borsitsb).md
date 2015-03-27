@@ -1,6 +1,6 @@
 # syslog-ng for Python
 
-## Introduction
+## Abstract
 Syslog-ng is a cross platform log management solution to collect, filter, classify store and forward log messages. This application is able to collect logs from various sources and then send them to various destinations. It is a reliable, scalable solution for centralized logging, which can be used with TLS encryption.
 
 ## Goal
