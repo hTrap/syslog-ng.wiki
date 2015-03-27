@@ -42,3 +42,5 @@ Submitted proposals
 
 [GSoC2015 Proposal: syslog-ng as a command line tool (ViditTiwari)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-as-a-command-line-tool-(ViditTiwari))
 
+[GSoC2015 Proposal: Configuration visualization (beng94)]https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal%3A-Configuration-visualization-%28beng94%29
+
