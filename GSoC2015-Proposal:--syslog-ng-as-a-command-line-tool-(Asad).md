@@ -12,13 +12,20 @@ As a reference starting point the [patch](https://github.com/balabit/syslog-ng/p
 0. Implement a dummy Source and Destination & propose a solution to the problem of when to stop syslog-ng?
 **Timeline: April 1-20**
 
-1.**STDIN:** Understand the entire flow of code. Which means that one should be able to execute all code paths (documentation + test suites). The purpose of this task is to identify the point in code where the client sends the message to the server where it is sorted and stored. This will be function where "stdin" data will be stored into syslog i.e., our input will be read as one message at a time and will be stored using the same function calls the server uses to store client messages
+1.**STDIN:** Understand the entire flow of code. Which means that one should be able to execute all code paths (documentation + test suites). The purpose of this task is to identify the point in code where the client sends the message to the server where it is sorted and stored. This will be function where "stdin" data will be stored into syslog i.e., our input will be read as one message at a time and will be stored using the same function calls the server uses to store client messages.
+
 **Timeline: 1 May to 20 May**
+
 2. **STDOUT:** This task involves identifying the point in code where the syslog daemon enables verbose logging for output logs to command line. Verbose logging displays the log messages as they arrive. So the same commands can be used to sort and display messages on command line.
+
 **21 May to 31 May**
+
 3. **Input/Output:** This is the main part of the task here we have to develop a command line utility "syslog_cmd" which will take input and output from command line and direct to to appropriate function calls idenified in steps 1 & 2.
+
 **Solve the problem of when to stop syslog-ng?**
+
 1 July to 30 July
+
 The utility will also be able to read syslog-conf file from command line.
 
 **Relevant Experience:** (I cannot post the complete projects due to legal bindings but I have uploaded an openvswitch fork with my contributions, I have mentioned exact files against each task):
