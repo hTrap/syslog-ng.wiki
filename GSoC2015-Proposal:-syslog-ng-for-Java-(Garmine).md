@@ -90,6 +90,8 @@ so the schedule may not state these activities explicitly.
   * Finding and fixing development issues on dev system (which is Arch Linux)
   * Think, write and apply a lot
 
+(Present at the time of writing this schedule.)
+
 * **March 30 - April 26**
 
   * Get used to using the mailing list
@@ -111,7 +113,7 @@ so the schedule may not state these activities explicitly.
   * Used by Pipes, probably a logical place to start with
 
 May 25: GSoC coding officially begins
-May 26: exam period at BUTE starts, potentially more time for development
+May 26: exam period at BUTE starts, potentially more time for development (~20 hrs weekly)
 
 * **May 30 - June 22**
 
@@ -119,7 +121,7 @@ May 26: exam period at BUTE starts, potentially more time for development
   * Seems to be straightforward
   * The first stop of a message after exiting a Source
 
-June 22: exam period at BUTE ends, large amount of time for development
+June 22: exam period at BUTE ends, large amount of time for development (40 or more hrs weekly)
 
 * **June 22 - July 8**
 
