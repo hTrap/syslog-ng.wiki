@@ -79,19 +79,22 @@ even write examples in another one of them.
 ## Schedule
 
 Please note that I plan on writing tests, examples and documentation 
-in parallel with (or immediately after) implementing connections/subtasks,
+in parallel with (or immediately after) implementing connections,
 so the schedule may not state these activities explicitly.
+
+(Elements in the same interval do not represent any planned order of completion or importance)
 
 * **March 16-29**
 
   * Getting familiar with syslog-ng code and the build system
-  * Finding and fixing development issues on dev system (Arch Linux)
+  * Finding and fixing development issues on dev system (which is Arch Linux)
   * Think, write and apply a lot
 
 * **March 30 - April 26**
 
   * Get used to using the mailing list
   * Study syslog-ng pipeline and it's components in depth
+  * Examine existing proxies
   * Examine&extend existing Java destination
   * Research JNI and the possibility to include other JVM languages
 
@@ -101,21 +104,50 @@ so the schedule may not state these activities explicitly.
   * Finalize destination connectivity
   * Tests, docs, etc. for destination
 
-* **May 4 - August 10**
+* **May 4 - May 29**
 
-  * Remaining elements, possibly start with filter, seems to be the most straightforward
-  * Time interval is under precise planning, eta in 24 hours.
-  * May 25: GSoC coding officially begins
-  * May 26: exam period at BUTE starts, potentially more time for development
-  * June 22: exam period at BUTE ends, large amount of time for development
+  * Template connectivity
+  * I already have some experience regarding this code
+  * Used by Pipes, probably a logical place to start with
+
+May 25: GSoC coding officially begins
+May 26: exam period at BUTE starts, potentially more time for development
+
+* **May 30 - June 22**
+
+  * Filter connectivity
+  * Seems to be straightforward
+  * The first stop of a message after exiting a Source
+
+June 22: exam period at BUTE ends, large amount of time for development
+
+* **June 22 - July 8**
+
+  * Parser connectivity
+  * I love writing parsers so it should be refreshing and motivational to work on it midtime
+  * 2nd stop of the message
+
+* **July 9 - July 24**
+
+  * Rewrite rules
+  * Might be more logical to implement directly after filter
+
+* **July 25 - August 9**
+
+  * Source connectivity
+  * Seems to be the simplest and most straightforward
+  * Leaves room to correct delays introduced in previous steps
+  * Should be relaxing (famous last words)
 
 * **August 10-21**
 
-  * Final polishing
-  * Stretch goal: additional examples in another JVM language (probably Scala or Jython)
-  * (aka buffer weeks)
+  * Final polishing (aka buffer weeks)
+  * Performance tests and benchmarks
+  * Stretch goals in case of finishing early:
+    * additional examples in another JVM language (probably Scala or Jython)
+    * re-implement an existing module in a JVM language as a more complex example & proof
 
-I don't plan on being away for more than a day occasionally this summer
+I don't plan on being away for more than 1-2 days occasionally this summer
 and while I'll likely work on other issues I already find this project
 exciting and challenging enough to guarantee that I'll spend most of
 my time completing (maybe even exceeding) the target functionality in
