@@ -4,9 +4,8 @@ The syslog-ng daemon is a well-known highly scaleable logging solution which is 
 
 ## Project Goals
 
-The goal of this project is implementing a standalone command-line tool to gather the logs from the command-line(stdin) and showing the results on the screen(stdout).
-* This command-line tool should be able to read and process the configuration file of syslog-ng.
-* It Should be easy to use and efficient both for new users and expert users.
+The goal of this project is implementing a standalone command-line tool to transfer log read from command line (stdin) and showing the results on the screen(stdout).
+* This command-line tool should be able to process the features of syslog-ng in a form of command-line.
 * It should be implemented using C/C++ languages. 
 
 ## Advantages for me
@@ -18,25 +17,25 @@ To implement this project my first preferred IDE is Eclips ( I currently use it 
 
 ## TimeLine 
 
-* May(3 weeks) : 
+* May(2 weeks) : 
       * Reading and reviewing the syslog-ng documentations and architecture and configuration file.
       * Getting familiar with syslog-ng code base and code structure and repository
       * Discussing with project mentors about the scope, deliverables and functionalities of the project      
       * Preparing a more detailed tasks, deliverables and scheduling of the project 
-* May-June ( 4 weeks):
+* May-June ( 3 weeks):
       * Designing a standalone application with basic syslog-ng functionalities with the help of the mentors. To figure out how a deamon style system could be used as command line tool.
-      * Implementing the basic standalone application ( simple log in/out, source/destination drivers and log parsers)
-      * Writing and running the unit tests for different filters and rules and fix bugs
-      * Getting feedback from the mentor and redefine and modify the next phase details( if required)
-* June-July( 5 weeks)
-      * Designing the remaining functionalities of the system ( processing the filters and rules)
-      * Implementing the system to cover more configuration file parameters ( based on the scope of the system)
-      * Writing and running the unit tests and fixing the bugs
+      * Implementing the basic standalone application ( implementing the  stdin source and stdout destination, source/destination drivers)
+      * Writing and running the unit tests and fixing bugs
+      * Getting feedback from the mentor and redefine and modify the next phase details
+* June-July( 5-6 weeks)
+      * Designing the remaining functionalities of the system ( processing the filters and rules and other features of syslog-ng including the patterndb) and test scenarios.
+      * Implementing the system to cover more configuration file parameters (based on the scope of the system) and designed test scenarios.
+      * Writing and running the test cases, unit tests and fixing the bugs
       * Getting feedback from the mentor and redefine and modify the remaining details
 * July-August (2-3 weeks)
-      * Integrating all the codes, programming the remaining features or fixing the bugs 
+      * Integrating all the codes, some code modofications and fixing the bugs 
       * Revisit all the codes and make annotation on important or hard to understand code 
-      * Applying some code stylings
+      * Applying some code polishing
       * Deployment
 
 Availability
