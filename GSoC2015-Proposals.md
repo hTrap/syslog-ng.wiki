@@ -45,3 +45,5 @@ Submitted proposals
 [GSoC2015 Proposal: Configuration visualization (beng94)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal%3A-Configuration-visualization-%28beng94%29)
 
 [GSoC2015 Proposal: syslog-ng for Python (borsitsb)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-syslog-ng-for-Python-(borsitsb))
+
+[GSoC2015 Proposal: syslog-ng as a command line tool (kvch)](https://github.com/balabit/syslog-ng/wiki/GSoC-2015-Proposal:-syslog-ng-as-a-command-line-tool-(kvch))
