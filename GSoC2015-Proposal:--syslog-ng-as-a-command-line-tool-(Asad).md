@@ -1,14 +1,9 @@
 Syed Asadullah Hussain
-
-Germany
-
-Skype:asadullah.hussain Phone: +4917625546902 GMT+1
-
 Master in Computer & Systems Engineering from TU Ilmenau, Germany
 
 Prior to my Master, I have done bachelor in Electronics Engineering (Computer Networks) from National University of Sciences & Technology, Pakistan. I have worked for 2 years on projects by Silicon Valley companies such as FireEye, Cavium, Dell and Intel from the platform of Ebryx & xFlow Research. Where I have acquire skills ranging from Software Development (C, Python), Quality Assurance to Network and System Administration.
 
-Proposal:
+**Proposal:**
 
 My motivation is to contribute to opensource development and as my main motive is to pursue a career in systems engineering. Syslog utility development is very exciting for me. This project will involve going through the main code path of existing code base, which I am looking forward to. As I love using printf and oprofile to trace code :). I have already downloaded the tarball and am going through the code coverage.
 
