@@ -113,6 +113,7 @@ so the schedule may not state these activities explicitly.
   * Used by Pipes, probably a logical place to start with
 
 **May 25**: GSoC coding officially begins
+
 **May 26**: exam period at BUTE starts, potentially more time for development (~20 hrs weekly)
 
 * **May 30 - June 22**
