@@ -25,7 +25,7 @@ To implement this project my first preferred IDE is Eclipse ( I currently use it
       * Preparing a more detailed tasks, deliverables and scheduling of the project 
 * May-June ( 3 weeks):
       * Designing a standalone application with basic syslog-ng functionalities, the plug-in skeleton can be used here, to figure out how a daemon style system could be used as command line tool. And also revisiting the syslog-ng configuration file and basics of flow-control, different source/destination and parsing  mechanisms.
-      * Implementing the basic standalone application features ( implementing the stdin source and stdout destination, source/destination drivers). Because the stdin is not necessarily a continuous log generating source and controlled by the user, so a synchronizing mechanism ( fetch, control window or fifo size, ...) may be required.
+      * Implementing the basic standalone application features ( implementing the stdin source and stdout destination, source/destination drivers). Because the stdin is controlled by the user, so a synchronizing mechanism ( fetch, control window or fifo size, ...) to ensuring that no or minimum loss of information happened, may be required.
       * Writing and running the unit tests and fixing bugs
       * Getting feedback from the mentor and redefine and modify the next phase details
 * June-July( 5-6 weeks)
