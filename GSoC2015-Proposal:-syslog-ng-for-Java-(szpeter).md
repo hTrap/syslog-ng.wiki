@@ -30,9 +30,10 @@ A Java destination is already exists in syslog-ng-incubator, and also integrated
 The implementation contains common parts, such as starting a JVM, loading of a Java class, calling its methods through the Java Native Interface (JNI), and of course the configuration related changes.
 In a nutshell, the existing Java destination consists of three parts now:
 
-A native part, which is an implementation of a destination driver. In this case this destination driver is just do basic task that has to be in the native code, and forward other calls to the proxy.
-The next part is the proxy. Proxies are the links between the C and Java code. Java can call native methods and C can call Java methods through this.
-Java classes following the C structure's hierarchy. These classes can be directly used in Java, or can be implemented in case of abstract base classes.
+* A native part, which is an implementation of a destination driver. In this case this destination driver is just do basic task that has to be in the native code, and forward other calls to the proxy.
+* The next part is the proxy. Proxies are the links between the C and Java code. Java can call native methods and C can call Java methods through this.
+* Java classes following the C structure's hierarchy. These classes can be directly used in Java, or can be implemented in case of abstract base classes.
+
 The task is to write connectors for the other elements of the message processing pipeline, following this concept.
 
 **Pipeline elements to be implemented:**
