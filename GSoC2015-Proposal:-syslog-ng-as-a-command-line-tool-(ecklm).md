@@ -16,13 +16,19 @@ This opportunity would give me the chance to learn how to start and manage a pro
 ### Production season (20th of June - July)
 * Determining command line options and their functionalities
 * Writing the cli control structure
-* Implementing daemon functionality to the command line interface
+* Writing source recognition from input stream and from command line options (sources should be able to be defined at the beginning of the input, or from a command line option)
+* Writing source-destination pairing from config file
+* Writing destination merging for standard output (as all the logs should appear on one output stream) without filters taking effect
+* Implementing filters parsing from config file
+* Creating command line options for interactive filter, and destination configuration (using config parser functions on the arguments)
+* Integrating into the syslog-ng codebase
 * Constant testing step-by step with more and more complex config files
 * Periodical feedback from mentor on the actual state
 
 ### Overall testing, repairing, documentation (August)
 * Testing with complex configuration files, logs and command line parameters
 * Reviewing the code form the aspect of efficiency, readability and quality of comments
+* Rebuild the whole project from source-code
 * Documenting what I have done
 * Integrating into the syslog-ng code base
 
