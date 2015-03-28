@@ -17,10 +17,10 @@ This opportunity would give me the chance to learn how to start and manage a pro
 * Determining command line options and their functionalities
 * Writing the cli control structure
 * Writing source recognition from input stream and from command line options (sources should be able to be defined at the beginning of the input, or from a command line option)
-* Writing source-destination pairing from config file
+* Writing source-destination pairing from config file. Only those log();-s should be processed which are connected to the source defined.
 * Writing destination merging for standard output (as all the logs should appear on one output stream) without filters taking effect
 * Implementing filters parsing from config file
-* Creating command line options for interactive filter, and destination configuration (using config parser functions on the arguments)
+* Creating command line options for interactive filter and destination configuration (using config parser functions on the arguments)
 * Integrating into the syslog-ng codebase
 * Constant testing step-by step with more and more complex config files
 * Periodical feedback from mentor on the actual state
