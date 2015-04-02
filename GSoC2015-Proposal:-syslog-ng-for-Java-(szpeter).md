@@ -70,7 +70,7 @@ Documentation, simple examples on using each connector.
 * implementation of C and Java parts
 * unit testing on both the Java and C side if possible and necessary (should be done in parallel with the implementation)
 
-If everything goes better then expected and I still have time, I would like to write examples in other languages if possible.
+If everything goes better than expected and I still have time, I would like to write examples in other languages if possible.
 
 # Other requirements:
 
