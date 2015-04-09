@@ -16,6 +16,7 @@ syslog-ng daemon "actively" collects log messages from a variety of "sources" (c
 The task of this project is to provide an alternative to the "active" log collection by the daemon.  Without starting the daemon, the user should be able to provide any input (file) which can be like the input from any of these sources to our command line tool and it should be able to able to process it. Destination: Now the command line tool should also support parameters through which users will be able to specify the destination to which they want to send the file.
 
 **Plan:**
+
 As a reference starting point the [patch](https://github.com/balabit/syslog-ng/pull/270), is very useful.
 
 0. Implement a dummy Source and Destination & propose a solution to the problem of when to stop syslog-ng?
