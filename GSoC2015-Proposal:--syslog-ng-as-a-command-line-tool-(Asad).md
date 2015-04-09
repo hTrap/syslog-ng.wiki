@@ -7,12 +7,23 @@ Prior to my Master, I have done bachelor in Electronics Engineering (Computer Ne
 
 My motivation is to contribute to opensource development and as my main motive is to pursue a career in systems engineering. Syslog utility development is very exciting for me. This project will involve going through the main code path of existing code base, which I am looking forward to. As I love using printf and oprofile to trace code :). I have already downloaded the tarball and am going through the code coverage.
 
+**Problem Statement:**
+
+We will develop a new source (source driver) where the input from command line will be stored, this source will be connected to a destination through a "log path" which should be based on parameters of our command line tool.
+
+syslog-ng daemon "actively" collects log messages from a variety of "sources" (can be files or remote hosts or stdout of a program) and is capable of routing these messages to a number of "destinations" (can be files or remote hosts) for further processing but under normal conditions these sources/destinations are defined in the syslog config file before starting the daemon and the daemon has to be restarted every time we make a change in the config file.
+
+The task of this project is to provide an alternative to the "active" log collection by the daemon.  Without starting the daemon, the user should be able to provide any input (file) which can be like the input from any of these sources to our command line tool and it should be able to able to process it. Destination: Now the command line tool should also support parameters through which users will be able to specify the destination to which they want to send the file.
+
+**Plan:**
 As a reference starting point the [patch](https://github.com/balabit/syslog-ng/pull/270), is very useful.
 
 0. Implement a dummy Source and Destination & propose a solution to the problem of when to stop syslog-ng?
 **Timeline: April 1-20**
 
 1.**STDIN:** Understand the entire flow of code. Which means that one should be able to execute all code paths (documentation + test suites). The purpose of this task is to identify the point in code where the client sends the message to the server where it is sorted and stored. This will be function where "stdin" data will be stored into syslog i.e., our input will be read as one message at a time and will be stored using the same function calls the server uses to store client messages.
+
+Deliverable: Our command line tool has to read the input (file or remote message) 1-by-1, just like syslog-daemon does. We just have to parse these messages one by one to the "function" (in the source code). This is the function where the daemon sends it's messages for further processing.
 
 **Timeline: 1 May to 20 May**
 
