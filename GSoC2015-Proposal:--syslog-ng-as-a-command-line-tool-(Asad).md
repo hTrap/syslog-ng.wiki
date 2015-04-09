@@ -24,6 +24,7 @@ As a reference starting point the [patch](https://github.com/balabit/syslog-ng/p
 
 ## Progress:
 Implmented a simple stdin source, which reads a log file line-by-line and outputs it on stdout.
+https://github.com/asadpiz/syslog-ngcmdtool.git
 
 1.**STDIN:** Understand the entire flow of code. Which means that one should be able to execute all code paths (documentation + test suites). The purpose of this task is to identify the point in code where the client sends the message to the server where it is sorted and stored. This will be function where "stdin" data will be stored into syslog i.e., our input will be read as one message at a time and will be stored using the same function calls the server uses to store client messages.
 
