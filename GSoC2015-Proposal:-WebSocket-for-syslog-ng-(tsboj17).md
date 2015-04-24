@@ -125,6 +125,10 @@ I am not sure that the bi-direction is needed in my case since I don't have any 
 
 I don't expect any longer period away from keyboard. Now I do not have any vacation or traveling plan. I am working part-time so I have to work 3 days (24 hours) in a week but the rest of the time I can work on my project.
 
+## Related tasks
+On my GitHub page you can find the tasks and the solutions.
+https://github.com/tsboj17
+
 ## About me
 I am a Computer Engineering student at Budapest University of Technology and Economics. I expect to graduate in 2016. I have been using Linux since 2010. I am a system administrator in Schönherz dormitory. I mostly use Ubuntu (and forks of it) on my desktop machine, but on servers I use Debian. 
 I have experience programming in C, C++, Python. Besides of these, I used Java, PHP, C# but these were only for homeworks. My favorites are the former ones. The Test Driven Development is not far away from me either. I have developed a bigger python project in TDD for 4 months. It was meant to be an open-source project but it failed so the code didn't get to GitHub.
