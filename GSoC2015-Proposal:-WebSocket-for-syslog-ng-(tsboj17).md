@@ -127,6 +127,7 @@ I don't expect any longer period away from keyboard. Now I do not have any vacat
 
 ## Related tasks
 On my GitHub page you can find the tasks and the solutions.
+
 https://github.com/tsboj17
 
 ## About me
