@@ -47,3 +47,5 @@ Submitted proposals
 [GSoC2015 Proposal: syslog-ng as a command line tool (kvch)](https://github.com/balabit/syslog-ng/wiki/GSoC-2015-Proposal:-syslog-ng-as-a-command-line-tool-(kvch))
 
 [GSoC2015 Proposal: Log Message flow visualization(mahmoodm2)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-Log-Message-flow-visualization(mahmoodm2))
+
+[GSoC2015 Proposal: Syslog ng as a command line tool (battila7)](https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposal:-Syslog-ng-as-a-command-line-tool-%28battila7%29)
